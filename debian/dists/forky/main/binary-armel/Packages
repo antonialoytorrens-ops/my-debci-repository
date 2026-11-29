@@ -69,3 +69,25 @@ Description: Scanner CLI for SonarQube and SonarCloud
  for your build system. It works with SonarQube and SonarCloud to
  analyze source code and detect bugs, vulnerabilities, and code smells.
 
+Package: vnu
+Version: 26.11.28-1~aatdeb14u1
+Architecture: all
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 31790
+Depends: default-jre-headless (>= 2:1.17) | openjdk-17-jre-headless
+Homepage: https://validator.github.io/validator/
+Priority: optional
+Section: java
+Filename: pool/main/v/vnu/vnu_26.11.28-1~aatdeb14u1_all.deb
+Size: 29721564
+SHA256: 1247278c97033fe5316503785d26604078767a2a5a971a120b2dd3b4f47340aa
+SHA1: fdd8f292d58b8eda851068779111a809a2e087b0
+MD5sum: 8059af202aaa9ebc176b885b30631840
+Description: Nu Html Checker (HTML, CSS and SVG validator)
+ The Nu Html Checker (vnu) catches unintended mistakes in HTML, CSS and
+ SVG. It can batch-check documents from the command line and can also be
+ run as an HTTP service similar to validator.w3.org/nu.
+ .
+ This package ships the upstream standalone vnu.jar and a /usr/bin/vnu
+ wrapper. Requires the default JRE to be Java 17 or newer.
+
