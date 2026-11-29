@@ -149,3 +149,25 @@ Description: Comprehensive and versatile security scanner
  repositories, VM images and Kubernetes. This package ships the upstream
  Linux binary as /usr/bin/trivy.
 
+Package: vnu
+Version: 26.11.28-1~aatdeb13u1
+Architecture: all
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 31790
+Depends: default-jre-headless (>= 2:1.17) | openjdk-17-jre-headless
+Homepage: https://validator.github.io/validator/
+Priority: optional
+Section: java
+Filename: pool/main/v/vnu/vnu_26.11.28-1~aatdeb13u1_all.deb
+Size: 29722580
+SHA256: 4e110d24b2b37636383e914b5fc3924437638da3d25a36f188275993a7309d7b
+SHA1: f0ce20b864320d5e0a52638a34226540471e29cb
+MD5sum: 930b65cac5de2f1748d1a02e8de76171
+Description: Nu Html Checker (HTML, CSS and SVG validator)
+ The Nu Html Checker (vnu) catches unintended mistakes in HTML, CSS and
+ SVG. It can batch-check documents from the command line and can also be
+ run as an HTTP service similar to validator.w3.org/nu.
+ .
+ This package ships the upstream standalone vnu.jar and a /usr/bin/vnu
+ wrapper. Requires the default JRE to be Java 17 or newer.
+
