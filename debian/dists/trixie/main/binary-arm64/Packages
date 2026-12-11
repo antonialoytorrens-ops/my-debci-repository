@@ -32,30 +32,6 @@ MD5sum: 6d0bc88a6ffe2e610188f22147ebac0b
 Description: Convert LCOV coverage reports to Cobertura XML
  Ships the upstream static lcov2xml binary as /usr/bin/lcov2xml.
 
-Package: libjwt14-doc
-Source: libjwt3
-Version: 3.8.0-1~aatdeb13u1
-Architecture: all
-Maintainer: Benjamin Collins <bcollins@libjwt.io>
-Installed-Size: 2031
-Depends: libjwt14-dev (>= 3.8.0-1~aatdeb13u1), libjwt14-dev (<< 3.8.0-1~aatdeb13u1.1~)
-Homepage: https://libjwt.io
-Priority: optional
-Section: doc
-Filename: pool/main/libj/libjwt3/libjwt14-doc_3.8.0-1~aatdeb13u1_all.deb
-Size: 315512
-SHA256: 8697bbbece202b587b1935fb252f52a29d39b16fe3bb37815365d90ae892349d
-SHA1: d1c3990acf95536e207a4b550f25d3a42039dfd3
-MD5sum: 6c16229ffc65c665fb203bc76aad7ce9
-Description: C JSON Web Token Library +JWK +JWKS - documentation
- libjwt is a library which allows you to encode and decode
- JSON Web Tokens (JWT).
- .
- JSON Web Tokens are an open, industry standard RFC 7519 method for
- representing claims securely between two parties.
- .
- This package contains documentation in HTML format.
-
 Package: renpy-rapt
 Version: 8.3.4-3~aatdeb13u3
 Architecture: all
