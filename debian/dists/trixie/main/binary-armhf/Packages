@@ -9,10 +9,10 @@ Homepage: https://libjwt.io
 Priority: optional
 Section: doc
 Filename: pool/main/libj/libjwt3/libjwt14-doc_3.8.0-1~aatdeb13u1_all.deb
-Size: 315512
-SHA256: 8697bbbece202b587b1935fb252f52a29d39b16fe3bb37815365d90ae892349d
-SHA1: d1c3990acf95536e207a4b550f25d3a42039dfd3
-MD5sum: 6c16229ffc65c665fb203bc76aad7ce9
+Size: 315504
+SHA256: c0ffcf44dfe8459b67beae23a1805d83d7e9d2a2c53d317cf8a4bfbf390d74d6
+SHA1: 17158e659ca52423f8135f1f860b6bc39ba53f59
+MD5sum: 9f1ad75343f60bf13b0709d4c8eef6f0
 Description: C JSON Web Token Library +JWK +JWKS - documentation
  libjwt is a library which allows you to encode and decode
  JSON Web Tokens (JWT).
