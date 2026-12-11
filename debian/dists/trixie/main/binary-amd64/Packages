@@ -16,50 +16,6 @@ Description: Formatter and linter for web projects
  Biome is a fast formatter and linter for JavaScript, TypeScript, CSS and
  more. This package ships the upstream Linux binary as /usr/bin/biome.
 
-Package: jwt-tools
-Source: libjwt3
-Version: 3.8.0-1~aatdeb13u1
-Architecture: amd64
-Maintainer: Benjamin Collins <bcollins@libjwt.io>
-Installed-Size: 150
-Depends: libjwt14 (= 3.8.0-1~aatdeb13u1), libc6 (>= 2.38)
-Homepage: https://libjwt.io
-Priority: optional
-Section: admin
-Filename: pool/main/libj/libjwt3/jwt-tools_3.8.0-1~aatdeb13u1_amd64.deb
-Size: 38320
-SHA256: c6c86b53bdc2685b93367c6e6ead5b38c978b0fe3163d4b3ac7ec6069d355717
-SHA1: 5bc54474f93e47a21a95a8492eb1816907b4c5a1
-MD5sum: 61ed66786c0830c6438dc03584bc6055
-Description: Command line tools for JWT, JWK, and JWKS
- libjwt is a library which allows you to encode and decode
- JSON Web Tokens (JWT).
- .
- JSON Web Tokens are an open, industry standard RFC 7519 method for
- representing claims securely between two parties.
- .
- This package contains tools to create and verify JWT tokens, as well as
- Convert keys between DER/PEM and JWK (JSON Web Key). It can also handle
- JWKS (JSON Web Key Set).
-
-Package: jwt-tools-dbgsym
-Source: libjwt3
-Version: 3.8.0-1~aatdeb13u1
-Auto-Built-Package: debug-symbols
-Architecture: amd64
-Maintainer: Benjamin Collins <bcollins@libjwt.io>
-Installed-Size: 147
-Depends: jwt-tools (= 3.8.0-1~aatdeb13u1)
-Priority: optional
-Section: debug
-Filename: pool/main/libj/libjwt3/jwt-tools-dbgsym_3.8.0-1~aatdeb13u1_amd64.deb
-Size: 56700
-SHA256: 2e701ef74520c0b448d6f21da20ec0c84570c15b6c84aa22620437396ca7a148
-SHA1: 4b34fc18a3bfb6525596743afa39bb1ab5b3c377
-MD5sum: 40be1b3ee1924ad6e7016750fa286bc9
-Description: debug symbols for jwt-tools
-Build-Ids: 0b43d0a37355d15dba13900940dcb5ce4a086350 4d7abc65719186d6ea77fd8c515e149e285d0b12 5eb792b3eb6224be2b4cf1bb15df46d3fb022e25 c220459dbb0a0fc35400905c7b8104bf3b4b26a4 c41c30e9160b7be05ebf83dc63e4feb933be689e dff9a21d3c324411273843f8113ccf0140baef6f
-
 Package: lcov2cobertura
 Version: 1.0.9-1~aatdeb13u1
 Architecture: amd64
@@ -99,52 +55,6 @@ Description: C JSON Web Token Library +JWK +JWKS
  .
  JSON Web Tokens are an open, industry standard RFC 7519 method for
  representing claims securely between two parties.
-
-Package: libjwt14-dbgsym
-Source: libjwt3
-Version: 3.8.0-1~aatdeb13u1
-Auto-Built-Package: debug-symbols
-Architecture: amd64
-Maintainer: Benjamin Collins <bcollins@libjwt.io>
-Installed-Size: 308
-Depends: libjwt14 (= 3.8.0-1~aatdeb13u1)
-Multi-Arch: same
-Priority: optional
-Section: debug
-Filename: pool/main/libj/libjwt3/libjwt14-dbgsym_3.8.0-1~aatdeb13u1_amd64.deb
-Size: 278808
-SHA256: 71c1e147ae4f71ee507a60d00155bdad43ca9984780fda12006ae085a81a04af
-SHA1: 817fafbe480d36358b1c027afcae00bff38f9eb6
-MD5sum: 3205a23d829811f66ae397aa3b2801ef
-Description: debug symbols for libjwt14
-Build-Ids: 88ff4eefc74d69294c1508e55684dcef76157204
-
-Package: libjwt14-dev
-Source: libjwt3
-Version: 3.8.0-1~aatdeb13u1
-Architecture: amd64
-Maintainer: Benjamin Collins <bcollins@libjwt.io>
-Installed-Size: 583
-Depends: libjwt14 (= 3.8.0-1~aatdeb13u1)
-Suggests: libjwt14-doc
-Conflicts: libjwt-dev, libjwt-gnutls-dev
-Multi-Arch: same
-Homepage: https://libjwt.io
-Priority: optional
-Section: libdevel
-Filename: pool/main/libj/libjwt3/libjwt14-dev_3.8.0-1~aatdeb13u1_amd64.deb
-Size: 130092
-SHA256: e2635fbd48a4b3c7f50bb04846b1d94dd68a052328416cc65a42155cc93cefe1
-SHA1: eccb739dbddc83ed1e1b4bd8be23855bd6ed0efc
-MD5sum: 9ff2dcb9fb77e217b1fdd88cee79a7ba
-Description: C JSON Web Token Library +JWK +JWKS - development
- libjwt is a library which allows you to encode and decode
- JSON Web Tokens (JWT).
- .
- JSON Web Tokens are an open, industry standard RFC 7519 method for
- representing claims securely between two parties.
- .
- This package contains the development files.
 
 Package: libjwt14-doc
 Source: libjwt3
