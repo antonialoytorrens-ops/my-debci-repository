@@ -1,3 +1,117 @@
+Package: jwt-tools
+Source: libjwt3
+Version: 3.8.0-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Benjamin Collins <bcollins@libjwt.io>
+Installed-Size: 428
+Depends: libjwt14 (= 3.8.0-1~aatdeb13u1), libc6 (>= 2.38)
+Homepage: https://libjwt.io
+Priority: optional
+Section: admin
+Filename: pool/main/libj/libjwt3/jwt-tools_3.8.0-1~aatdeb13u1_armhf.deb
+Size: 36272
+SHA256: 0a8ad38c0403b6b48873b59076865e828ae752f5b5f4b3af785b50b19fe111a8
+SHA1: c039794398d85a34841899cf39c9d3f51a1c3504
+MD5sum: 14b34adc582100339e4fa84cb2079353
+Description: Command line tools for JWT, JWK, and JWKS
+ libjwt is a library which allows you to encode and decode
+ JSON Web Tokens (JWT).
+ .
+ JSON Web Tokens are an open, industry standard RFC 7519 method for
+ representing claims securely between two parties.
+ .
+ This package contains tools to create and verify JWT tokens, as well as
+ Convert keys between DER/PEM and JWK (JSON Web Key). It can also handle
+ JWKS (JSON Web Key Set).
+
+Package: jwt-tools-dbgsym
+Source: libjwt3
+Version: 3.8.0-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Benjamin Collins <bcollins@libjwt.io>
+Installed-Size: 149
+Depends: jwt-tools (= 3.8.0-1~aatdeb13u1)
+Priority: optional
+Section: debug
+Filename: pool/main/libj/libjwt3/jwt-tools-dbgsym_3.8.0-1~aatdeb13u1_armhf.deb
+Size: 54324
+SHA256: 2ba316fef6fa47aadb6d0bf59d8f53406c9148ca34fad8d15015c47eb5189111
+SHA1: 61f3f2101be15a5c067531624db11d2d05c9a552
+MD5sum: b95bd830de02d1510c3fb76f6ea61520
+Description: debug symbols for jwt-tools
+Build-Ids: 004dc4d771e6459d75959f999e194241b9dd85f6 0faa961acef5248a6338e0917d5db1437fb2415e 4016da6eb4946c9c1e84a654fe935449eede6591 71de19296a450ebed503a404f97b307a95e714dc cbf94f08f9e1e520fa6cf369847c8d3a8f62b189 f7d5afc15cde3371796d8e29482e759dc21cdbfc
+
+Package: libjwt14
+Source: libjwt3
+Version: 3.8.0-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Benjamin Collins <bcollins@libjwt.io>
+Installed-Size: 219
+Depends: libc6 (>= 2.38), libcurl4t64 (>= 7.16.2), libgnutls30t64 (>= 3.8.4), libjansson4 (>= 2.14), libssl3t64 (>= 3.0.0)
+Suggests: jwt-tools
+Multi-Arch: same
+Homepage: https://libjwt.io
+Priority: optional
+Section: libs
+Filename: pool/main/libj/libjwt3/libjwt14_3.8.0-1~aatdeb13u1_armhf.deb
+Size: 69324
+SHA256: e7d482dd66de75dce6fb9cdfb482713a6c892f89ac75babecd914740efcb86df
+SHA1: cdb97ff7843962487967550b8654667c0dac00b2
+MD5sum: 91a211e1416f353c16168d69809ced92
+Description: C JSON Web Token Library +JWK +JWKS
+ libjwt is a library which allows you to encode and decode
+ JSON Web Tokens (JWT).
+ .
+ JSON Web Tokens are an open, industry standard RFC 7519 method for
+ representing claims securely between two parties.
+
+Package: libjwt14-dbgsym
+Source: libjwt3
+Version: 3.8.0-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Benjamin Collins <bcollins@libjwt.io>
+Installed-Size: 307
+Depends: libjwt14 (= 3.8.0-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/libj/libjwt3/libjwt14-dbgsym_3.8.0-1~aatdeb13u1_armhf.deb
+Size: 275608
+SHA256: 40e6470ea13eec778c3edd9c898d1f13f0ceff5c4bcb0bf9118e0c7fd8e59b41
+SHA1: 7ed70dd51ab71b54ef1eec17de46520d33f265cf
+MD5sum: 29dbccb4aa2b9dfc1201d54a5f6cc4ae
+Description: debug symbols for libjwt14
+Build-Ids: 605bddd29fe768060a1c10414208fc10cc1ee272
+
+Package: libjwt14-dev
+Source: libjwt3
+Version: 3.8.0-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Benjamin Collins <bcollins@libjwt.io>
+Installed-Size: 425
+Depends: libjwt14 (= 3.8.0-1~aatdeb13u1)
+Suggests: libjwt14-doc
+Conflicts: libjwt-dev, libjwt-gnutls-dev
+Multi-Arch: same
+Homepage: https://libjwt.io
+Priority: optional
+Section: libdevel
+Filename: pool/main/libj/libjwt3/libjwt14-dev_3.8.0-1~aatdeb13u1_armhf.deb
+Size: 118804
+SHA256: 67a13b183a7d72d8e9bd601a7baaa62a31a341b6fad7d460a5c987860806f6d6
+SHA1: c46d198467b1dcb171e1b2184d7f638f8667cde0
+MD5sum: f1c93f5c697f0951a83cc9babdeca61c
+Description: C JSON Web Token Library +JWK +JWKS - development
+ libjwt is a library which allows you to encode and decode
+ JSON Web Tokens (JWT).
+ .
+ JSON Web Tokens are an open, industry standard RFC 7519 method for
+ representing claims securely between two parties.
+ .
+ This package contains the development files.
+
 Package: libjwt14-doc
 Source: libjwt3
 Version: 3.8.0-1~aatdeb13u1
