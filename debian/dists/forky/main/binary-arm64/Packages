@@ -1,3 +1,69 @@
+Package: libecewo-cluster-dev
+Source: ecewo-cluster
+Version: 0.2.0+git20260611.7264b1e-1~aatdeb14u1
+Architecture: arm64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 41
+Depends: libecewo-cluster0 (= 0.2.0+git20260611.7264b1e-1~aatdeb14u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cluster
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cluster/libecewo-cluster-dev_0.2.0+git20260611.7264b1e-1~aatdeb14u1_arm64.deb
+Size: 7980
+SHA256: 687393b17526032cb130fff187626a76c29ef417b9903a9d0715989636f38827
+SHA1: 33867c79f0b59263a6a6a3ce41f414a7f50a15fe
+MD5sum: 57020c9d108df635e94d752eb473a59c
+Description: multi-process clustering plugin for the ecewo C web framework (development files)
+ ecewo-cluster adds multi-process clustering to the ecewo C web framework
+ via SO_REUSEPORT, spreading incoming connections across CPU cores.
+ Linux-only (uses _GNU_SOURCE and SO_REUSEPORT).
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-cluster.
+
+Package: libecewo-cluster0
+Source: ecewo-cluster
+Version: 0.2.0+git20260611.7264b1e-1~aatdeb14u1
+Architecture: arm64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 86
+Depends: libc6 (>= 2.38), libecewo4 (>= 4.1.0), libuv1t64 (>= 1.44.1)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cluster
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cluster/libecewo-cluster0_0.2.0+git20260611.7264b1e-1~aatdeb14u1_arm64.deb
+Size: 14652
+SHA256: 60687a01c2e641f2c65013b96549480d16a0583a495f03b7096432e22f6d1348
+SHA1: ce7559d9efdb011db31fc1d2626a993d7ef88c51
+MD5sum: e48ea2195a850700acb2ece253446c4d
+Description: multi-process clustering plugin for the ecewo C web framework (runtime)
+ ecewo-cluster adds multi-process clustering to the ecewo C web framework
+ via SO_REUSEPORT, spreading incoming connections across CPU cores.
+ Linux-only (uses _GNU_SOURCE and SO_REUSEPORT).
+ .
+ This package contains the shared library.
+
+Package: libecewo-cluster0-dbgsym
+Source: ecewo-cluster
+Version: 0.2.0+git20260611.7264b1e-1~aatdeb14u1
+Auto-Built-Package: debug-symbols
+Architecture: arm64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 66
+Depends: libecewo-cluster0 (= 0.2.0+git20260611.7264b1e-1~aatdeb14u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-cluster/libecewo-cluster0-dbgsym_0.2.0+git20260611.7264b1e-1~aatdeb14u1_arm64.deb
+Size: 29360
+SHA256: bf915c68d37167c9663fa2f693c442086342005bd08d7c16cc7aba59b608d6cc
+SHA1: 39d73abdcd77f516275f5fdeefc7af5364685738
+MD5sum: 571d6f70563b67e2c2337714b0724699
+Description: debug symbols for libecewo-cluster0
+Build-Ids: a3fab63995d1e9d94d758aca34953ab838127cd0
+
 Package: libecewo-cookie-dev
 Source: ecewo-cookie
 Version: 0.2.0+git20260906.619c349-1~aatdeb14u1
