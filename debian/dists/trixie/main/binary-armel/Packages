@@ -42,6 +42,76 @@ MD5sum: 1993b69fbdcbdb16cfe9e300b42595e7
 Description: debug symbols for jwt-tools
 Build-Ids: 1636ae0a8f77618260a100625374ed96ee61882b 4b7770c2d51c08e809959ef7c8b295484d76b79f 78c20b5bdf9edfcc092e5ec70391ceb6d486218b b0b49591cfde166c86762877af02d8160945d075 b919992a29d29fa9cb1eab775be6f94b7b171055 c79665a505acfec2573ec74ce013f6e33a43d32c
 
+Package: libecewo-dev
+Source: ecewo
+Version: 4.1.0+git20260906.2b81bc6-1~aatdeb13u1
+Architecture: armel
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 68
+Depends: libecewo4 (= 4.1.0+git20260906.2b81bc6-1~aatdeb13u1)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo/libecewo-dev_4.1.0+git20260906.2b81bc6-1~aatdeb13u1_armel.deb
+Size: 15040
+SHA256: f4aad6ae317b78fee6ec9cff99dd1854b3933362f72b3c21aa9629032f81e3ed
+SHA1: fa5e4170cf7afe2055ea03ce6ad79d0f5e49f144
+MD5sum: cf4ecc2452eb2e51a566183db27d31d8
+Description: asynchronous single-threaded C web framework (development files)
+ ecewo is an asynchronous, single-threaded, Express.js-style C web
+ framework built on libuv (event loop), llhttp (HTTP/1.1 parsing) and a
+ vendored rax radix-tree router, with a custom arena allocator.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications and ecewo plugin modules against
+ libecewo. libuv/llhttp are private implementation dependencies (not
+ exposed by ecewo.h) so they are not pulled in here.
+
+Package: libecewo4
+Source: ecewo
+Version: 4.1.0+git20260906.2b81bc6-1~aatdeb13u1
+Architecture: armel
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 153
+Depends: libc6 (>= 2.34), libllhttp9.2 (>= 7.3.0+dfsg1+~cs24.12.11), libuv1t64 (>= 1.4.2)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo/libecewo4_4.1.0+git20260906.2b81bc6-1~aatdeb13u1_armel.deb
+Size: 37116
+SHA256: eb8ab8f1bf321bebccc5a528eaaf9f24c5a359bbbae475b6ea747d2eff04a427
+SHA1: 44c0e703d0083e61f7799a2f0635f587fa983b2f
+MD5sum: 07af1c799cb59e57240319c669b790d8
+Description: asynchronous single-threaded C web framework (runtime)
+ ecewo is an asynchronous, single-threaded, Express.js-style C web
+ framework built on libuv (event loop), llhttp (HTTP/1.1 parsing) and a
+ vendored rax radix-tree router, with a custom arena allocator. The
+ public API is a single header (ecewo.h) and every public symbol is
+ ecewo_*-prefixed; types are opaque for ABI/FFI safety.
+ .
+ This package contains the shared library.
+
+Package: libecewo4-dbgsym
+Source: ecewo
+Version: 4.1.0+git20260906.2b81bc6-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: armel
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 146
+Depends: libecewo4 (= 4.1.0+git20260906.2b81bc6-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo/libecewo4-dbgsym_4.1.0+git20260906.2b81bc6-1~aatdeb13u1_armel.deb
+Size: 123260
+SHA256: c824c2b7dc7233c62786c9f34821413f3ab07b96bdcd03e0fd36a5387bf4d0d7
+SHA1: 40d38700146f20e4d0f69037ed7ef18806f41503
+MD5sum: f66b116a87578d89327fc7c0922dd20b
+Description: debug symbols for libecewo4
+Build-Ids: 6be91d0b3a8e5840f38aff9ca5a6ac6c2050d099
+
 Package: libjwt14
 Source: libjwt3
 Version: 3.8.0-1~aatdeb13u1
