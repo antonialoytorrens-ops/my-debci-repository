@@ -4,12 +4,12 @@ Hash: SHA512
 Origin: aat-debci-repository
 Label: aat-debci-repository
 Codename: forky
-Date: Mon, 14 Dec 2026 17:29:43 UTC
+Date: Mon, 14 Dec 2026 19:19:16 UTC
 Architectures: amd64 arm64 armel armhf i386 ppc64el riscv64 s390x
 Components: main
 MD5Sum:
- d8746471439df231b5f43f080356fd27 16699 main/binary-amd64/Packages
- 104c7d261dfdb6093c228de3b9401c67 4671 main/binary-amd64/Packages.gz
+ ad781cbe68093e51c751c04bd51a9508 19324 main/binary-amd64/Packages
+ 590da886cc0f2ddfa4cb505e35041e8b 5178 main/binary-amd64/Packages.gz
  99db3945c366da6329beaa52ca97329c 93 main/binary-amd64/Release
  ee88786740f889131059c78c2961636d 16700 main/binary-arm64/Packages
  804c480fb5eba29b01be0c1b1262e8f3 4671 main/binary-arm64/Packages.gz
@@ -33,8 +33,8 @@ MD5Sum:
  9492a845638ffdc9b897a50d6d7bcbf0 2231 main/binary-s390x/Packages.gz
  13a92e7a901ea29d2896a28a74c6d0b2 93 main/binary-s390x/Release
 SHA1:
- ad3ccef95953283b06b2484670fc8859e7d650b3 16699 main/binary-amd64/Packages
- d0c3a7ce033fadb52f6c8873decfb091329bae54 4671 main/binary-amd64/Packages.gz
+ 2461ef1c3351b0fa653d7e1569b87cb2218764c9 19324 main/binary-amd64/Packages
+ fb8d46a55433a8112df2cb08b40bb6c3cae777f7 5178 main/binary-amd64/Packages.gz
  412ae9903709961a63a853c47781afd47745868e 93 main/binary-amd64/Release
  1e535af394f0945edce917f3484b3dff579fd28a 16700 main/binary-arm64/Packages
  ec17faa13e2a0432a52c377f8442f26477063bd4 4671 main/binary-arm64/Packages.gz
@@ -58,8 +58,8 @@ SHA1:
  f6bde0a34ca24ffde5be0ba20209f35f338f21e2 2231 main/binary-s390x/Packages.gz
  167cf461c4deaab298b1d025bfa71691f78d7f1b 93 main/binary-s390x/Release
 SHA256:
- 8738d4e57cd986f4d6ba275197302c879e48dab6e9bc6788a8d340fc99df1604 16699 main/binary-amd64/Packages
- cdc69ed0b9ec64d82dabccd02020eb7344132354ce601e7b39968d193f5d5d9e 4671 main/binary-amd64/Packages.gz
+ 28fc799684781c2c2d6f7e649f464c9501860127949991564629e97757219f52 19324 main/binary-amd64/Packages
+ 0f5b1255e6cc2ce991cf899cbd59a20b943036939a416d9a3077c84f39347f04 5178 main/binary-amd64/Packages.gz
  fb2c9b6d5d2e82337d6b533e380b8912cc4a7bf2edb651e9c84595f128341cd6 93 main/binary-amd64/Release
  7f27b4515f4dc2b8ff285236a708f1ae8bd631d18fbcf36039769971f2463a07 16700 main/binary-arm64/Packages
  2d420050cb9a8fdca6968620de0561364047251ee147dc3307a1592ce2befe84 4671 main/binary-arm64/Packages.gz
@@ -84,17 +84,17 @@ SHA256:
  90ee000b684ee733890f09c4b066fd7d6e9bd657e28379d50523f12624da93c1 93 main/binary-s390x/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE1EuIPJyEFAFMxYiRi60lJfwT8XQFAmsgJ4gACgkQi60lJfwT
-8XS0QBAAlMiv/bLsZfLTy0VUjmSAk3p3EcaB7pXELRSpn5II4P4bwAfnhNgEsygq
-GBVMOgBZFbl4tNqrj3JZx0mQliImJGgjY1pW8iCR1aRD4hqHMtg11mpkuFxK6dgP
-FEp/qLkhtpSiypQbhW8771mS7+9yEINqr7v1+eo/+dOBBh9AaSH/Riqhs2chsylo
-WhuAxJbVZNOUgEbVMRQ3pGFpFKSGEmWdD0LReCHS0B80BzhoqBQH0hb4pw08Rw3I
-ofcVlOpROQ2goHnXEAQeeJoQpoIENB55WVyAkZddcgzQMfyfFhku0xLutJpQvrtD
-cTlDQXcVPpQNTzcifmE9Cixpk/z89gU65fkx2NJzt5Pny56KWZ4xnFEjXXKzlVJ4
-0ppkv1ueoHDCGB9J7m+hIxViijYHXFV2a2aad4Qu37LSogbRRqmR6efj35Ch6wkp
-QPNy+xfr5Ec1GNJVBPL3c3gh8887p/7Li1cNK0lvBe4clffQgXk8X6YZBoh/uNmG
-dBNvgAkc0NgY15fA2pJno8tTi1ZdZ84mH4U6002FVDA63DmEKtgfpQZ+dEtBlzcA
-a8TDwx+FABqezTq+HgdpN4y2M9LfHz2VK2dQHs5k+EbLrSJgCQ11zPbHzjUKqq/Z
-3ht4KEXwjZ/zGwcWbnIgBFBsym+Ew3ow+Tcfr917gn8WXcl/AM8=
-=V+9f
+iQIzBAEBCgAdFiEE1EuIPJyEFAFMxYiRi60lJfwT8XQFAmsgQTQACgkQi60lJfwT
+8XTgghAAgl4ae6Vw22TjROXPXsVM3cTCiFY1JtQWMKu7Vu/QzcVjM6u16dxocAi8
+4okiiyfkE0zvyGY4pzIKDLrvsSde5d8Isx0/W1cZ5haMJOdCdO9k1f7q2nP1KAZG
+4ETMAnTXYCmVqtiwp6DmU5xK2HYWibFZPf4uTbAPy7M15wtKxM220eDfPu5evaBX
+DNxGmko3Z7wNSR3RiwN41C13GCag78j2VJOEOOGyFHeH3XRyNQVJjqJyJmE0lcsG
+y4dLVEBLvNiCkhS4mzHqWLjGZI/Txi0IkV2Pm8lNEkrlRWQCemlAgXuP+UuBiSz3
++6W9tQgf8NUYOlQgzuj+vaLF7iPWv0Vq4Ad8RtuAAvjlFKr5nNDWiP4eUL/hfnEX
+OnhisOKjDZjpVdnQguML8r1zE98aNBps9p3VuKZZvG7yfSZioCCOd2rIbnZtAm3U
+Bb+lEQMJcs+xUq7gFL57YK2Ym7fUK0K5s1vxhsiNZGv38qWXvkRt3oXax6N2w0x4
+Z+rW4o3ZTSxv6KQqPGdSiKHeKrzBRCMFH8bJqgkFdNAVUWppqvbqO3k7iQlKdvJQ
+ozqJKUe4+ucopUajiF5nap+FGWcw/m+Cp0uHQHk9UnkVd6d6KhCTgXHalYvyX0/2
+RxELPw0NS3Aw8AkRPlmam0yzeNytIiUNE/5X+kvOg5+Jo5N5ZZQ=
+=yBlu
 -----END PGP SIGNATURE-----
