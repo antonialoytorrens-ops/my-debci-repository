@@ -1,12 +1,12 @@
 Origin: aat-debci-repository
 Label: aat-debci-repository
 Codename: trixie
-Date: Mon, 14 Dec 2026 03:37:41 UTC
+Date: Mon, 14 Dec 2026 04:46:54 UTC
 Architectures: amd64 arm64 armel armhf i386 ppc64el riscv64 s390x
 Components: main
 MD5Sum:
- 657407a7867a0756c7cffa9d7d33fbd7 18711 main/binary-amd64/Packages
- 108d29dbe1a122a6ecf598bef0141189 6121 main/binary-amd64/Packages.gz
+ dc5e5909da041ef3dd54e7faff67ea77 21223 main/binary-amd64/Packages
+ c98ce75449ab3f777ca1bcfe058518e5 6630 main/binary-amd64/Packages.gz
  99db3945c366da6329beaa52ca97329c 93 main/binary-amd64/Release
  2eb6aaa7be1caf534ab89beaade8d384 17278 main/binary-arm64/Packages
  ade8330a3805d422f1b07047e60ffe99 5597 main/binary-arm64/Packages.gz
@@ -17,8 +17,8 @@ MD5Sum:
  00e41194cb1ac43c4098d39fe058155d 25513 main/binary-armhf/Packages
  4143d8bb402de040e2f1623c46a76679 7555 main/binary-armhf/Packages.gz
  e4d3765a330dcb242322ab7be18e81d3 93 main/binary-armhf/Release
- 5abaf31b690eeab88b62ff4d8d6ef80d 15295 main/binary-i386/Packages
- 26befc1ffa70e30ee304067ee92ed401 4980 main/binary-i386/Packages.gz
+ 03b9ef31ecadef48471a74901bb61591 17801 main/binary-i386/Packages
+ 02cd7a45f7194b2c66e55db364c43c5b 5487 main/binary-i386/Packages.gz
  240c8a54dfc2921c00f8db94a8a1e03f 92 main/binary-i386/Release
  81dc3a8786dbee761f0e1c9d76b806b0 8233 main/binary-ppc64el/Packages
  a90bd686cd96b747707247139dca8a18 3064 main/binary-ppc64el/Packages.gz
@@ -30,8 +30,8 @@ MD5Sum:
  846209e67c1f6d0134fdf28f689439fe 3062 main/binary-s390x/Packages.gz
  13a92e7a901ea29d2896a28a74c6d0b2 93 main/binary-s390x/Release
 SHA1:
- a3c72a34ce8884db75740743fd4c8337aff2cffd 18711 main/binary-amd64/Packages
- 5580879f34859f3a06b40ab72f000e1053f9e995 6121 main/binary-amd64/Packages.gz
+ f6364d2cb96b7cb05be9f56be2ede903cbaeec3b 21223 main/binary-amd64/Packages
+ 15adc624d2e505ee5a3598f437dfb4e4f323a7ae 6630 main/binary-amd64/Packages.gz
  412ae9903709961a63a853c47781afd47745868e 93 main/binary-amd64/Release
  316ae250e80991d05947b2cdf62d6404d9f9bd40 17278 main/binary-arm64/Packages
  dff4912515c25be811ae9f0a1d6e404dc5c3bb7d 5597 main/binary-arm64/Packages.gz
@@ -42,8 +42,8 @@ SHA1:
  472853556092a5728b2a1adf0170d28362fd648e 25513 main/binary-armhf/Packages
  fffd17c0646ce98854de8700e91f6825c07c9b90 7555 main/binary-armhf/Packages.gz
  86b2036a919ff7e668f783e1634a847cc62f2811 93 main/binary-armhf/Release
- 41a445f6a31b08ad31b7b32c1763efc1e6b0029a 15295 main/binary-i386/Packages
- 8c6b1357a838580ed946f31dbf1443f634e43f30 4980 main/binary-i386/Packages.gz
+ 2f2992d89175991f8cfc4ef9544ddb05d275f66c 17801 main/binary-i386/Packages
+ 80d8a94c678c1782248b2d5086949721e9a879de 5487 main/binary-i386/Packages.gz
  7359278e37e4f239c9fb7e8fbb08a73033319de6 92 main/binary-i386/Release
  14718b9ad07418fdba8a333409f63a97c9e5cc7f 8233 main/binary-ppc64el/Packages
  92c6b10183a53fe9d55ef39ad3fc26bda7d8a03f 3064 main/binary-ppc64el/Packages.gz
@@ -55,8 +55,8 @@ SHA1:
  85dae6ccbf32b6299b9229f3c6c1cc39f24dbf68 3062 main/binary-s390x/Packages.gz
  167cf461c4deaab298b1d025bfa71691f78d7f1b 93 main/binary-s390x/Release
 SHA256:
- c51c659c5964c21761ff09c85398bd0a1ca83658c5d9c6bd8ee8b14a95f50cd7 18711 main/binary-amd64/Packages
- 2913faefeb338a8cc966568bb86ad800b38a2705c2a0dd1aedc03a0833cfb43e 6121 main/binary-amd64/Packages.gz
+ 3e8159659120a9005ca4219aef7d423409c9b871e6b9676b5ecc6b5f596086de 21223 main/binary-amd64/Packages
+ 66e7ef10336e072f508ac3b9c353cb817ddfdc50976fab5f24e1d14c06317687 6630 main/binary-amd64/Packages.gz
  fb2c9b6d5d2e82337d6b533e380b8912cc4a7bf2edb651e9c84595f128341cd6 93 main/binary-amd64/Release
  13e29490719140c1b8d8e8d430eb9dff3bffff1f5d7cc0b4f28394d8cbc43121 17278 main/binary-arm64/Packages
  aef3a5611a83df53d99415b627a1c8194384caa4bdbefcea7074392b5c066b96 5597 main/binary-arm64/Packages.gz
@@ -67,8 +67,8 @@ SHA256:
  c1f765e3cdeb39acad0a4dbd0e7ac465f561377c28b44b2b52242d49e6daba3a 25513 main/binary-armhf/Packages
  d6f5934957824ec93eecb1b1c6b01662a2ccf5ea339238a516950e56dda5798b 7555 main/binary-armhf/Packages.gz
  20300c53257fa5225faaac1ed19b871641a282042a2b7c4c4710f26e809cc764 93 main/binary-armhf/Release
- 56d226b7bd5055b141ce167c6a55fb97d2837f02e97dcd68c2eff1f2942b1e62 15295 main/binary-i386/Packages
- c5d7e686dd3cee62630c9389e16dbb698d3b5f79dffe90556460fb657f8a28a1 4980 main/binary-i386/Packages.gz
+ a88638f4a3a1b2d1d6cfbe748c00e929d3c47f4a91caa4d2cb808b42f158eab6 17801 main/binary-i386/Packages
+ 3f784ca6c4efe1d91d464350d81951fbc1284ad4067097f50eabb686a91a8884 5487 main/binary-i386/Packages.gz
  f4ac3b0249059a0fc18877f88cd2aec4a6846cc8a1bfc8729c05384395d1dc9b 92 main/binary-i386/Release
  c3f87a471847531a2d3154a243820533e8259e84ba7e0144311068cf346dda98 8233 main/binary-ppc64el/Packages
  00eab37ecc5a9988261c1b40b18c90b9acbd612c895756100478981ec571b459 3064 main/binary-ppc64el/Packages.gz
