@@ -42,6 +42,76 @@ MD5sum: f2feda063ce6d5125ecf1ba65e7a6f1c
 Description: debug symbols for jwt-tools
 Build-Ids: 15494b64153daec66dcc084e2730a6d82e47f97c 196b528fdb9da9aaee7adc7962d41f9652716503 381f6c8b8e93114fb38d3438a5cb3989eb11d8e5 4ec3883dbb6daa6d3d24e4880a4601601e2063fd 652239bc0948605c40c255ca1c3e825d0a5150ee d9115e280f6169b85e594e17dd5fc09f6abb73dd
 
+Package: libecewo-dev
+Source: ecewo
+Version: 4.1.0+git20260906.2b81bc6-1~aatdeb13u1
+Architecture: i386
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 68
+Depends: libecewo4 (= 4.1.0+git20260906.2b81bc6-1~aatdeb13u1)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo/libecewo-dev_4.1.0+git20260906.2b81bc6-1~aatdeb13u1_i386.deb
+Size: 15044
+SHA256: e8d0f10b665b23eb6ecead09380da890aa76078dfb5ed50ca99317f98a8ef69f
+SHA1: 291ac0785f21e2955202dfbcc56f26e83955af75
+MD5sum: 707ec2f0b26fcd0601329f8c76f565de
+Description: asynchronous single-threaded C web framework (development files)
+ ecewo is an asynchronous, single-threaded, Express.js-style C web
+ framework built on libuv (event loop), llhttp (HTTP/1.1 parsing) and a
+ vendored rax radix-tree router, with a custom arena allocator.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications and ecewo plugin modules against
+ libecewo. libuv/llhttp are private implementation dependencies (not
+ exposed by ecewo.h) so they are not pulled in here.
+
+Package: libecewo4
+Source: ecewo
+Version: 4.1.0+git20260906.2b81bc6-1~aatdeb13u1
+Architecture: i386
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 117
+Depends: libc6 (>= 2.4), libllhttp9.2 (>= 7.3.0+dfsg1+~cs24.12.11), libuv1t64 (>= 1.4.2)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo/libecewo4_4.1.0+git20260906.2b81bc6-1~aatdeb13u1_i386.deb
+Size: 46004
+SHA256: a59fcdc76161348947d2d74af632d70e744f8a0e0db72050758bd37c22b525e5
+SHA1: 4e024fd7d1db561b02d20954685d317bf54db8a7
+MD5sum: fd18045a31289dc9669688c28997d5bd
+Description: asynchronous single-threaded C web framework (runtime)
+ ecewo is an asynchronous, single-threaded, Express.js-style C web
+ framework built on libuv (event loop), llhttp (HTTP/1.1 parsing) and a
+ vendored rax radix-tree router, with a custom arena allocator. The
+ public API is a single header (ecewo.h) and every public symbol is
+ ecewo_*-prefixed; types are opaque for ABI/FFI safety.
+ .
+ This package contains the shared library.
+
+Package: libecewo4-dbgsym
+Source: ecewo
+Version: 4.1.0+git20260906.2b81bc6-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: i386
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 130
+Depends: libecewo4 (= 4.1.0+git20260906.2b81bc6-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo/libecewo4-dbgsym_4.1.0+git20260906.2b81bc6-1~aatdeb13u1_i386.deb
+Size: 113528
+SHA256: 5e302767bfd7f3b646c099ffd20128db6f786544f5193c1a51bd926955bcf8cd
+SHA1: edb49ef6c65c8c879ff6c160806d0207cf9fedd6
+MD5sum: 81ea32b8bfeb761369e2a726f8cfab21
+Description: debug symbols for libecewo4
+Build-Ids: 20da9218fba59d206dc731194b56004314eab73a
+
 Package: libjwt14
 Source: libjwt3
 Version: 3.8.0-1~aatdeb13u1
@@ -111,6 +181,30 @@ Description: C JSON Web Token Library +JWK +JWKS - development
  representing claims securely between two parties.
  .
  This package contains the development files.
+
+Package: libjwt14-doc
+Source: libjwt3
+Version: 3.8.0-1~aatdeb13u1
+Architecture: all
+Maintainer: Benjamin Collins <bcollins@libjwt.io>
+Installed-Size: 2031
+Depends: libjwt14-dev (>= 3.8.0-1~aatdeb13u1), libjwt14-dev (<< 3.8.0-1~aatdeb13u1.1~)
+Homepage: https://libjwt.io
+Priority: optional
+Section: doc
+Filename: pool/main/libj/libjwt3/libjwt14-doc_3.8.0-1~aatdeb13u1_all.deb
+Size: 315504
+SHA256: c0ffcf44dfe8459b67beae23a1805d83d7e9d2a2c53d317cf8a4bfbf390d74d6
+SHA1: 17158e659ca52423f8135f1f860b6bc39ba53f59
+MD5sum: 9f1ad75343f60bf13b0709d4c8eef6f0
+Description: C JSON Web Token Library +JWK +JWKS - documentation
+ libjwt is a library which allows you to encode and decode
+ JSON Web Tokens (JWT).
+ .
+ JSON Web Tokens are an open, industry standard RFC 7519 method for
+ representing claims securely between two parties.
+ .
+ This package contains documentation in HTML format.
 
 Package: renpy-rapt
 Version: 8.3.4-3~aatdeb13u3

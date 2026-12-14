@@ -76,6 +76,76 @@ MD5sum: 6d0bc88a6ffe2e610188f22147ebac0b
 Description: Convert LCOV coverage reports to Cobertura XML
  Ships the upstream static lcov2xml binary as /usr/bin/lcov2xml.
 
+Package: libecewo-dev
+Source: ecewo
+Version: 4.1.0+git20260906.2b81bc6-1~aatdeb13u1
+Architecture: arm64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 68
+Depends: libecewo4 (= 4.1.0+git20260906.2b81bc6-1~aatdeb13u1)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo/libecewo-dev_4.1.0+git20260906.2b81bc6-1~aatdeb13u1_arm64.deb
+Size: 15044
+SHA256: 06ac2deb4343197d544188bcbb305c2a61e1b417237b70482cc67241184a15b4
+SHA1: 75c1033b0231341ad91a29699cb3f891f5fe84d8
+MD5sum: b0193768783f721717ddf74c4bb47936
+Description: asynchronous single-threaded C web framework (development files)
+ ecewo is an asynchronous, single-threaded, Express.js-style C web
+ framework built on libuv (event loop), llhttp (HTTP/1.1 parsing) and a
+ vendored rax radix-tree router, with a custom arena allocator.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications and ecewo plugin modules against
+ libecewo. libuv/llhttp are private implementation dependencies (not
+ exposed by ecewo.h) so they are not pulled in here.
+
+Package: libecewo4
+Source: ecewo
+Version: 4.1.0+git20260906.2b81bc6-1~aatdeb13u1
+Architecture: arm64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 154
+Depends: libc6 (>= 2.17), libllhttp9.2 (>= 7.3.0+dfsg1+~cs24.12.11), libuv1t64 (>= 1.4.2)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo/libecewo4_4.1.0+git20260906.2b81bc6-1~aatdeb13u1_arm64.deb
+Size: 40572
+SHA256: f56a554eb56687aa010c943fcc2f60ac23f7be9ba91da726058dd23e3eac732f
+SHA1: 6a4e34955c25f2a0b64ab8734baa86fe9d28ff1c
+MD5sum: 0c65a8b198b0814fa4bd150f764fd029
+Description: asynchronous single-threaded C web framework (runtime)
+ ecewo is an asynchronous, single-threaded, Express.js-style C web
+ framework built on libuv (event loop), llhttp (HTTP/1.1 parsing) and a
+ vendored rax radix-tree router, with a custom arena allocator. The
+ public API is a single header (ecewo.h) and every public symbol is
+ ecewo_*-prefixed; types are opaque for ABI/FFI safety.
+ .
+ This package contains the shared library.
+
+Package: libecewo4-dbgsym
+Source: ecewo
+Version: 4.1.0+git20260906.2b81bc6-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: arm64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 145
+Depends: libecewo4 (= 4.1.0+git20260906.2b81bc6-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo/libecewo4-dbgsym_4.1.0+git20260906.2b81bc6-1~aatdeb13u1_arm64.deb
+Size: 123192
+SHA256: b4d126c5ac3cf09ba4667a23e26874a6904903fc0117a357c1ebb7fa003b1e72
+SHA1: b242f3885aaef569b19919ff240f2fd1eef80405
+MD5sum: ca82efe0c38252e3789c0176b448aab2
+Description: debug symbols for libecewo4
+Build-Ids: c004718777bbbb7b63e1c49c298505e403668940
+
 Package: libjwt14
 Source: libjwt3
 Version: 3.8.0-1~aatdeb13u1
@@ -145,6 +215,30 @@ Description: C JSON Web Token Library +JWK +JWKS - development
  representing claims securely between two parties.
  .
  This package contains the development files.
+
+Package: libjwt14-doc
+Source: libjwt3
+Version: 3.8.0-1~aatdeb13u1
+Architecture: all
+Maintainer: Benjamin Collins <bcollins@libjwt.io>
+Installed-Size: 2031
+Depends: libjwt14-dev (>= 3.8.0-1~aatdeb13u1), libjwt14-dev (<< 3.8.0-1~aatdeb13u1.1~)
+Homepage: https://libjwt.io
+Priority: optional
+Section: doc
+Filename: pool/main/libj/libjwt3/libjwt14-doc_3.8.0-1~aatdeb13u1_all.deb
+Size: 315504
+SHA256: c0ffcf44dfe8459b67beae23a1805d83d7e9d2a2c53d317cf8a4bfbf390d74d6
+SHA1: 17158e659ca52423f8135f1f860b6bc39ba53f59
+MD5sum: 9f1ad75343f60bf13b0709d4c8eef6f0
+Description: C JSON Web Token Library +JWK +JWKS - documentation
+ libjwt is a library which allows you to encode and decode
+ JSON Web Tokens (JWT).
+ .
+ JSON Web Tokens are an open, industry standard RFC 7519 method for
+ representing claims securely between two parties.
+ .
+ This package contains documentation in HTML format.
 
 Package: renpy-rapt
 Version: 8.3.4-3~aatdeb13u3
