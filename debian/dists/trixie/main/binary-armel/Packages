@@ -262,6 +262,70 @@ MD5sum: d6efd9b975f4fd45dbef4362bbcc3e58
 Description: debug symbols for libecewo-fs0
 Build-Ids: 3d094c5d4be842b577e7387945b29f01242289b2
 
+Package: libecewo-helmet-dev
+Source: ecewo-helmet
+Version: 0.2.0+git20260611.d8c491e-1~aatdeb13u1
+Architecture: armel
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 36
+Depends: libecewo-helmet0 (= 0.2.0+git20260611.d8c491e-1~aatdeb13u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-helmet
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-helmet/libecewo-helmet-dev_0.2.0+git20260611.d8c491e-1~aatdeb13u1_armel.deb
+Size: 7100
+SHA256: 1f91aed2846be88bbd8097da6dc4ad5b00d97233ca1789482cf7e0aa0d169c2f
+SHA1: bc3659c897c92615d850e3a92d74f46602df8098
+MD5sum: 90d498e3376c3fbd36f2d85880a9fab7
+Description: security-headers middleware for the ecewo C web framework (development files)
+ ecewo-helmet automatically sets common HTTP security headers (CSP,
+ HSTS, X-Frame-Options, etc.) for the ecewo C web framework.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-helmet.
+
+Package: libecewo-helmet0
+Source: ecewo-helmet
+Version: 0.2.0+git20260611.d8c491e-1~aatdeb13u1
+Architecture: armel
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 84
+Depends: libc6 (>= 2.4), libecewo4 (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-helmet
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-helmet/libecewo-helmet0_0.2.0+git20260611.d8c491e-1~aatdeb13u1_armel.deb
+Size: 8504
+SHA256: e9f8ee2dc85d6297d53d20fa86d2ae4f73e24de2ec3fc2b2abb7a9252ab0361d
+SHA1: 7065b89b320cd5c6862d0ff014b34ae5dc07efd6
+MD5sum: b80d8173b1712803773653880184876c
+Description: security-headers middleware for the ecewo C web framework (runtime)
+ ecewo-helmet automatically sets common HTTP security headers (CSP,
+ HSTS, X-Frame-Options, etc.) for the ecewo C web framework.
+ .
+ This package contains the shared library.
+
+Package: libecewo-helmet0-dbgsym
+Source: ecewo-helmet
+Version: 0.2.0+git20260611.d8c491e-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: armel
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 22
+Depends: libecewo-helmet0 (= 0.2.0+git20260611.d8c491e-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-helmet/libecewo-helmet0-dbgsym_0.2.0+git20260611.d8c491e-1~aatdeb13u1_armel.deb
+Size: 9484
+SHA256: 1141f0958db26aa29e786710b3b6032133783c44dae5dba7fbd7d2838f5b2191
+SHA1: a9388fa8cca729d221c94de73c3a1caa14c61fb8
+MD5sum: 4c12ff46d4ac69b530c345ad9484df33
+Description: debug symbols for libecewo-helmet0
+Build-Ids: 5dabecc412cdcca45e24feee1833df00e2c208ab
+
 Package: libecewo4
 Source: ecewo
 Version: 4.1.0+git20260906.2b81bc6-1~aatdeb13u1
