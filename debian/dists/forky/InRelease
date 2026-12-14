@@ -4,12 +4,12 @@ Hash: SHA512
 Origin: aat-debci-repository
 Label: aat-debci-repository
 Codename: forky
-Date: Mon, 14 Dec 2026 04:34:48 UTC
+Date: Mon, 14 Dec 2026 07:29:15 UTC
 Architectures: amd64 arm64 armel armhf i386 ppc64el riscv64 s390x
 Components: main
 MD5Sum:
- 0e99bb13a910b1a15b38f3f4d371ae5c 8963 main/binary-amd64/Packages
- b5b838fe3f1de0ff6fbc7f9fc2763cef 3148 main/binary-amd64/Packages.gz
+ e58d870a2b13465d963df90e621f4510 11475 main/binary-amd64/Packages
+ a045bfd9b58ad4b9788a3d74bd1fe76d 3658 main/binary-amd64/Packages.gz
  99db3945c366da6329beaa52ca97329c 93 main/binary-amd64/Release
  bdeb45e888ee8228846314aa95488e82 8963 main/binary-arm64/Packages
  459c72733b651ead0fe4741928615685 3150 main/binary-arm64/Packages.gz
@@ -33,8 +33,8 @@ MD5Sum:
  9492a845638ffdc9b897a50d6d7bcbf0 2231 main/binary-s390x/Packages.gz
  13a92e7a901ea29d2896a28a74c6d0b2 93 main/binary-s390x/Release
 SHA1:
- 69c5dbe2837a59c0b86dfeda9a67b13190ba15c3 8963 main/binary-amd64/Packages
- 78b3389e8fff266736572642544ae153cd0cb7f8 3148 main/binary-amd64/Packages.gz
+ 9ea49a78c6700c82cf46ce7abb04a042181af430 11475 main/binary-amd64/Packages
+ fc4500f5e88da9773f6a89c7a33916a46f0737eb 3658 main/binary-amd64/Packages.gz
  412ae9903709961a63a853c47781afd47745868e 93 main/binary-amd64/Release
  2c1ee27a50b03cca03387ad4b00a4aa7641e6380 8963 main/binary-arm64/Packages
  67776904373da70baafac5ea66dc8daa2efefb0e 3150 main/binary-arm64/Packages.gz
@@ -58,8 +58,8 @@ SHA1:
  f6bde0a34ca24ffde5be0ba20209f35f338f21e2 2231 main/binary-s390x/Packages.gz
  167cf461c4deaab298b1d025bfa71691f78d7f1b 93 main/binary-s390x/Release
 SHA256:
- d288d8f5b79492fe26f488e2132ea7cac4f2169678af00ea182ff317cbe4a484 8963 main/binary-amd64/Packages
- 3c1ea3e47aa4187e67dce3b366b19b952a2208dd359e5edca0f9a7fcb906bee9 3148 main/binary-amd64/Packages.gz
+ 547d56c6d3857c1ff13b644486c33a03c7a692bbe13a2e7f4a91ba1548eb9021 11475 main/binary-amd64/Packages
+ 8c1b831d20df0968a801e256d2dacd9e398537324e33b787ba6730c79f23eb97 3658 main/binary-amd64/Packages.gz
  fb2c9b6d5d2e82337d6b533e380b8912cc4a7bf2edb651e9c84595f128341cd6 93 main/binary-amd64/Release
  4a748efd77ec58bbd5c6295de36a54020ecfc3109e34ad40b85f42609ddfc838 8963 main/binary-arm64/Packages
  6ed702685b29e23b85c7712238014cf22c97a65e43fb353ae5ae9c192aac91d7 3150 main/binary-arm64/Packages.gz
@@ -84,17 +84,17 @@ SHA256:
  90ee000b684ee733890f09c4b066fd7d6e9bd657e28379d50523f12624da93c1 93 main/binary-s390x/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE1EuIPJyEFAFMxYiRi60lJfwT8XQFAmsfcegACgkQi60lJfwT
-8XTkQQ/8CPGCS3sME736T29rLei4ozrWB2pZe+W+CdxD48jYVXrA7hFOYE1L1fW7
-eufnjte8Sq2S9w8oamsiT3caHAELqORtwCn9X/9PNz5nUMPf3Lxk407WzB18qBed
-D/lXw4V6p78e3CT4dtBXVq3fYRmeO92HKrUv5SBqgsTrWIZAapMVklMrx5dAv3B+
-Tpq0DmwYxkew/i+4JSYCk5TWIDwSsRhZP0SB8Da+JmNwTnY9T/2dmmKo18yeKlnO
-S7IlUkzlepbtVltfeoCNyK4TOKBBRkhDfsDC09fDg2Vjxm1KrnIu7KGY5khgnyuu
-rUxXxrhMCa0JyoxiKItzwr4YDhbzqngIHyRRnC8xmAictlyW0Qx7Ik18xBWWoKUv
-FTIAemgQqDV1bCG/tKkSa/1ypXEw0OR7ottsOl2Tr9x6h63XEZ45/RYmGsIDZ1KN
-6FFXjq7XV/83Bgr7u4FM+4nnieKxdw1zGNv3hZxijZFQ4jfipZrWNT0WCyk7312F
-ygAo0fhZ3nSgDnQLNY8Ba4sTkR8zp6iZh0rk7/UfD85LVWxBfCme4dDvOkTXB4cn
-jv4R6r5bpwz2fMSQQ0iDpFfoFinEDnkx9ZFeiFlXhdiCQx1cm8u4wHoNpZRQ8o1x
-cV+UjP1S13E/pFJqHMo8IOJvxokPmD4hl1Dmf6bZ+mwqJ0sfzZQ=
-=SYQj
+iQIzBAEBCgAdFiEE1EuIPJyEFAFMxYiRi60lJfwT8XQFAmsfmssACgkQi60lJfwT
+8XR1gw//QuJEniEIwtNMKf7x2iCzRE9hzcYjOw6ppPDeX7tjb6KVMkMm2GBgE3px
+utcC+PF0pwGp1ptZEacwPiGvOubJ8tFaH6ZdYswX2T6RUbCY6yDWtTImmbN0t7JD
+zrE/YgndRD9WJXzPFVxaIF3YYnZgy2jyzreGOMLqRnrRscQOthx8Rg1TtJadSAko
+yGIZWnYxgGWTMGQkQ3+F+TpzhL7LZ/cfStspNv89MwrrFYCnNl6sTOEjwAOUKb4g
+hHXF9jvfZXcUB5tIMY5yol7z8DqRCvXW84JZsAUC184hItIqZAOaodW2bsmjR9/g
+u7kRC1AtifOwYg6YsQtKdbzYv8z+1pPiYF02uIiDCojP+tvQLk2UhNfDhStMtgIq
+E7G6wWja064nZXop5/3UIocibanPnY5Y3svc5oP8juHdJSIQDLgzB78JS8ki95sA
+EISHMhjjFBSmm5BX3YETcGdpIUaS7T5zsHk7U20uNRETAhWTV+fyd3zZ9+ctQaDT
+k4tSg6Hy9w4xyrsFNuf/YxizHGiim2YhbafGWv6BE3mq7dgjQCjUDU/TimlJZGD1
+TIZb7MyskEjy/K80eCpSXUo6qv4AFn9/3oIL79mRJE2tf9OQDu8tBYgcbsnocn+8
+rVjPd0fg6pVc/wvo6by4Ha1seyXdAq5xkmg7KAKPd45/BFjiDq4=
+=hJkM
 -----END PGP SIGNATURE-----
