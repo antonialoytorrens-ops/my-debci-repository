@@ -42,6 +42,72 @@ MD5sum: b95bd830de02d1510c3fb76f6ea61520
 Description: debug symbols for jwt-tools
 Build-Ids: 004dc4d771e6459d75959f999e194241b9dd85f6 0faa961acef5248a6338e0917d5db1437fb2415e 4016da6eb4946c9c1e84a654fe935449eede6591 71de19296a450ebed503a404f97b307a95e714dc cbf94f08f9e1e520fa6cf369847c8d3a8f62b189 f7d5afc15cde3371796d8e29482e759dc21cdbfc
 
+Package: libecewo-cookie-dev
+Source: ecewo-cookie
+Version: 0.2.0+git20260906.619c349-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 34
+Depends: libecewo-cookie0 (= 0.2.0+git20260906.619c349-1~aatdeb13u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cookie
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cookie/libecewo-cookie-dev_0.2.0+git20260906.619c349-1~aatdeb13u1_armhf.deb
+Size: 6764
+SHA256: 20a8d91906d89a2282a056ab005beb589e07a06baba3e3b4657bd34b19b44e60
+SHA1: 16b450383aa998d95b02df9b89352544e14c4a83
+MD5sum: ba697cb24ad2b6df5189df64a637cffb
+Description: cookie get/set/delete plugin for the ecewo C web framework (development files)
+ ecewo-cookie is a plugin for the ecewo C web framework providing
+ Set-Cookie/Cookie parsing and generation (Max-Age, Path, Domain,
+ Secure, HttpOnly, SameSite).
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-cookie.
+
+Package: libecewo-cookie0
+Source: ecewo-cookie
+Version: 0.2.0+git20260906.619c349-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 85
+Depends: libc6 (>= 2.34), libecewo4 (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cookie
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cookie/libecewo-cookie0_0.2.0+git20260906.619c349-1~aatdeb13u1_armhf.deb
+Size: 7776
+SHA256: dd6c26bfb71964871ea122d05701335a8f2d8725bff1380a207a57f4c339c484
+SHA1: 5778c67cfc9db3e9c65b6836ec4c3c181fa2b70c
+MD5sum: 1337fa8eb0f0b4dd7a4272e1bf89f2fd
+Description: cookie get/set/delete plugin for the ecewo C web framework (runtime)
+ ecewo-cookie is a plugin for the ecewo C web framework providing
+ Set-Cookie/Cookie parsing and generation (Max-Age, Path, Domain,
+ Secure, HttpOnly, SameSite).
+ .
+ This package contains the shared library.
+
+Package: libecewo-cookie0-dbgsym
+Source: ecewo-cookie
+Version: 0.2.0+git20260906.619c349-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 27
+Depends: libecewo-cookie0 (= 0.2.0+git20260906.619c349-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-cookie/libecewo-cookie0-dbgsym_0.2.0+git20260906.619c349-1~aatdeb13u1_armhf.deb
+Size: 14176
+SHA256: 4f224f77c39ef23b21da4c808701a7675ac8fbfa8cfaff3d445bc94212d6c8f5
+SHA1: e538944c21a1806a41c4ef363e788bec44ec8632
+MD5sum: 90dee5ec337c788f1029575e38f172ee
+Description: debug symbols for libecewo-cookie0
+Build-Ids: 5ca0402f3c028d803568eea175faf04830caf0a0
+
 Package: libecewo-dev
 Source: ecewo
 Version: 4.1.0+git20260906.2b81bc6-1~aatdeb13u1
