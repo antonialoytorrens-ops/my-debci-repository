@@ -42,6 +42,72 @@ MD5sum: 1993b69fbdcbdb16cfe9e300b42595e7
 Description: debug symbols for jwt-tools
 Build-Ids: 1636ae0a8f77618260a100625374ed96ee61882b 4b7770c2d51c08e809959ef7c8b295484d76b79f 78c20b5bdf9edfcc092e5ec70391ceb6d486218b b0b49591cfde166c86762877af02d8160945d075 b919992a29d29fa9cb1eab775be6f94b7b171055 c79665a505acfec2573ec74ce013f6e33a43d32c
 
+Package: libecewo-cluster-dev
+Source: ecewo-cluster
+Version: 0.2.0+git20260611.7264b1e-1~aatdeb13u1
+Architecture: armel
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 41
+Depends: libecewo-cluster0 (= 0.2.0+git20260611.7264b1e-1~aatdeb13u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cluster
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cluster/libecewo-cluster-dev_0.2.0+git20260611.7264b1e-1~aatdeb13u1_armel.deb
+Size: 7984
+SHA256: bf54ba40063e6d049b0b6e71cb60c24b826f4718c5cdb220fb010722420f6f08
+SHA1: 5c331266d9ca7f5fa2e703e71a701ce768800767
+MD5sum: 59807645371a455c210df35daad7656f
+Description: multi-process clustering plugin for the ecewo C web framework (development files)
+ ecewo-cluster adds multi-process clustering to the ecewo C web framework
+ via SO_REUSEPORT, spreading incoming connections across CPU cores.
+ Linux-only (uses _GNU_SOURCE and SO_REUSEPORT).
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-cluster.
+
+Package: libecewo-cluster0
+Source: ecewo-cluster
+Version: 0.2.0+git20260611.7264b1e-1~aatdeb13u1
+Architecture: armel
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 85
+Depends: libc6 (>= 2.38), libecewo4 (>= 4.1.0), libuv1t64 (>= 1.44.1)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cluster
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cluster/libecewo-cluster0_0.2.0+git20260611.7264b1e-1~aatdeb13u1_armel.deb
+Size: 13908
+SHA256: 975c274d1ce04da23e1548f86e941a8ad3f221b05ddd44d0a82fec815b99469f
+SHA1: 9cb3163fc809915af68e90be8111821d1f72e657
+MD5sum: 6e190e1f1bf3d417d5998b9d2ffe9d8d
+Description: multi-process clustering plugin for the ecewo C web framework (runtime)
+ ecewo-cluster adds multi-process clustering to the ecewo C web framework
+ via SO_REUSEPORT, spreading incoming connections across CPU cores.
+ Linux-only (uses _GNU_SOURCE and SO_REUSEPORT).
+ .
+ This package contains the shared library.
+
+Package: libecewo-cluster0-dbgsym
+Source: ecewo-cluster
+Version: 0.2.0+git20260611.7264b1e-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: armel
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 44
+Depends: libecewo-cluster0 (= 0.2.0+git20260611.7264b1e-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-cluster/libecewo-cluster0-dbgsym_0.2.0+git20260611.7264b1e-1~aatdeb13u1_armel.deb
+Size: 29224
+SHA256: 671f21ea856e167e48d7a5740573c028982fee14dfe42be0fab0c189eb8d9097
+SHA1: 02217ba280275517076bf529a70db3c6d41ee5ec
+MD5sum: 06f545194b91fd8f199fe6519d29a5e5
+Description: debug symbols for libecewo-cluster0
+Build-Ids: 581623007f0e08fc68c41b023321d7105dcc6d1a
+
 Package: libecewo-cookie-dev
 Source: ecewo-cookie
 Version: 0.2.0+git20260906.619c349-1~aatdeb13u1
