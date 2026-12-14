@@ -64,6 +64,70 @@ MD5sum: 55ea3b08a348fee92493b176e0a46f81
 Description: debug symbols for libecewo-cookie0
 Build-Ids: cddbb9f1119744815a667912749a4677330e1378
 
+Package: libecewo-cors-dev
+Source: ecewo-cors
+Version: 0.2.0+git20260611.b8da8e7-1~aatdeb14u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 38
+Depends: libecewo-cors0 (= 0.2.0+git20260611.b8da8e7-1~aatdeb14u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cors
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cors/libecewo-cors-dev_0.2.0+git20260611.b8da8e7-1~aatdeb14u1_armhf.deb
+Size: 7456
+SHA256: 4869b33deebfcaebe95bc4bd2b75af080866cd0c9436a4e6cdc87853edda6668
+SHA1: 69c72dc4dad6f6ac9086e4ba4cc654308524bc46
+MD5sum: 7119cd7220131982b4ba138a3738e214
+Description: CORS middleware plugin for the ecewo C web framework (development files)
+ ecewo-cors is a CORS (Cross-Origin Resource Sharing) middleware plugin
+ for the ecewo C web framework.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-cors.
+
+Package: libecewo-cors0
+Source: ecewo-cors
+Version: 0.2.0+git20260611.b8da8e7-1~aatdeb14u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 83
+Depends: libc6 (>= 2.4), libecewo4 (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cors
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cors/libecewo-cors0_0.2.0+git20260611.b8da8e7-1~aatdeb14u1_armhf.deb
+Size: 8296
+SHA256: 8f0a18dd6cfcf64d7cec7723654fe36ad143f084f375e9a28001cfb5d9bfff0d
+SHA1: f19a6387dc87200d450480aab649e6891837d1b6
+MD5sum: 88f7e18446d5ccd86095f17e04fc4655
+Description: CORS middleware plugin for the ecewo C web framework (runtime)
+ ecewo-cors is a CORS (Cross-Origin Resource Sharing) middleware plugin
+ for the ecewo C web framework.
+ .
+ This package contains the shared library.
+
+Package: libecewo-cors0-dbgsym
+Source: ecewo-cors
+Version: 0.2.0+git20260611.b8da8e7-1~aatdeb14u1
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 27
+Depends: libecewo-cors0 (= 0.2.0+git20260611.b8da8e7-1~aatdeb14u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-cors/libecewo-cors0-dbgsym_0.2.0+git20260611.b8da8e7-1~aatdeb14u1_armhf.deb
+Size: 13656
+SHA256: 820e58dcc088f9913095361708ddab27328b675cc87fd4376b73e0010693426f
+SHA1: 0e6412b7a3ed12d9818f54a2cc287d3312b7e5fe
+MD5sum: 7ac6abb2916acc958e28309f8bda3c81
+Description: debug symbols for libecewo-cors0
+Build-Ids: 0feeda5ce6cf653d85a0534a697cee6d2e89c8bd
+
 Package: libecewo-dev
 Source: ecewo
 Version: 4.1.0+git20260906.2b81bc6-1~aatdeb14u1
