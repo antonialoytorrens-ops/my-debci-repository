@@ -102,6 +102,70 @@ Description: asynchronous single-threaded C web framework (development files)
  libecewo. libuv/llhttp are private implementation dependencies (not
  exposed by ecewo.h) so they are not pulled in here.
 
+Package: libecewo-fs-dev
+Source: ecewo-fs
+Version: 0.2.0+git20260906.f3cc1a7-1~aatdeb13u1
+Architecture: arm64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 37
+Depends: libecewo-fs0 (= 0.2.0+git20260906.f3cc1a7-1~aatdeb13u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-fs
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-fs/libecewo-fs-dev_0.2.0+git20260906.f3cc1a7-1~aatdeb13u1_arm64.deb
+Size: 7072
+SHA256: c8463f5660ca6de0f06cf771ab8563a0cc0fcac63e289a6da32f9817c322f873
+SHA1: 25a4f9f87e8c8fcc751e0f3b6fa0a6ff08b31279
+MD5sum: bd7656d5c5c7664edba16061a7e0cfb2
+Description: async file I/O plugin for the ecewo C web framework (development files)
+ ecewo-fs provides asynchronous file I/O for the ecewo C web framework,
+ built on libuv's thread pool.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-fs.
+
+Package: libecewo-fs0
+Source: ecewo-fs
+Version: 0.2.0+git20260906.f3cc1a7-1~aatdeb13u1
+Architecture: arm64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 90
+Depends: libc6 (>= 2.17), libecewo4 (>= 4.1.0), libuv1t64 (>= 1.4.2)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-fs
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-fs/libecewo-fs0_0.2.0+git20260906.f3cc1a7-1~aatdeb13u1_arm64.deb
+Size: 15784
+SHA256: 79e454dbaa1b7eb10f2b40aabbd614dfca8b59d53c754c89f14a5190dec08b3e
+SHA1: aed7e6ad4d7ac75a1cf4e5971649269f35ac9714
+MD5sum: 55c331b6bb6814627e91753bd40b5981
+Description: async file I/O plugin for the ecewo C web framework (runtime)
+ ecewo-fs provides asynchronous file I/O for the ecewo C web framework,
+ built on libuv's thread pool.
+ .
+ This package contains the shared library.
+
+Package: libecewo-fs0-dbgsym
+Source: ecewo-fs
+Version: 0.2.0+git20260906.f3cc1a7-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: arm64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 37
+Depends: libecewo-fs0 (= 0.2.0+git20260906.f3cc1a7-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-fs/libecewo-fs0-dbgsym_0.2.0+git20260906.f3cc1a7-1~aatdeb13u1_arm64.deb
+Size: 21240
+SHA256: 4cf75c7c7b30b22d3d27a8a896caf402e6c9294e47883755227e0eb7371eb1d2
+SHA1: d3b3cc52a79167771514b64140ae1a70b9a4e69d
+MD5sum: f0c856a7a9d0c9c662ce065bf59d8291
+Description: debug symbols for libecewo-fs0
+Build-Ids: e832b0dd864fa39e7a67bde5ccaba9f429bd9e70
+
 Package: libecewo4
 Source: ecewo
 Version: 4.1.0+git20260906.2b81bc6-1~aatdeb13u1
