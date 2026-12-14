@@ -1,3 +1,27 @@
+Package: libjwt14-doc
+Source: libjwt3
+Version: 3.8.0-1~aatdeb13u1
+Architecture: all
+Maintainer: Benjamin Collins <bcollins@libjwt.io>
+Installed-Size: 2031
+Depends: libjwt14-dev (>= 3.8.0-1~aatdeb13u1), libjwt14-dev (<< 3.8.0-1~aatdeb13u1.1~)
+Homepage: https://libjwt.io
+Priority: optional
+Section: doc
+Filename: pool/main/libj/libjwt3/libjwt14-doc_3.8.0-1~aatdeb13u1_all.deb
+Size: 315504
+SHA256: c0ffcf44dfe8459b67beae23a1805d83d7e9d2a2c53d317cf8a4bfbf390d74d6
+SHA1: 17158e659ca52423f8135f1f860b6bc39ba53f59
+MD5sum: 9f1ad75343f60bf13b0709d4c8eef6f0
+Description: C JSON Web Token Library +JWK +JWKS - documentation
+ libjwt is a library which allows you to encode and decode
+ JSON Web Tokens (JWT).
+ .
+ JSON Web Tokens are an open, industry standard RFC 7519 method for
+ representing claims securely between two parties.
+ .
+ This package contains documentation in HTML format.
+
 Package: renpy-rapt
 Version: 8.3.4-3~aatdeb13u3
 Architecture: all
