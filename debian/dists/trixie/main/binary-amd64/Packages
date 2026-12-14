@@ -76,6 +76,72 @@ MD5sum: 225f7ddd4cc57a0ebe7fd4d8b878787f
 Description: Convert LCOV coverage reports to Cobertura XML
  Ships the upstream static lcov2xml binary as /usr/bin/lcov2xml.
 
+Package: libecewo-cookie-dev
+Source: ecewo-cookie
+Version: 0.2.0+git20260906.619c349-1~aatdeb13u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 34
+Depends: libecewo-cookie0 (= 0.2.0+git20260906.619c349-1~aatdeb13u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cookie
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cookie/libecewo-cookie-dev_0.2.0+git20260906.619c349-1~aatdeb13u1_amd64.deb
+Size: 6768
+SHA256: 921b6b96f391f72acf15d05af04e54ad37e1b43b8f66425c09aa025bc67228db
+SHA1: 1fe6a3c241b584539665ca56f115e9a3385ec2e4
+MD5sum: d1afe5daad6181cebd55129ff71ad78f
+Description: cookie get/set/delete plugin for the ecewo C web framework (development files)
+ ecewo-cookie is a plugin for the ecewo C web framework providing
+ Set-Cookie/Cookie parsing and generation (Max-Age, Path, Domain,
+ Secure, HttpOnly, SameSite).
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-cookie.
+
+Package: libecewo-cookie0
+Source: ecewo-cookie
+Version: 0.2.0+git20260906.619c349-1~aatdeb13u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 38
+Depends: libc6 (>= 2.14), libecewo4 (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cookie
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cookie/libecewo-cookie0_0.2.0+git20260906.619c349-1~aatdeb13u1_amd64.deb
+Size: 8520
+SHA256: e9b6e44af1ba29999c5ce17cf8759dd35495cff1e3064034d5ab975892072056
+SHA1: 0fdd0339296c236104a2f2160f069924a140755e
+MD5sum: d468f988369169c9bed80ab87f264954
+Description: cookie get/set/delete plugin for the ecewo C web framework (runtime)
+ ecewo-cookie is a plugin for the ecewo C web framework providing
+ Set-Cookie/Cookie parsing and generation (Max-Age, Path, Domain,
+ Secure, HttpOnly, SameSite).
+ .
+ This package contains the shared library.
+
+Package: libecewo-cookie0-dbgsym
+Source: ecewo-cookie
+Version: 0.2.0+git20260906.619c349-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 28
+Depends: libecewo-cookie0 (= 0.2.0+git20260906.619c349-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-cookie/libecewo-cookie0-dbgsym_0.2.0+git20260906.619c349-1~aatdeb13u1_amd64.deb
+Size: 14088
+SHA256: f720aec4bfeb77dab365af29ed39a7ad43c10392bd49c51ed6b4157c6ff693fc
+SHA1: e2530c9bf932f86104a2b133a1004cbc16daeb15
+MD5sum: 4ec8f05bd1468badefc95f8d8aad9cc7
+Description: debug symbols for libecewo-cookie0
+Build-Ids: 688d7eea528c82b44d7a2f29fc3b0f502579ca88
+
 Package: libecewo-dev
 Source: ecewo
 Version: 4.1.0+git20260906.2b81bc6-1~aatdeb13u1
