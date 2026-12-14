@@ -76,6 +76,72 @@ MD5sum: 6d0bc88a6ffe2e610188f22147ebac0b
 Description: Convert LCOV coverage reports to Cobertura XML
  Ships the upstream static lcov2xml binary as /usr/bin/lcov2xml.
 
+Package: libecewo-cluster-dev
+Source: ecewo-cluster
+Version: 0.2.0+git20260611.7264b1e-1~aatdeb13u1
+Architecture: arm64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 41
+Depends: libecewo-cluster0 (= 0.2.0+git20260611.7264b1e-1~aatdeb13u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cluster
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cluster/libecewo-cluster-dev_0.2.0+git20260611.7264b1e-1~aatdeb13u1_arm64.deb
+Size: 7988
+SHA256: 09e06a5a40c02be90ce82624dd4a68ce7fe9dab690cde7d8416f70114af8e13d
+SHA1: 0fcd9409f1294ec5f02d2e44311beabae6574b40
+MD5sum: 07bd1e69c45e6143521adc45026a396e
+Description: multi-process clustering plugin for the ecewo C web framework (development files)
+ ecewo-cluster adds multi-process clustering to the ecewo C web framework
+ via SO_REUSEPORT, spreading incoming connections across CPU cores.
+ Linux-only (uses _GNU_SOURCE and SO_REUSEPORT).
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-cluster.
+
+Package: libecewo-cluster0
+Source: ecewo-cluster
+Version: 0.2.0+git20260611.7264b1e-1~aatdeb13u1
+Architecture: arm64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 86
+Depends: libc6 (>= 2.38), libecewo4 (>= 4.1.0), libuv1t64 (>= 1.44.1)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cluster
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cluster/libecewo-cluster0_0.2.0+git20260611.7264b1e-1~aatdeb13u1_arm64.deb
+Size: 14628
+SHA256: 2973d5c428c65ca7ad1a70d1b06b61c8beb1d1764ebc2816cc20b764b2094c61
+SHA1: 75618534e8c48e02b1bf20e3ed60aceb7e8b6f20
+MD5sum: eef2474207e77e2f8841d7248df85af2
+Description: multi-process clustering plugin for the ecewo C web framework (runtime)
+ ecewo-cluster adds multi-process clustering to the ecewo C web framework
+ via SO_REUSEPORT, spreading incoming connections across CPU cores.
+ Linux-only (uses _GNU_SOURCE and SO_REUSEPORT).
+ .
+ This package contains the shared library.
+
+Package: libecewo-cluster0-dbgsym
+Source: ecewo-cluster
+Version: 0.2.0+git20260611.7264b1e-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: arm64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 46
+Depends: libecewo-cluster0 (= 0.2.0+git20260611.7264b1e-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-cluster/libecewo-cluster0-dbgsym_0.2.0+git20260611.7264b1e-1~aatdeb13u1_arm64.deb
+Size: 29460
+SHA256: f3598bcaa85518eba7a99e973d6fe20a32ba95ea71678adee453c342595cc77e
+SHA1: 829bec2d077c3fb196c0ff2433f49a5d06295190
+MD5sum: 6645e575bbd5e410e15d7e984dbf9e93
+Description: debug symbols for libecewo-cluster0
+Build-Ids: 11f42d78beaf3f7b8ff11e3b3370a7caf3cb3637
+
 Package: libecewo-cookie-dev
 Source: ecewo-cookie
 Version: 0.2.0+git20260906.619c349-1~aatdeb13u1
