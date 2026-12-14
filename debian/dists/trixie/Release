@@ -1,7 +1,7 @@
 Origin: aat-debci-repository
 Label: aat-debci-repository
 Codename: trixie
-Date: Mon, 14 Dec 2026 20:45:21 UTC
+Date: Mon, 14 Dec 2026 21:15:59 UTC
 Architectures: amd64 arm64 armel armhf i386 ppc64el riscv64 s390x
 Components: main
 MD5Sum:
@@ -14,8 +14,8 @@ MD5Sum:
  b9e6421f725f362671c699e024e987eb 24998 main/binary-armel/Packages
  50bc46533000c8c69399f7141245f953 6765 main/binary-armel/Packages.gz
  0b5eb9394de4718099a39501d775c2e4 93 main/binary-armel/Release
- 1c84f73f58476522e181beb7d99dc5f0 35872 main/binary-armhf/Packages
- 90195851bb90715b05f666d7035e5b72 9571 main/binary-armhf/Packages.gz
+ 58665fbfc263bd9496e733c4908c3f2f 38672 main/binary-armhf/Packages
+ 4141d72809c7d2449e0dc4a7721edaae 10146 main/binary-armhf/Packages.gz
  e4d3765a330dcb242322ab7be18e81d3 93 main/binary-armhf/Release
  1f1577d264c504dde1434c4f764f0164 28427 main/binary-i386/Packages
  19cc066e17f8eea57a1ecbedb9e3019a 7599 main/binary-i386/Packages.gz
@@ -39,8 +39,8 @@ SHA1:
  569bdd7c1da19a5353111a3ab61ddfe20a2e0875 24998 main/binary-armel/Packages
  516e21e9976847bdb00129db71373649a45094b9 6765 main/binary-armel/Packages.gz
  bed268151ccf4e8d956adb25b5763cca7053f7bd 93 main/binary-armel/Release
- 399b64308f5cb988fba6fc9efe5892f93e43dc7a 35872 main/binary-armhf/Packages
- a439dc2860045eb1ea177d4d875cb2e34673bfe2 9571 main/binary-armhf/Packages.gz
+ ad51953fb576795922949b2673e9089d1b37ab7f 38672 main/binary-armhf/Packages
+ 9463a9cff0233a7c49a6b16c1f3ed3a06f5a97dd 10146 main/binary-armhf/Packages.gz
  86b2036a919ff7e668f783e1634a847cc62f2811 93 main/binary-armhf/Release
  a8064cc24be105c8b1493e1fec73a44ddc4403c0 28427 main/binary-i386/Packages
  476721d6867a6c7a49992c81c5d3da0f49ac5912 7599 main/binary-i386/Packages.gz
@@ -64,8 +64,8 @@ SHA256:
  46911bee75926080d6f135c22baa31156c171101f080ce8e9a0b3522b6b9f7ae 24998 main/binary-armel/Packages
  06643d498a4b7270dd95e74e72971fd73cd40e55443745d1ce6ec4404a7ab9d5 6765 main/binary-armel/Packages.gz
  e4f5aa098cae1a01df9f756f56f6e81a50cffcbe448d8201a6865b5363361f23 93 main/binary-armel/Release
- d767b0f7502ee4fb389506088691ced1b9702f77a4d4029b10c957b2a604a380 35872 main/binary-armhf/Packages
- be28744ef621f472748e884b9648c148956cce69c5c77cf8d1f847290c703387 9571 main/binary-armhf/Packages.gz
+ 00bc432dfc6c64ae455f0f9e4eec9e0d1a4aa9e436fbcecf544af9f63d86bd73 38672 main/binary-armhf/Packages
+ cf32a14b07597636074f77f62f33e1ca6d88860c2f2927e453ba6b596dead138 10146 main/binary-armhf/Packages.gz
  20300c53257fa5225faaac1ed19b871641a282042a2b7c4c4710f26e809cc764 93 main/binary-armhf/Release
  194d43c17d40a88b4311d2b9c3ec7ce31d4cdf9bb2235a713ceebda2bcfa169b 28427 main/binary-i386/Packages
  b3b7cc62c1bde8065e26fd0719523537bc7bb23bc4f3c4c0b84d4136aa1e8127 7599 main/binary-i386/Packages.gz
