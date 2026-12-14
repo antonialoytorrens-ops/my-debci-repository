@@ -1,3 +1,69 @@
+Package: libecewo-cookie-dev
+Source: ecewo-cookie
+Version: 0.2.0+git20260906.619c349-1~aatdeb14u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 34
+Depends: libecewo-cookie0 (= 0.2.0+git20260906.619c349-1~aatdeb14u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cookie
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cookie/libecewo-cookie-dev_0.2.0+git20260906.619c349-1~aatdeb14u1_amd64.deb
+Size: 6772
+SHA256: 4eb8de4aad45933a7c20b52aa33c660366f9a3bbd64cd9b0f7124e822a762290
+SHA1: 97d060632897ee2a6a1ef9b6588f75e3afb2b8b0
+MD5sum: d161fa0cfa70bb4355df696712af2bc5
+Description: cookie get/set/delete plugin for the ecewo C web framework (development files)
+ ecewo-cookie is a plugin for the ecewo C web framework providing
+ Set-Cookie/Cookie parsing and generation (Max-Age, Path, Domain,
+ Secure, HttpOnly, SameSite).
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-cookie.
+
+Package: libecewo-cookie0
+Source: ecewo-cookie
+Version: 0.2.0+git20260906.619c349-1~aatdeb14u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 38
+Depends: libc6 (>= 2.14), libecewo4 (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cookie
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cookie/libecewo-cookie0_0.2.0+git20260906.619c349-1~aatdeb14u1_amd64.deb
+Size: 8884
+SHA256: 82064a560a1415824c92d24808614de8c1f461f42a666bbf1fba7f81c679d4c4
+SHA1: 24d5c3d3c29e518a3867a8bfba18a2a1bc22ff4e
+MD5sum: 0b1c0775a371688aad4be29a146740f4
+Description: cookie get/set/delete plugin for the ecewo C web framework (runtime)
+ ecewo-cookie is a plugin for the ecewo C web framework providing
+ Set-Cookie/Cookie parsing and generation (Max-Age, Path, Domain,
+ Secure, HttpOnly, SameSite).
+ .
+ This package contains the shared library.
+
+Package: libecewo-cookie0-dbgsym
+Source: ecewo-cookie
+Version: 0.2.0+git20260906.619c349-1~aatdeb14u1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 28
+Depends: libecewo-cookie0 (= 0.2.0+git20260906.619c349-1~aatdeb14u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-cookie/libecewo-cookie0-dbgsym_0.2.0+git20260906.619c349-1~aatdeb14u1_amd64.deb
+Size: 14712
+SHA256: 62346ce2ee6b324c9c58776673b3c653461765a93b1fa8fe6819573728d2ea88
+SHA1: d2ed9f1513ae20450142350d70c2af2a349970a8
+MD5sum: 26a8422b79f6dab04aa655623705de54
+Description: debug symbols for libecewo-cookie0
+Build-Ids: 4187aee304258c366d14ea9e8707f933d0523ea9
+
 Package: libecewo-dev
 Source: ecewo
 Version: 4.1.0+git20260906.2b81bc6-1~aatdeb14u1
