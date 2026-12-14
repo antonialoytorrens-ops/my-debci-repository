@@ -1,3 +1,73 @@
+Package: libecewo-dev
+Source: ecewo
+Version: 4.1.0+git20260906.2b81bc6-1~aatdeb14u1
+Architecture: arm64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 68
+Depends: libecewo4 (= 4.1.0+git20260906.2b81bc6-1~aatdeb14u1)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo/libecewo-dev_4.1.0+git20260906.2b81bc6-1~aatdeb14u1_arm64.deb
+Size: 15044
+SHA256: fdbdf8cab4e952e5b06b9df5c9e8c47ff8432a74cd8166715b41a119c65adfdb
+SHA1: 62c2813e8838823f11b650e1aba0265f4b2c0231
+MD5sum: 746bc926c2c96c0fdaef8abae451d5cf
+Description: asynchronous single-threaded C web framework (development files)
+ ecewo is an asynchronous, single-threaded, Express.js-style C web
+ framework built on libuv (event loop), llhttp (HTTP/1.1 parsing) and a
+ vendored rax radix-tree router, with a custom arena allocator.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications and ecewo plugin modules against
+ libecewo. libuv/llhttp are private implementation dependencies (not
+ exposed by ecewo.h) so they are not pulled in here.
+
+Package: libecewo4
+Source: ecewo
+Version: 4.1.0+git20260906.2b81bc6-1~aatdeb14u1
+Architecture: arm64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 155
+Depends: libc6 (>= 2.29), libllhttp9.4 (>= 9.3.0), libuv1t64 (>= 1.4.2)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo/libecewo4_4.1.0+git20260906.2b81bc6-1~aatdeb14u1_arm64.deb
+Size: 40976
+SHA256: 11fa192c26f8011b38c99dcbc147c98b7dead5efab4fd0ed6200c668c2bf0839
+SHA1: 1f7a1a7d03bfc45b1be8de0635b23fe7e6fa29a5
+MD5sum: 7efa504e75e4a14fc3a1bae3bc2cc324
+Description: asynchronous single-threaded C web framework (runtime)
+ ecewo is an asynchronous, single-threaded, Express.js-style C web
+ framework built on libuv (event loop), llhttp (HTTP/1.1 parsing) and a
+ vendored rax radix-tree router, with a custom arena allocator. The
+ public API is a single header (ecewo.h) and every public symbol is
+ ecewo_*-prefixed; types are opaque for ABI/FFI safety.
+ .
+ This package contains the shared library.
+
+Package: libecewo4-dbgsym
+Source: ecewo
+Version: 4.1.0+git20260906.2b81bc6-1~aatdeb14u1
+Auto-Built-Package: debug-symbols
+Architecture: arm64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 226
+Depends: libecewo4 (= 4.1.0+git20260906.2b81bc6-1~aatdeb14u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo/libecewo4-dbgsym_4.1.0+git20260906.2b81bc6-1~aatdeb14u1_arm64.deb
+Size: 124040
+SHA256: 2453503c677e45205b607d2392a7ef21bf6f5d3603e234a0ee476759fef2a9e4
+SHA1: 2924271cc636f1c23c2d77b4a13ec82730779567
+MD5sum: 00f8eb796a68f4194f5eefa4043abd2c
+Description: debug symbols for libecewo4
+Build-Ids: 0556a5171265dc3f8b93c476b81d929aa49750cf
+
 Package: renpy-rapt
 Version: 8.3.4-3~aatdeb14u3
 Architecture: all
