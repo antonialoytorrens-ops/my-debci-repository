@@ -1,7 +1,7 @@
 Origin: aat-debci-repository
 Label: aat-debci-repository
 Codename: forky
-Date: Tue, 15 Dec 2026 08:32:28 UTC
+Date: Tue, 15 Dec 2026 08:47:03 UTC
 Architectures: amd64 arm64 armel armhf i386 ppc64el riscv64 s390x
 Components: main
 MD5Sum:
@@ -14,8 +14,8 @@ MD5Sum:
  560297b85d4b6e9130395d5ab715cb7c 4288 main/binary-armel/Packages
  32cdb49e006d754814f06de28bdd9279 1750 main/binary-armel/Packages.gz
  0b5eb9394de4718099a39501d775c2e4 93 main/binary-armel/Release
- 9eacc2a76842f25313f08984bcda2baa 30259 main/binary-armhf/Packages
- bf8434f62f35f399e8913cc4ebff5c3d 7390 main/binary-armhf/Packages.gz
+ f36855c1eeccc66464375a3e4d31342b 33148 main/binary-armhf/Packages
+ d6eec06804471b12a1600ea67adc4ba5 7931 main/binary-armhf/Packages.gz
  e4d3765a330dcb242322ab7be18e81d3 93 main/binary-armhf/Release
  7890089dca2d2d7966a51870bae6f898 33090 main/binary-i386/Packages
  c793afca74b190266ca900b4f71c03fa 7937 main/binary-i386/Packages.gz
@@ -39,8 +39,8 @@ SHA1:
  7b37a6df783cdfa5d3ba666f53d7319f8582028f 4288 main/binary-armel/Packages
  f2bee69a9ded569c00a38ad60f61c761d67b6fbe 1750 main/binary-armel/Packages.gz
  bed268151ccf4e8d956adb25b5763cca7053f7bd 93 main/binary-armel/Release
- 8b265dc921cad8c17916771a69966f3ac9d663f3 30259 main/binary-armhf/Packages
- 4ff8745dcf94124bc111d929422ae253b6333016 7390 main/binary-armhf/Packages.gz
+ cc6e2aafe4fecc6e778a0647f368e6a2524a6055 33148 main/binary-armhf/Packages
+ 90519712bddcda69fcaa3726ca662b27f071b763 7931 main/binary-armhf/Packages.gz
  86b2036a919ff7e668f783e1634a847cc62f2811 93 main/binary-armhf/Release
  90b4bbecf7145fced2a95f62448cf656c5c4d085 33090 main/binary-i386/Packages
  de02b018536df74341fcc5cbc47f33cf2be36250 7937 main/binary-i386/Packages.gz
@@ -64,8 +64,8 @@ SHA256:
  d3c37f1999f757bdb5d15a415612b11c23711618152769087c9a422a654426f3 4288 main/binary-armel/Packages
  8905e88adab95c7f76d0062d8281fffee329f805309957dbe5d80db199522979 1750 main/binary-armel/Packages.gz
  e4f5aa098cae1a01df9f756f56f6e81a50cffcbe448d8201a6865b5363361f23 93 main/binary-armel/Release
- adaaae4a4b24838a34ef5b9d54e8ad900579773e26e4629a6f31b96313af524a 30259 main/binary-armhf/Packages
- bddd275d7869f9fbdf7a6fbd0bf8ac76591c3b46b5fc35aac869920445a46056 7390 main/binary-armhf/Packages.gz
+ 1b5d052a3c9f2e122b28ac46be6971f54d371d97eda08ad962c6b472eae6cfed 33148 main/binary-armhf/Packages
+ 5623fa97998063c0d893d20dd5595c3c4a0b27ba51e899f140c115994d1d55e9 7931 main/binary-armhf/Packages.gz
  20300c53257fa5225faaac1ed19b871641a282042a2b7c4c4710f26e809cc764 93 main/binary-armhf/Release
  b894bd2dcdbfcbddf2d16e37c7540a5d069963f0a65c67bc673b955cb0f15751 33090 main/binary-i386/Packages
  5d87c536f36606243b92bd755052804c34b06c3ab51c933cb274d6c9ea79d558 7937 main/binary-i386/Packages.gz
