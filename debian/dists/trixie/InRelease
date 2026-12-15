@@ -4,12 +4,12 @@ Hash: SHA512
 Origin: aat-debci-repository
 Label: aat-debci-repository
 Codename: trixie
-Date: Tue, 15 Dec 2026 11:01:07 UTC
+Date: Tue, 15 Dec 2026 12:21:53 UTC
 Architectures: amd64 arm64 armel armhf i386 ppc64el riscv64 s390x
 Components: main
 MD5Sum:
- 1c9f79ac3f5d4e97e4ca1a4f2d0c6435 45632 main/binary-amd64/Packages
- bafc85be062717c90066e41b7db5e76a 11498 main/binary-amd64/Packages.gz
+ 8716dd998f8df3cdfd0d4c288aa0a626 48402 main/binary-amd64/Packages
+ c58ea87376c51374c6d4ebc23770210a 12212 main/binary-amd64/Packages.gz
  99db3945c366da6329beaa52ca97329c 93 main/binary-amd64/Release
  bd27af72b171b15c6b3dacf8b396b51c 44200 main/binary-arm64/Packages
  63c778933bb16a43fca7500673798138 10957 main/binary-arm64/Packages.gz
@@ -33,8 +33,8 @@ MD5Sum:
  846209e67c1f6d0134fdf28f689439fe 3062 main/binary-s390x/Packages.gz
  13a92e7a901ea29d2896a28a74c6d0b2 93 main/binary-s390x/Release
 SHA1:
- e263ea50a12bcd721d3b368cafb472a335bd6ce8 45632 main/binary-amd64/Packages
- b90e2f1ca70d84bff73ea45a07d52f08a8e80dbc 11498 main/binary-amd64/Packages.gz
+ 2ba547a906b6cec12e759fac08331871fe2547fe 48402 main/binary-amd64/Packages
+ 2c0eb057b4535bd5a0c3cbf914155df44e57b129 12212 main/binary-amd64/Packages.gz
  412ae9903709961a63a853c47781afd47745868e 93 main/binary-amd64/Release
  9068a36cadf8188d1e08c97eaef3dc6d005a4590 44200 main/binary-arm64/Packages
  89383e996c7bf16b195bdb6ab485796e105cbc6a 10957 main/binary-arm64/Packages.gz
@@ -58,8 +58,8 @@ SHA1:
  85dae6ccbf32b6299b9229f3c6c1cc39f24dbf68 3062 main/binary-s390x/Packages.gz
  167cf461c4deaab298b1d025bfa71691f78d7f1b 93 main/binary-s390x/Release
 SHA256:
- 19b674cdf3ac1e5a0a41af520947f9c76df3d8910da3712c6556423a7cf8e5b1 45632 main/binary-amd64/Packages
- 225f3588bb72392cd250d8a537f56e4cf58acdfefab8cc82294ea7bcbb814187 11498 main/binary-amd64/Packages.gz
+ 2f6db37630f6360a6d319773c05654eaceef04be05af4b4ad392d06dc5e3b18c 48402 main/binary-amd64/Packages
+ 2620892f54ca151bedfa5954789ea51c081f344786065977c3a909f620eb2e06 12212 main/binary-amd64/Packages.gz
  fb2c9b6d5d2e82337d6b533e380b8912cc4a7bf2edb651e9c84595f128341cd6 93 main/binary-amd64/Release
  c7869ba399f0a1ae5a74484c55c6ea368022161b740534f0bb985a1796221d51 44200 main/binary-arm64/Packages
  5b23f0cdac500f69733980c435af695f0ec9af2840f8bdcac010d7bfbaf6bfe7 10957 main/binary-arm64/Packages.gz
@@ -84,17 +84,17 @@ SHA256:
  90ee000b684ee733890f09c4b066fd7d6e9bd657e28379d50523f12624da93c1 93 main/binary-s390x/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE1EuIPJyEFAFMxYiRi60lJfwT8XQFAmshHfMACgkQi60lJfwT
-8XR3IA/+Ou+CyDyxCZFIWxHytjye2v4qktu1S7wmIbcoZfYyRfNaNTmrmoTa3Bbn
-FWsP0sqPU+DEHe2ulhDy0qmHmTa6BMeL0RCF/i68/1k+zWZyxAHj0kEChjKZtytF
-6JrVMCWlK7TVJAvVMFfyH8SyWTDpFO2IS1s7vuZIQEgeWO7iXjAcN3bIwTSSrhG8
-LEY1D7tW82Av2Z9zGknMlXI9VIWEBT3E8g69HT5Y1wznXQ3MMprvfNIajcY+8Zoy
-yiwvH3kUlpGrCtGslQE/Au7HfiIPLIhDwG9tTuraPqSTvGDiI12jhdrRsDLlXqaO
-WLWcEZFE9t/tF1lNkn1eHyfbpSLOyGdcYuDBRPEYsAcTpELaBu3b0+Ab114hOH03
-gtWctPuKpkgak9KYRgFndB2pfqFwAy8zXWjH+6utG+/7yggg9f+jcv9PTkssTM00
-IeQlFDy3k/ZIVdtVczekk92ozHzFMCNXur13PxGgrPrB/+Z/d9fb+7lCuh0YVnIU
-FvCfBSuZ1z9OnwV6fxhY4RF/GoxKpG02GfYE1EiajwQcHdLay7XuKCxVkkgCzWxv
-APmPs0TbPPCZDKTq3E+d8ygS3zyh2oBaXSOUr35K+1tIXKKJHxOBbOtl7MfwLW4+
-eNNtE0S+4msowr/uNYNNmtaMzauWOCB2ynX2MymawpXIm1o+MPs=
-=g2XF
+iQIzBAEBCgAdFiEE1EuIPJyEFAFMxYiRi60lJfwT8XQFAmshMOIACgkQi60lJfwT
+8XT92hAAhVWyxFJ06LmdTIL99NLSYIhdWldvv3J1qsb0YwrBZQBpelR+Cvc/xeGY
+7ez6xSTDDL2rvqe5M7n4uEiO7hztK+KCimftsUN2p2B2rYcaITObONCE8WSiCsWM
++7z3n3GNSk3QLls7QEWCrBUnQWHRmK01yUWC6pqBdJJFx7dfJ8/hBARxVd9j7uAC
+jpYJLKbkuSXOalJbWT7dOWt0y+Q0Q0RaL6Q7eOsJD9QhyGaveaEx9YDerV6sp+5s
+bEWqLcfLc5ONyiBcMO/I7B0Xc3mciHlCFtWGkU0qX1gYTPbb/lwVMvjVq0u+fAgc
+6iNn/qUc+lLskUyMlnqFfmJyBZtr13WmXccTDe30VE9dQ09BRXqeRoq1VLDu9DmC
+7pFRlRFEFU44pjS8/AN3TBPCeNBxZkwvtk9ky5gq606aCqupUtR9d1wk8oltsJqZ
+oakwwCWfcAr2OEs3y3FEagyQXMDqRDOXrrEXMejQNO4bCKZlQamRhoDdblJhJnTm
+/MUUwEVLiGWEJ24NxCUfjz1N1uTy6ZAs6awAf2prNthKw71vALjNeFRNen1sJ4LR
+wFL8Jpu8SPwJgmPoysQ9ndB1SbjGdKH+0KfMyuEqTrK4Qor9MsCxOMRAaJjgn8Ih
+rSIo7ZPK9y7Z9u1cSwIu5wZKiC4Ir1DLBNDDqdX6jhQ4U06vNPg=
+=0PVV
 -----END PGP SIGNATURE-----
