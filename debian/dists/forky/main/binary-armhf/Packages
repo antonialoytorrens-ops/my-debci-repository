@@ -412,6 +412,74 @@ MD5sum: 221ec3470e118a79a1aedea49b887cb7
 Description: debug symbols for libecewo-https0
 Build-Ids: 0b624b4d4f9f2dff74525cb1dc3f002833888839
 
+Package: libecewo-mock-dev
+Source: ecewo-mock
+Version: 0.3.0+git20260622.df5de78-1~aatdeb14u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 32
+Depends: libecewo-mock0 (= 0.3.0+git20260622.df5de78-1~aatdeb14u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-mock
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-mock/libecewo-mock-dev_0.3.0+git20260622.df5de78-1~aatdeb14u1_armhf.deb
+Size: 6264
+SHA256: 7301b9e4c49f081ccaca14f2e62ef3c37b3da081e70f534774015e020aa1a282
+SHA1: 818b768d1ae9c023f42f002da2a4208f693c7dee
+MD5sum: 4dfdc11bc19d153e6c6a5ff88959d629
+Description: HTTP mocking/test harness for the ecewo C web framework (development files)
+ ecewo-mock is a test-support plugin for the ecewo C web framework: it
+ spins up a real server on a test port and provides request()/MockParams
+ helpers, used by the test suites of other ecewo plugins and by
+ application developers testing their own ecewo apps.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build tests against libecewo-mock.
+
+Package: libecewo-mock0
+Source: ecewo-mock
+Version: 0.3.0+git20260622.df5de78-1~aatdeb14u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 84
+Depends: libc6 (>= 2.38), libecewo4 (>= 4.1.0), libuv1t64 (>= 1.34.2)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-mock
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-mock/libecewo-mock0_0.3.0+git20260622.df5de78-1~aatdeb14u1_armhf.deb
+Size: 9600
+SHA256: 270843d8af676ce7a06a16cc8bff3fc3caf2108a3262b8e09061940404bdae32
+SHA1: 8ad528595c398922b9100b18778d0bb2529f3255
+MD5sum: b116512981a0422175036dd35827e331
+Description: HTTP mocking/test harness for the ecewo C web framework (runtime)
+ ecewo-mock is a test-support plugin for the ecewo C web framework: it
+ spins up a real server on a test port and provides request()/MockParams
+ helpers, used by the test suites of other ecewo plugins and by
+ application developers testing their own ecewo apps.
+ .
+ This package contains the shared library.
+
+Package: libecewo-mock0-dbgsym
+Source: ecewo-mock
+Version: 0.3.0+git20260622.df5de78-1~aatdeb14u1
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 34
+Depends: libecewo-mock0 (= 0.3.0+git20260622.df5de78-1~aatdeb14u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-mock/libecewo-mock0-dbgsym_0.3.0+git20260622.df5de78-1~aatdeb14u1_armhf.deb
+Size: 20760
+SHA256: 44abf9380ba4e0bd55f0a83a2cbb7903ccd48358b0f62a9f58032291d6047ebd
+SHA1: 916af32fe24a6c1bf2f1edd518312acac43aae56
+MD5sum: e1d55c9df7cefc6462e8d348ca91e4b6
+Description: debug symbols for libecewo-mock0
+Build-Ids: f8480b42104381936e149f7820c841a7157c015b
+
 Package: libecewo4
 Source: ecewo
 Version: 4.1.0+git20260906.2b81bc6-1~aatdeb14u1
