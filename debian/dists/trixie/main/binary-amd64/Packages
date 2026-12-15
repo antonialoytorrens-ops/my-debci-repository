@@ -558,6 +558,72 @@ MD5sum: 02e48d0d74016beafd43d3cd5389e871
 Description: debug symbols for libecewo-mock0
 Build-Ids: ae7e905a565545f9bf9712f7e1def127377695cb
 
+Package: libecewo-ws-dev
+Source: ecewo-ws
+Version: 0.1.0+git20260906.f661f45-1~aatdeb13u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 42
+Depends: libecewo-ws0 (= 0.1.0+git20260906.f661f45-1~aatdeb13u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-ws
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-ws/libecewo-ws-dev_0.1.0+git20260906.f661f45-1~aatdeb13u1_amd64.deb
+Size: 8496
+SHA256: 1936f70eade8da302a3e446f33da3fd885139d07679651406905b76aee7b12eb
+SHA1: eab71864fed2e7cc48ce649d7446a7d1ef5fee04
+MD5sum: d447f36c1fbc9abc99036e1fe0c4509e
+Description: WebSocket server plugin for the ecewo C web framework (development files)
+ ecewo-ws implements a WebSocket (RFC 6455) server on top of ecewo's
+ HTTP connection-takeover API.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-ws. libuv1-dev is a
+ private implementation dependency (not exposed by the public header) so
+ it is not pulled in here.
+
+Package: libecewo-ws0
+Source: ecewo-ws
+Version: 0.1.0+git20260906.f661f45-1~aatdeb13u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 52
+Depends: libc6 (>= 2.14), libecewo4 (>= 4.1.0), libuv1t64 (>= 1.4.2)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-ws
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-ws/libecewo-ws0_0.1.0+git20260906.f661f45-1~aatdeb13u1_amd64.deb
+Size: 20152
+SHA256: a1d036fdd26cc992ecf33909eabf4f4440014be62ce9a0f3988dec09aa5e2fbd
+SHA1: ceab434f3521ffc1d1fd668c785ddc00ab76d0ec
+MD5sum: 3f899064e8543cdff67373ae303e3e2a
+Description: WebSocket server plugin for the ecewo C web framework (runtime)
+ ecewo-ws implements a WebSocket (RFC 6455) server on top of ecewo's
+ HTTP connection-takeover API.
+ .
+ This package contains the shared library.
+
+Package: libecewo-ws0-dbgsym
+Source: ecewo-ws
+Version: 0.1.0+git20260906.f661f45-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 41
+Depends: libecewo-ws0 (= 0.1.0+git20260906.f661f45-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-ws/libecewo-ws0-dbgsym_0.1.0+git20260906.f661f45-1~aatdeb13u1_amd64.deb
+Size: 26724
+SHA256: fb36842956b479012a4b6995262fa0b0702cf565db014f9c0d75e545b4635bd4
+SHA1: 576d1f4d8dd1cde1c77eab96d206400a4d8e8e58
+MD5sum: aa7130b04e2c7d74aa886fa45241a82b
+Description: debug symbols for libecewo-ws0
+Build-Ids: a7b2e4dc5bf854fbefd7b6818060591cddc883e3
+
 Package: libecewo4
 Source: ecewo
 Version: 4.1.0+git20260906.2b81bc6-1~aatdeb13u1
