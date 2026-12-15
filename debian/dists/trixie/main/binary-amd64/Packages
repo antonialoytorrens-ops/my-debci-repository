@@ -558,6 +558,72 @@ MD5sum: 02e48d0d74016beafd43d3cd5389e871
 Description: debug symbols for libecewo-mock0
 Build-Ids: ae7e905a565545f9bf9712f7e1def127377695cb
 
+Package: libecewo-multipart-dev
+Source: ecewo-multipart
+Version: 0.1.0+git20260906.2a0aa37-1~aatdeb13u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 36
+Depends: libecewo-multipart0 (= 0.1.0+git20260906.2a0aa37-1~aatdeb13u1), libecewo-dev (>= 4.1.0), libecewo-fs-dev (>= 0.2.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-multipart
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-multipart/libecewo-multipart-dev_0.1.0+git20260906.2a0aa37-1~aatdeb13u1_amd64.deb
+Size: 7124
+SHA256: 69b7019469ebbbf08b54513b1a3ba24ccf82104599fe5453b01f0702807cb697
+SHA1: aae4609bdc1137d8f6e88315585d5c519e9bfd02
+MD5sum: a13807769215fe3b82e069b2d324ec35
+Description: multipart/form-data parsing plugin for the ecewo C web framework (development files)
+ ecewo-multipart parses multipart/form-data payloads (file uploads) for
+ the ecewo C web framework, similar to multer for Express.js. Built on
+ top of ecewo-fs for disk-storage support.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-multipart.
+
+Package: libecewo-multipart0
+Source: ecewo-multipart
+Version: 0.1.0+git20260906.2a0aa37-1~aatdeb13u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 47
+Depends: libc6 (>= 2.14), libecewo-fs0 (>= 0.2.0+git20260906.f3cc1a7), libecewo4 (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-multipart
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-multipart/libecewo-multipart0_0.1.0+git20260906.2a0aa37-1~aatdeb13u1_amd64.deb
+Size: 16132
+SHA256: 19c67c6b2138d6b8b22fe560646b502988ad5079a01b5c8cc21d4ec97340d8f3
+SHA1: 167d290678f61612c7d82d48ee7852a3c2dbcd7c
+MD5sum: 328e01e66af9a1d46bf6bd4e72271784
+Description: multipart/form-data parsing plugin for the ecewo C web framework (runtime)
+ ecewo-multipart parses multipart/form-data payloads (file uploads) for
+ the ecewo C web framework, similar to multer for Express.js. Built on
+ top of ecewo-fs for disk-storage support.
+ .
+ This package contains the shared library.
+
+Package: libecewo-multipart0-dbgsym
+Source: ecewo-multipart
+Version: 0.1.0+git20260906.2a0aa37-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 42
+Depends: libecewo-multipart0 (= 0.1.0+git20260906.2a0aa37-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-multipart/libecewo-multipart0-dbgsym_0.1.0+git20260906.2a0aa37-1~aatdeb13u1_amd64.deb
+Size: 27916
+SHA256: 41277a6b5da10dec234875e083954f5dbea0e38c18a8295d7be4985e045e0e2c
+SHA1: d39c57f9477c821e5ef9852ecc754cec9af0ab75
+MD5sum: 6044d6b2d6720868b34b79a224206345
+Description: debug symbols for libecewo-multipart0
+Build-Ids: 184673b0c1752f1e7474974d8bfa5d410cd43b6a
+
 Package: libecewo-postgres-dev
 Source: ecewo-postgres
 Version: 0.2.0+git20260906.fe801ea-1~aatdeb13u1
