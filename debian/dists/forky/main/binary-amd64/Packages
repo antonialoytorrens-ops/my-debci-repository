@@ -348,6 +348,70 @@ MD5sum: ad05097d9ba8b2ecb03dd0973996a3f2
 Description: debug symbols for libecewo-helmet0
 Build-Ids: ddcc6ea347bfed0acd026455461bf76c96c8a793
 
+Package: libecewo-https-dev
+Source: ecewo-https
+Version: 0.1.0+git20260611.32b5cf7-1~aatdeb14u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 35
+Depends: libecewo-https0 (= 0.1.0+git20260611.32b5cf7-1~aatdeb14u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-https
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-https/libecewo-https-dev_0.1.0+git20260611.32b5cf7-1~aatdeb14u1_amd64.deb
+Size: 6964
+SHA256: 951668fda55ecb3202eaf94bfc87966cad921d67de5671e7cda10c60c9aa7599
+SHA1: fe9b46893eba36715e0136b427650afd4a37ab95
+MD5sum: 6d888e07dbb3abcd3ec735df2a0ab750
+Description: TLS termination plugin for the ecewo C web framework (development files)
+ ecewo-https adds encrypted connections (TLS/SSL) to the ecewo C web
+ framework. This package is built with the OpenSSL backend.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-https.
+
+Package: libecewo-https0
+Source: ecewo-https
+Version: 0.1.0+git20260611.32b5cf7-1~aatdeb14u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 47
+Depends: libc6 (>= 2.14), libecewo4 (>= 4.1.0), libssl3t64 (>= 3.0.0), libuv1t64 (>= 1.4.2)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-https
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-https/libecewo-https0_0.1.0+git20260611.32b5cf7-1~aatdeb14u1_amd64.deb
+Size: 15812
+SHA256: 2b4b78438720702d8c91efe8a9d9c5767966b5df5e70cc3b6421ca5df48e163e
+SHA1: 7ef121cd98a2a58ab847a085469edd844db3a2d9
+MD5sum: 8d3b3cd03719d5dff22c5c85d5199fc0
+Description: TLS termination plugin for the ecewo C web framework (runtime)
+ ecewo-https adds encrypted connections (TLS/SSL) to the ecewo C web
+ framework. This package is built with the OpenSSL backend.
+ .
+ This package contains the shared library.
+
+Package: libecewo-https0-dbgsym
+Source: ecewo-https
+Version: 0.1.0+git20260611.32b5cf7-1~aatdeb14u1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 42
+Depends: libecewo-https0 (= 0.1.0+git20260611.32b5cf7-1~aatdeb14u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-https/libecewo-https0-dbgsym_0.1.0+git20260611.32b5cf7-1~aatdeb14u1_amd64.deb
+Size: 26492
+SHA256: 9096101c71b866d9d2e7a81c5b9f81060a87ab7e4d208b66711ab22ab0896b08
+SHA1: 1aa9baf8ddadab4b075e5ea85fd6d239c23d934b
+MD5sum: 0a7b1b90d64cd9096db4105fc4ab297a
+Description: debug symbols for libecewo-https0
+Build-Ids: 183ff5571febcfea6206e1d4213e5332a63a2f03
+
 Package: libecewo4
 Source: ecewo
 Version: 4.1.0+git20260906.2b81bc6-1~aatdeb14u1
