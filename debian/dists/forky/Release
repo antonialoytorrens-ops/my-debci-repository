@@ -1,12 +1,12 @@
 Origin: aat-debci-repository
 Label: aat-debci-repository
 Codename: forky
-Date: Tue, 15 Dec 2026 14:58:03 UTC
+Date: Tue, 15 Dec 2026 17:09:39 UTC
 Architectures: amd64 arm64 armel armhf i386 ppc64el riscv64 s390x
 Components: main
 MD5Sum:
- 6b2be4f3a72f24e0b4874c69e867b425 38654 main/binary-amd64/Packages
- 85eaabec50e19d99a1206ea981b13ba7 8996 main/binary-amd64/Packages.gz
+ f563fa1961d3c71822dbebe6ad6518b4 41536 main/binary-amd64/Packages
+ 2f34dc73fcb37a0fc1972cd9cafcec9f 9536 main/binary-amd64/Packages.gz
  99db3945c366da6329beaa52ca97329c 93 main/binary-amd64/Release
  93964e03b609ab3b6edac464a3a13fc7 38655 main/binary-arm64/Packages
  7287b23e16fe4f47e14cda1e2a17c1e4 9008 main/binary-arm64/Packages.gz
@@ -30,8 +30,8 @@ MD5Sum:
  9492a845638ffdc9b897a50d6d7bcbf0 2231 main/binary-s390x/Packages.gz
  13a92e7a901ea29d2896a28a74c6d0b2 93 main/binary-s390x/Release
 SHA1:
- 790768ed9c3cc788a519562b0db482eb506d7475 38654 main/binary-amd64/Packages
- cf19190c73aed120ef58b804af3726054fc60f47 8996 main/binary-amd64/Packages.gz
+ 51a8bb92073bd3b274267d3b630be0579eae8465 41536 main/binary-amd64/Packages
+ 5c7fd533224eb39301daf21918cf9e1e7ebf9124 9536 main/binary-amd64/Packages.gz
  412ae9903709961a63a853c47781afd47745868e 93 main/binary-amd64/Release
  eb665684ba766c2e590c180750416dc602ce479e 38655 main/binary-arm64/Packages
  f5d7910307f61aa22726e22ca26e5888e9e291c0 9008 main/binary-arm64/Packages.gz
@@ -55,8 +55,8 @@ SHA1:
  f6bde0a34ca24ffde5be0ba20209f35f338f21e2 2231 main/binary-s390x/Packages.gz
  167cf461c4deaab298b1d025bfa71691f78d7f1b 93 main/binary-s390x/Release
 SHA256:
- 87d5b49c46d061afe7ebee4ba965c05f30f3b8436912efc28f0671f7ab60b10a 38654 main/binary-amd64/Packages
- 6b1f7e22b28a7f5898a2ed0c9664041b299dfed8ee28da0a24744b384eb0faca 8996 main/binary-amd64/Packages.gz
+ 87ff4ff77748b8b47cb6d98830f2869bca501cfdfa818bd6902b9d3d0ed4f648 41536 main/binary-amd64/Packages
+ 353ae3b2b62fc3c3a2116c7f23da97cb49fca4eb0294b108dc5914f0c6a194a7 9536 main/binary-amd64/Packages.gz
  fb2c9b6d5d2e82337d6b533e380b8912cc4a7bf2edb651e9c84595f128341cd6 93 main/binary-amd64/Release
  2f9348b18539dfee6a4226cd219e33849b427587200fe5de99b8397f7c881e63 38655 main/binary-arm64/Packages
  7999da70caf5ad2b923fa74d98eab0ab1d6a85095b38ee06382b7981ab7e3940 9008 main/binary-arm64/Packages.gz
