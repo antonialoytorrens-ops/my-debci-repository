@@ -626,6 +626,70 @@ MD5sum: 1245df298ccae19a38b95462d441e21c
 Description: debug symbols for libecewo-postgres0
 Build-Ids: e93859e804d49687939bdd95be22b0c55680de6f
 
+Package: libecewo-session-dev
+Source: ecewo-session
+Version: 0.2.0+git20260906.f3a98b7-1~aatdeb13u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 35
+Depends: libecewo-session0 (= 0.2.0+git20260906.f3a98b7-1~aatdeb13u1), libecewo-dev (>= 4.1.0), libecewo-cookie-dev (>= 0.2.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-session
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-session/libecewo-session-dev_0.2.0+git20260906.f3a98b7-1~aatdeb13u1_amd64.deb
+Size: 7032
+SHA256: 120d6afdc8562377788bc885bda0c6bca1b4281a30c81fa2aa1cb818f05e8766
+SHA1: d4971aebf357e689e9e0b632a1fe4cce800b3a85
+MD5sum: c6d1b5d732c902c291871fbd05c83d2b
+Description: server-side session management plugin for the ecewo C web framework (development files)
+ ecewo-session provides server-side session storage over cookies for the
+ ecewo C web framework. Requires ecewo-cookie.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-session.
+
+Package: libecewo-session0
+Source: ecewo-session
+Version: 0.2.0+git20260906.f3a98b7-1~aatdeb13u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 43
+Depends: libc6 (>= 2.14), libecewo-cookie0 (>= 0.2.0), libecewo4 (>= 4.1.0), libuv1t64 (>= 1.4.2)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-session
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-session/libecewo-session0_0.2.0+git20260906.f3a98b7-1~aatdeb13u1_amd64.deb
+Size: 12652
+SHA256: 5f8b8c78dc1d45ddc0f6b0e59e650fc1242213055f772d32dbf4be9564bb0a64
+SHA1: 8af6612354f5e0107f33559408e0005bf112e28f
+MD5sum: e43e8735aa11c33e69e48ae1a38c2e2f
+Description: server-side session management plugin for the ecewo C web framework (runtime)
+ ecewo-session provides server-side session storage over cookies for the
+ ecewo C web framework. Requires ecewo-cookie.
+ .
+ This package contains the shared library.
+
+Package: libecewo-session0-dbgsym
+Source: ecewo-session
+Version: 0.2.0+git20260906.f3a98b7-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 31
+Depends: libecewo-session0 (= 0.2.0+git20260906.f3a98b7-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-session/libecewo-session0-dbgsym_0.2.0+git20260906.f3a98b7-1~aatdeb13u1_amd64.deb
+Size: 17112
+SHA256: 55787f7d9a908e3ed288e687b02c9179018a7a25a7b4640c23f79aa1330c877a
+SHA1: 79324442dcf78cb36a0470dc2eafca387c4003dd
+MD5sum: 00129d37553656334a827c5cfdc5c722
+Description: debug symbols for libecewo-session0
+Build-Ids: 74a3085c073fabbf57c04fb9bd99f5a49f97eb75
+
 Package: libecewo-ws-dev
 Source: ecewo-ws
 Version: 0.1.0+git20260906.f661f45-1~aatdeb13u1
