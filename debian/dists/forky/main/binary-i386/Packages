@@ -480,6 +480,74 @@ MD5sum: 86a22affd1af1cb792cf5889b6f4f466
 Description: debug symbols for libecewo-mock0
 Build-Ids: 7e021b5fbcd56fc3c798d2e1a73c29ffb9a9e6be
 
+Package: libecewo-postgres-dev
+Source: ecewo-postgres
+Version: 0.2.0+git20260906.fe801ea-1~aatdeb14u1
+Architecture: i386
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 41
+Depends: libecewo-postgres0 (= 0.2.0+git20260906.fe801ea-1~aatdeb14u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-postgres
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-postgres/libecewo-postgres-dev_0.2.0+git20260906.fe801ea-1~aatdeb14u1_i386.deb
+Size: 8332
+SHA256: d51844b177f5b5c5e361e3d87a2b25bfca8ad7cb2460e7168bcca382f232f242
+SHA1: bc4be3a956f8c52bbbcdf2d6d1bce31f03ab1d0f
+MD5sum: 19fea8933d0c04bee452597b2c27fa0e
+Description: async PostgreSQL client plugin for the ecewo C web framework (development files)
+ ecewo-postgres provides asynchronous PostgreSQL integration (connection
+ pooling, async queries, transactions, parallel queries) for the ecewo C
+ web framework.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-postgres. libpq-dev
+ is a private implementation dependency (not exposed by the public
+ header) so it is not pulled in here.
+
+Package: libecewo-postgres0
+Source: ecewo-postgres
+Version: 0.2.0+git20260906.fe801ea-1~aatdeb14u1
+Architecture: i386
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 61
+Depends: libc6 (>= 2.4), libecewo4 (>= 4.1.0), libpq5 (>= 9.0~), libuv1t64 (>= 1.4.2)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-postgres
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-postgres/libecewo-postgres0_0.2.0+git20260906.fe801ea-1~aatdeb14u1_i386.deb
+Size: 22236
+SHA256: 15ae4ebed5c8bccbc8b9ff2abb977fe14fe455d55bfc12891e337df461183628
+SHA1: e209ee7384409b496e34a6788f4d80725b78e6fb
+MD5sum: 281b0871c9c7f49abe771381a65a27c5
+Description: async PostgreSQL client plugin for the ecewo C web framework (runtime)
+ ecewo-postgres provides asynchronous PostgreSQL integration (connection
+ pooling, async queries, transactions, parallel queries) for the ecewo C
+ web framework.
+ .
+ This package contains the shared library.
+
+Package: libecewo-postgres0-dbgsym
+Source: ecewo-postgres
+Version: 0.2.0+git20260906.fe801ea-1~aatdeb14u1
+Auto-Built-Package: debug-symbols
+Architecture: i386
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 43
+Depends: libecewo-postgres0 (= 0.2.0+git20260906.fe801ea-1~aatdeb14u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-postgres/libecewo-postgres0-dbgsym_0.2.0+git20260906.fe801ea-1~aatdeb14u1_i386.deb
+Size: 29708
+SHA256: ad2ad5d2731da2a7db216321d70dd24b768d0ab8402b237432a2fa8cf9ef38dc
+SHA1: 441717517cdb5f595da16c81adb1a7ad1aeea4b2
+MD5sum: 1067367a0d5ad56a63472f4633b28b64
+Description: debug symbols for libecewo-postgres0
+Build-Ids: 30875f94e150ff004f263295f6d029b09e1a56b4
+
 Package: libecewo-ws-dev
 Source: ecewo-ws
 Version: 0.1.0+git20260906.f661f45-1~aatdeb14u1
