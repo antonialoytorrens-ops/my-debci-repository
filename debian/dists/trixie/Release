@@ -1,15 +1,15 @@
 Origin: aat-debci-repository
 Label: aat-debci-repository
 Codename: trixie
-Date: Tue, 15 Dec 2026 04:25:33 UTC
+Date: Tue, 15 Dec 2026 04:38:34 UTC
 Architectures: amd64 arm64 armel armhf i386 ppc64el riscv64 s390x
 Components: main
 MD5Sum:
  f9894f8611981924d941acb5e15cb275 40012 main/binary-amd64/Packages
  9b4f29b89ebfbd7328fb80cb868e31cb 10420 main/binary-amd64/Packages.gz
  99db3945c366da6329beaa52ca97329c 93 main/binary-amd64/Release
- c836a7b3fa4936aeeb1ab896196ba49d 35953 main/binary-arm64/Packages
- 2076452b2e4de1bd4e75729622be7bbc 9337 main/binary-arm64/Packages.gz
+ cdb19bf85b374f7a9aff9ea3b2ef02f3 38580 main/binary-arm64/Packages
+ d686d679bb2d8dd8e9d4ef6fcf241962 9878 main/binary-arm64/Packages.gz
  1e4b9f45f1e5a4ad67824a5959336f35 93 main/binary-arm64/Release
  cb598fedd9578d4a905e5e59c691a596 33309 main/binary-armel/Packages
  f586ccace35b43fd75ed9bcf2be0bd3d 8451 main/binary-armel/Packages.gz
@@ -33,8 +33,8 @@ SHA1:
  eaac05a93ffb8c1f658a0b26977c654b7372601c 40012 main/binary-amd64/Packages
  651505221e4b38a3d9810b5725674035993535e9 10420 main/binary-amd64/Packages.gz
  412ae9903709961a63a853c47781afd47745868e 93 main/binary-amd64/Release
- bef627edfee97ff924de90d63cd0975141f9a3b1 35953 main/binary-arm64/Packages
- 231259f28482b98717c78917c66fe32f912a3ffe 9337 main/binary-arm64/Packages.gz
+ 6dd934ecf3f91babf71403d0a7c0023289461714 38580 main/binary-arm64/Packages
+ f795b3ec61de97c175dc89b3a97ffd09c90c3be5 9878 main/binary-arm64/Packages.gz
  ec71069919ab619c625cdb24a976cdf2892da634 93 main/binary-arm64/Release
  22487e9bf4e1c2f7a3a4c4a3bd885c8cf59d7fc1 33309 main/binary-armel/Packages
  7825410256a896d6ee7e16d82975666afdbf978b 8451 main/binary-armel/Packages.gz
@@ -58,8 +58,8 @@ SHA256:
  e1db1147fafb50939108db437cd0700dabbec7b8081b0461714a573426c462b5 40012 main/binary-amd64/Packages
  f98571203a86a008580addbef3ecb5b9411bad470ec4f5e7082c861505ac55d5 10420 main/binary-amd64/Packages.gz
  fb2c9b6d5d2e82337d6b533e380b8912cc4a7bf2edb651e9c84595f128341cd6 93 main/binary-amd64/Release
- 885f32fa2ac693daccb50ec73e782711d5d17953f9d7fe7ba72e6db3d5b659d6 35953 main/binary-arm64/Packages
- 028fa20e3e1d39a10e9a5211df829270d35632f51d4f7241c2bc06e47317e587 9337 main/binary-arm64/Packages.gz
+ bcdae5c89e22b23a054b3258a71bb84651dc35f8fa0714ebee9334a42562c44e 38580 main/binary-arm64/Packages
+ 320457d095177e202d146003d45bbf656a5d14d46005241a9f94cb6c879df59d 9878 main/binary-arm64/Packages.gz
  c28d9c6c32886b604a33127bca41b034305864f03198c6717a7915475e0757b6 93 main/binary-arm64/Release
  9d5698f27acaa6a7974738b16f26ef597ac7096acdd46243cdb0c3becce1a865 33309 main/binary-armel/Packages
  f40e22da90ec8a4bae6d8e24e35e20ca3d12b37b87bf729e56ef0da0962e29de 8451 main/binary-armel/Packages.gz
