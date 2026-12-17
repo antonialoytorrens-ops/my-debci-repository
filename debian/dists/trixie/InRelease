@@ -4,7 +4,7 @@ Hash: SHA512
 Origin: aat-debci-repository
 Label: aat-debci-repository
 Codename: trixie
-Date: Thu, 17 Dec 2026 22:18:49 UTC
+Date: Thu, 17 Dec 2026 22:30:41 UTC
 Architectures: amd64 arm64 armel armhf i386 ppc64el riscv64 s390x
 Components: main
 MD5Sum:
@@ -84,17 +84,17 @@ SHA256:
  90ee000b684ee733890f09c4b066fd7d6e9bd657e28379d50523f12624da93c1 93 main/binary-s390x/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE1EuIPJyEFAFMxYiRi60lJfwT8XQFAmskX8oACgkQi60lJfwT
-8XRkmA//Zr0R8tKPluIr7Rjq8kGXP5Hc/HAp9M/EujC3SACMX2HKmxbDHQhS3PPd
-tv6XrsWDeQHIp2RrtwSuCOQMMyPp3KYsduneIK7fYH+9tAoVUwUDCG/Qu403Vw+p
-ANgkjQapkqMrCwBbdolwOmdCjSuoDovJ/dZhaY9htpdYxmD2KonjMJTfoRyS/aR2
-WX2oyFJNvL/jy/91GTh6tDJUqjeo+yE/52VsEh2owTF4scckZCPgM69YwkDbCAxY
-yuillbNkZwolP0DpRTP51tuHOzwbBkslgPSKZ1at8FDyycjJiqaAU2E37pfbdJnW
-D6ZTgT/wItMR8DvnOt9qJ8LtMIRePtsep3bsmi7Dr7KnzqOzqj43wmCaZtho5+vT
-9cks1JMQPrxyIhEQUWrSHVYOA0RzwY9vgdqJNFaiYQ84/LXrorAEJ3zpbKKG8/za
-+6b9tyBcu5rZuBdqP7qC2snQTER0gCwaH8SeUjk//v2jpKsCM84vARXXaK17QYcZ
-4Kfnuns0VvVlQtfXNxBrXZoeoLPMoGi6TbmSFvFDXAFQDP46mNv/uhuGQ7Ac0jLU
-htKW8qj/8MH4MGYKNlbzewF8Ynh6+VVxSUPa31KvH2fca/2nLEYU+L6h2KL8ss/R
-mhXWukTc95ahkqc/YyocKauPnEGNkdjqg6otdRMlz+3hs+hlvM4=
-=yXqg
+iQIzBAEBCgAdFiEE1EuIPJyEFAFMxYiRi60lJfwT8XQFAmskYpIACgkQi60lJfwT
+8XRfHA//TyfHFqidB8cc6uxeepghEXzyNwzgvwhRfFcR0MvIW693XA9Gf4HWQ8Aq
+UPIpHBNGt7q5WRT/e4fwX6PCZ17yUO2dAZQ0GbRtnD1rmIfazdMAfsgznwp088P5
+hw2ZMs+cDKJYx/S9bKDbDUCBAEKFck9iuRPJwDrCTnS6xSyA+02LG7w+QxnxLQ8Q
+tn6taZDyazGlpV3zFW+PQYRct6kuTSZEczhYyNVnCNPvV3TwaQJ6aS7Iut8+M1tq
+Fe0Unb86IYqICMJ38wu+kt918qSiR6cowzomU0+oB5dLZPgLeQQgD9XYsNobso94
+G1z+t4EdSwMUVNp16/fF63VN54MMkoEjmDX7HSx2YBdCJNLlHIC0BafI6iyycnzI
+Vg50YFo/44S/3bjaJCjpCJIZfPlA2sO/XqRY0MlIUWCIAc3xMBTmWG+nmjXquggl
+94nkmWzIQJVkG7aGuhSE/aPoXP9FSiJt4fNGfdDMFNmJNFzVaHE528ughjks4Uwt
+bXQoglJHzxH90gZHvtgYEraxK7UtaoiVVx5whz9zR/MvxQ+XacehYpYW3s9Me5Qx
+qGn+DRFwXTtBNSWmsS/om9GktD3LmjLmL6HA1SPKjMH1Z/8V8ZNvDVOlgPboZxDY
++UGbKN28ChHyGYxiOhXuf8e69G18jC1Nldz03ahrBihPwQDrW08=
+=bDhK
 -----END PGP SIGNATURE-----
