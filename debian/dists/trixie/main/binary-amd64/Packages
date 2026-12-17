@@ -208,6 +208,29 @@ MD5sum: 4ec8f05bd1468badefc95f8d8aad9cc7
 Description: debug symbols for libecewo-cookie0
 Build-Ids: 688d7eea528c82b44d7a2f29fc3b0f502579ca88
 
+Package: libecewo-cors-dev
+Source: ecewo-cors
+Version: 0.2.0+git20260611.b8da8e7-1~aatdeb13u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 38
+Depends: libecewo-cors0 (= 0.2.0+git20260611.b8da8e7-1~aatdeb13u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cors
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cors/libecewo-cors-dev_0.2.0+git20260611.b8da8e7-1~aatdeb13u1_amd64.deb
+Size: 7476
+SHA256: 2056a2478595e18b8a2b602cd5ccb60df7ab7e10d9ed2e5abf05a87d1d50b32c
+SHA1: 789cc2341a09b171eea067e7565ee2afd81f182f
+MD5sum: 5b7fc0d2dcb49a09b7ae82f8155ab580
+Description: CORS middleware plugin for the ecewo C web framework (development files)
+ ecewo-cors is a CORS (Cross-Origin Resource Sharing) middleware plugin
+ for the ecewo C web framework.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-cors.
+
 Package: libecewo-cors0
 Source: ecewo-cors
 Version: 0.2.0+git20260611.b8da8e7-1~aatdeb13u1
@@ -229,6 +252,25 @@ Description: CORS middleware plugin for the ecewo C web framework (runtime)
  for the ecewo C web framework.
  .
  This package contains the shared library.
+
+Package: libecewo-cors0-dbgsym
+Source: ecewo-cors
+Version: 0.2.0+git20260611.b8da8e7-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 27
+Depends: libecewo-cors0 (= 0.2.0+git20260611.b8da8e7-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-cors/libecewo-cors0-dbgsym_0.2.0+git20260611.b8da8e7-1~aatdeb13u1_amd64.deb
+Size: 13252
+SHA256: 4f65079aa2edfd5ee931200ee721d9e49219761f52e9f9c1b4ca71b8e55bf809
+SHA1: 08ede69245afea4d589e944ae72a174bc4bafb66
+MD5sum: 5ea2b65fc3cb7acee598b5866ee94836
+Description: debug symbols for libecewo-cors0
+Build-Ids: fe68663cdb606afcbdc94ed9cbec33737d2fb34c
 
 Package: libecewo-dev
 Source: ecewo
