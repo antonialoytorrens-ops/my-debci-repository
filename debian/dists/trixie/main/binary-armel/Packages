@@ -590,6 +590,32 @@ MD5sum: 5acb4754698e4d2bd24057d1e0c5c731
 Description: debug symbols for libecewo-multipart0
 Build-Ids: 6b266141fb0d6c26062fae72782e7e7a98bc9343
 
+Package: libecewo-postgres-dev
+Source: ecewo-postgres
+Version: 0.2.0+git20260906.fe801ea-1~aatdeb13u1
+Architecture: armel
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 41
+Depends: libecewo-postgres0 (= 0.2.0+git20260906.fe801ea-1~aatdeb13u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-postgres
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-postgres/libecewo-postgres-dev_0.2.0+git20260906.fe801ea-1~aatdeb13u1_armel.deb
+Size: 8336
+SHA256: a32b91f567ce9cf6757f40f24641f79497e1f9c11d211374163b441d646830e2
+SHA1: 3aecd588648f90357f79a5572e8f827c537bf941
+MD5sum: d98a244d9f276a6f2d151cedf4b4db12
+Description: async PostgreSQL client plugin for the ecewo C web framework (development files)
+ ecewo-postgres provides asynchronous PostgreSQL integration (connection
+ pooling, async queries, transactions, parallel queries) for the ecewo C
+ web framework.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-postgres. libpq-dev
+ is a private implementation dependency (not exposed by the public
+ header) so it is not pulled in here.
+
 Package: libecewo-postgres0
 Source: ecewo-postgres
 Version: 0.2.0+git20260906.fe801ea-1~aatdeb13u1
@@ -612,6 +638,25 @@ Description: async PostgreSQL client plugin for the ecewo C web framework (runti
  web framework.
  .
  This package contains the shared library.
+
+Package: libecewo-postgres0-dbgsym
+Source: ecewo-postgres
+Version: 0.2.0+git20260906.fe801ea-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: armel
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 50
+Depends: libecewo-postgres0 (= 0.2.0+git20260906.fe801ea-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-postgres/libecewo-postgres0-dbgsym_0.2.0+git20260906.fe801ea-1~aatdeb13u1_armel.deb
+Size: 32460
+SHA256: a177231d9a5a70266554f9aa798aba01c803513d2466e9c3c2e2ff42f4f76da1
+SHA1: 6e87ed38c669b8c3be5a8c347675021f83cef763
+MD5sum: 7c47f544836b36d092a1ec3686921b6f
+Description: debug symbols for libecewo-postgres0
+Build-Ids: 591915ddfe11d1dc7a60a9af08f382df1c845e62
 
 Package: libecewo-session-dev
 Source: ecewo-session
