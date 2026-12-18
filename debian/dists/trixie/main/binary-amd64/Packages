@@ -756,6 +756,72 @@ MD5sum: 00129d37553656334a827c5cfdc5c722
 Description: debug symbols for libecewo-session0
 Build-Ids: 74a3085c073fabbf57c04fb9bd99f5a49f97eb75
 
+Package: libecewo-static-dev
+Source: ecewo-static
+Version: 0.2.0+git20260906.ff549aa-1~aatdeb13u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 38
+Depends: libecewo-static0 (= 0.2.0+git20260906.ff549aa-1~aatdeb13u1), libecewo-dev (>= 4.1.0), libecewo-fs-dev (>= 0.2.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-static
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-static/libecewo-static-dev_0.2.0+git20260906.ff549aa-1~aatdeb13u1_amd64.deb
+Size: 7636
+SHA256: 9a4195b593c48f915d06bad5cae6e84370adc2bea31a38663060a5b27b20318a
+SHA1: c5438b5db4743edda70a8f2bb49b7c984500ab9c
+MD5sum: c178bdfa614c856c222055aec5de83f1
+Description: static file serving plugin for the ecewo C web framework (development files)
+ ecewo-static serves static files (MIME detection, ETag caching,
+ directory redirect, extension fallback) for the ecewo C web framework.
+ Built on top of ecewo-fs.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-static.
+
+Package: libecewo-static0
+Source: ecewo-static
+Version: 0.2.0+git20260906.ff549aa-1~aatdeb13u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 53
+Depends: libc6 (>= 2.14), libecewo-fs0 (>= 0.2.0), libecewo4 (>= 4.1.0), libuv1t64 (>= 1.8.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-static
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-static/libecewo-static0_0.2.0+git20260906.ff549aa-1~aatdeb13u1_amd64.deb
+Size: 17584
+SHA256: f7dd2e1feb62feef62018aea98ed8d4f0822b860a54507e8017e859506082889
+SHA1: 6aea8b67e5a80b38a42a800b9e90ad4ecee87bcb
+MD5sum: d702ec8965941856a144721500c1ba56
+Description: static file serving plugin for the ecewo C web framework (runtime)
+ ecewo-static serves static files (MIME detection, ETag caching,
+ directory redirect, extension fallback) for the ecewo C web framework.
+ Built on top of ecewo-fs.
+ .
+ This package contains the shared library.
+
+Package: libecewo-static0-dbgsym
+Source: ecewo-static
+Version: 0.2.0+git20260906.ff549aa-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 41
+Depends: libecewo-static0 (= 0.2.0+git20260906.ff549aa-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-static/libecewo-static0-dbgsym_0.2.0+git20260906.ff549aa-1~aatdeb13u1_amd64.deb
+Size: 26156
+SHA256: d60b82acaa229230f05e4d824f04ea6045f95eb436f80e156d6ac1b95d80b2a6
+SHA1: 22471aa93ac1c719c755d7d4dd239d170b5cf10f
+MD5sum: b57f7a19cbcbbc5f6437ce2c33bf7d5f
+Description: debug symbols for libecewo-static0
+Build-Ids: 317608720d251ae7d184a99cf2fc1b8142eb9be4
+
 Package: libecewo-ws-dev
 Source: ecewo-ws
 Version: 0.1.0+git20260906.f661f45-1~aatdeb13u1
