@@ -1,0 +1,1340 @@
+Package: jwt-tools
+Source: libjwt3
+Version: 3.8.0-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Benjamin Collins <bcollins@libjwt.io>
+Installed-Size: 428
+Depends: libjwt14 (= 3.8.0-1~aatdeb13u1), libc6 (>= 2.38)
+Homepage: https://libjwt.io
+Priority: optional
+Section: admin
+Filename: pool/main/libj/libjwt3/jwt-tools_3.8.0-1~aatdeb13u1_armhf.deb
+Size: 36272
+SHA256: 0a8ad38c0403b6b48873b59076865e828ae752f5b5f4b3af785b50b19fe111a8
+SHA1: c039794398d85a34841899cf39c9d3f51a1c3504
+MD5sum: 14b34adc582100339e4fa84cb2079353
+Description: Command line tools for JWT, JWK, and JWKS
+ libjwt is a library which allows you to encode and decode
+ JSON Web Tokens (JWT).
+ .
+ JSON Web Tokens are an open, industry standard RFC 7519 method for
+ representing claims securely between two parties.
+ .
+ This package contains tools to create and verify JWT tokens, as well as
+ Convert keys between DER/PEM and JWK (JSON Web Key). It can also handle
+ JWKS (JSON Web Key Set).
+
+Package: jwt-tools-dbgsym
+Source: libjwt3
+Version: 3.8.0-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Benjamin Collins <bcollins@libjwt.io>
+Installed-Size: 149
+Depends: jwt-tools (= 3.8.0-1~aatdeb13u1)
+Priority: optional
+Section: debug
+Filename: pool/main/libj/libjwt3/jwt-tools-dbgsym_3.8.0-1~aatdeb13u1_armhf.deb
+Size: 54324
+SHA256: 2ba316fef6fa47aadb6d0bf59d8f53406c9148ca34fad8d15015c47eb5189111
+SHA1: 61f3f2101be15a5c067531624db11d2d05c9a552
+MD5sum: b95bd830de02d1510c3fb76f6ea61520
+Description: debug symbols for jwt-tools
+Build-Ids: 004dc4d771e6459d75959f999e194241b9dd85f6 0faa961acef5248a6338e0917d5db1437fb2415e 4016da6eb4946c9c1e84a654fe935449eede6591 71de19296a450ebed503a404f97b307a95e714dc cbf94f08f9e1e520fa6cf369847c8d3a8f62b189 f7d5afc15cde3371796d8e29482e759dc21cdbfc
+
+Package: libecewo-cluster-dev
+Source: ecewo-cluster
+Version: 0.2.0+git20260611.7264b1e-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 41
+Depends: libecewo-cluster0 (= 0.2.0+git20260611.7264b1e-1~aatdeb13u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cluster
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cluster/libecewo-cluster-dev_0.2.0+git20260611.7264b1e-1~aatdeb13u1_armhf.deb
+Size: 7988
+SHA256: 3202fe7411325898c863e37be1014795a071d654b107aee86755d3bc48c162e8
+SHA1: 25d47f427666b6ebbbc8609f4261b79bce39416e
+MD5sum: 092057fc880cad3775d15820278b3b72
+Description: multi-process clustering plugin for the ecewo C web framework (development files)
+ ecewo-cluster adds multi-process clustering to the ecewo C web framework
+ via SO_REUSEPORT, spreading incoming connections across CPU cores.
+ Linux-only (uses _GNU_SOURCE and SO_REUSEPORT).
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-cluster.
+
+Package: libecewo-cluster0
+Source: ecewo-cluster
+Version: 0.2.0+git20260611.7264b1e-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 85
+Depends: libc6 (>= 2.38), libecewo4 (>= 4.1.0), libuv1t64 (>= 1.44.1)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cluster
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cluster/libecewo-cluster0_0.2.0+git20260611.7264b1e-1~aatdeb13u1_armhf.deb
+Size: 13748
+SHA256: 89e4625ef9f5fc7752123307157bd3052b3114ef2b35257669132b3310cb9834
+SHA1: edf17054cf6f8cf32700e104587613fa7e98d8bf
+MD5sum: 6cd5d0238971990e51422fa2780233f5
+Description: multi-process clustering plugin for the ecewo C web framework (runtime)
+ ecewo-cluster adds multi-process clustering to the ecewo C web framework
+ via SO_REUSEPORT, spreading incoming connections across CPU cores.
+ Linux-only (uses _GNU_SOURCE and SO_REUSEPORT).
+ .
+ This package contains the shared library.
+
+Package: libecewo-cluster0-dbgsym
+Source: ecewo-cluster
+Version: 0.2.0+git20260611.7264b1e-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 45
+Depends: libecewo-cluster0 (= 0.2.0+git20260611.7264b1e-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-cluster/libecewo-cluster0-dbgsym_0.2.0+git20260611.7264b1e-1~aatdeb13u1_armhf.deb
+Size: 29620
+SHA256: 527444663f34bd2dc4a6def53da2770888e3105f0ec08a9dc5b0c6cd88440887
+SHA1: 44b37d945927bd7b160f01702a1db94254d995fa
+MD5sum: 5ee4117561ea8dca0daf6d45816db221
+Description: debug symbols for libecewo-cluster0
+Build-Ids: 32bb2b6086ffa29f60419cb46f74822258f06536
+
+Package: libecewo-cookie-dev
+Source: ecewo-cookie
+Version: 0.2.0+git20260906.619c349-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 34
+Depends: libecewo-cookie0 (= 0.2.0+git20260906.619c349-1~aatdeb13u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cookie
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cookie/libecewo-cookie-dev_0.2.0+git20260906.619c349-1~aatdeb13u1_armhf.deb
+Size: 6764
+SHA256: 20a8d91906d89a2282a056ab005beb589e07a06baba3e3b4657bd34b19b44e60
+SHA1: 16b450383aa998d95b02df9b89352544e14c4a83
+MD5sum: ba697cb24ad2b6df5189df64a637cffb
+Description: cookie get/set/delete plugin for the ecewo C web framework (development files)
+ ecewo-cookie is a plugin for the ecewo C web framework providing
+ Set-Cookie/Cookie parsing and generation (Max-Age, Path, Domain,
+ Secure, HttpOnly, SameSite).
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-cookie.
+
+Package: libecewo-cookie0
+Source: ecewo-cookie
+Version: 0.2.0+git20260906.619c349-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 85
+Depends: libc6 (>= 2.34), libecewo4 (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cookie
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cookie/libecewo-cookie0_0.2.0+git20260906.619c349-1~aatdeb13u1_armhf.deb
+Size: 7776
+SHA256: dd6c26bfb71964871ea122d05701335a8f2d8725bff1380a207a57f4c339c484
+SHA1: 5778c67cfc9db3e9c65b6836ec4c3c181fa2b70c
+MD5sum: 1337fa8eb0f0b4dd7a4272e1bf89f2fd
+Description: cookie get/set/delete plugin for the ecewo C web framework (runtime)
+ ecewo-cookie is a plugin for the ecewo C web framework providing
+ Set-Cookie/Cookie parsing and generation (Max-Age, Path, Domain,
+ Secure, HttpOnly, SameSite).
+ .
+ This package contains the shared library.
+
+Package: libecewo-cookie0-dbgsym
+Source: ecewo-cookie
+Version: 0.2.0+git20260906.619c349-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 27
+Depends: libecewo-cookie0 (= 0.2.0+git20260906.619c349-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-cookie/libecewo-cookie0-dbgsym_0.2.0+git20260906.619c349-1~aatdeb13u1_armhf.deb
+Size: 14176
+SHA256: 4f224f77c39ef23b21da4c808701a7675ac8fbfa8cfaff3d445bc94212d6c8f5
+SHA1: e538944c21a1806a41c4ef363e788bec44ec8632
+MD5sum: 90dee5ec337c788f1029575e38f172ee
+Description: debug symbols for libecewo-cookie0
+Build-Ids: 5ca0402f3c028d803568eea175faf04830caf0a0
+
+Package: libecewo-cors-dev
+Source: ecewo-cors
+Version: 0.2.0+git20260611.b8da8e7-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 38
+Depends: libecewo-cors0 (= 0.2.0+git20260611.b8da8e7-1~aatdeb13u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cors
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cors/libecewo-cors-dev_0.2.0+git20260611.b8da8e7-1~aatdeb13u1_armhf.deb
+Size: 7460
+SHA256: 2423100bd9b7945c9c06a78c11c80c9060856450c6484515f4291f109d3bfbff
+SHA1: 5378e29d4a4ce599fda498375a3066d7d3dff860
+MD5sum: 55bcb7e473ad283535fc1f808a23b155
+Description: CORS middleware plugin for the ecewo C web framework (development files)
+ ecewo-cors is a CORS (Cross-Origin Resource Sharing) middleware plugin
+ for the ecewo C web framework.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-cors.
+
+Package: libecewo-cors0
+Source: ecewo-cors
+Version: 0.2.0+git20260611.b8da8e7-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 83
+Depends: libc6 (>= 2.4), libecewo4 (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cors
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cors/libecewo-cors0_0.2.0+git20260611.b8da8e7-1~aatdeb13u1_armhf.deb
+Size: 8260
+SHA256: e126c6b8c86439cf43cd06a9a3829651b330caecfb4ad9377a22b076c16f02d1
+SHA1: 1b97a4750a5875a279b0de21789c6e1fe09f0480
+MD5sum: d339642cc7f3cd8e3df5179ee2edd112
+Description: CORS middleware plugin for the ecewo C web framework (runtime)
+ ecewo-cors is a CORS (Cross-Origin Resource Sharing) middleware plugin
+ for the ecewo C web framework.
+ .
+ This package contains the shared library.
+
+Package: libecewo-cors0-dbgsym
+Source: ecewo-cors
+Version: 0.2.0+git20260611.b8da8e7-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 26
+Depends: libecewo-cors0 (= 0.2.0+git20260611.b8da8e7-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-cors/libecewo-cors0-dbgsym_0.2.0+git20260611.b8da8e7-1~aatdeb13u1_armhf.deb
+Size: 13332
+SHA256: 81a12b2b0e73874a545beed4c9df20cccb73757f064e8318c2b3af6f0418087b
+SHA1: 1347477b48daffe823549f5cc2167f55bb7c4569
+MD5sum: b225cee12d64c042bbb0c6b3f404ecbb
+Description: debug symbols for libecewo-cors0
+Build-Ids: 27a284919dc3a30c99289a551f73742308bd53b2
+
+Package: libecewo-dev
+Source: ecewo
+Version: 4.1.0+git20260906.2b81bc6-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 68
+Depends: libecewo4 (= 4.1.0+git20260906.2b81bc6-1~aatdeb13u1)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo/libecewo-dev_4.1.0+git20260906.2b81bc6-1~aatdeb13u1_armhf.deb
+Size: 15044
+SHA256: 2083f2b04697778f3fd6acd12ea2b1d9f7e779db8de9f89f29e4d37d42b00ac8
+SHA1: fcfd7120818677434c4deb94c26ee8d0aa9bb29f
+MD5sum: 9e24c05e6d08f1dacd47c71865737d51
+Description: asynchronous single-threaded C web framework (development files)
+ ecewo is an asynchronous, single-threaded, Express.js-style C web
+ framework built on libuv (event loop), llhttp (HTTP/1.1 parsing) and a
+ vendored rax radix-tree router, with a custom arena allocator.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications and ecewo plugin modules against
+ libecewo. libuv/llhttp are private implementation dependencies (not
+ exposed by ecewo.h) so they are not pulled in here.
+
+Package: libecewo-fs-dev
+Source: ecewo-fs
+Version: 0.2.0+git20260906.f3cc1a7-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 37
+Depends: libecewo-fs0 (= 0.2.0+git20260906.f3cc1a7-1~aatdeb13u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-fs
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-fs/libecewo-fs-dev_0.2.0+git20260906.f3cc1a7-1~aatdeb13u1_armhf.deb
+Size: 7068
+SHA256: ed1d574a04e0262ec0e38121a48326d20430c88a32c1f883e643d6fbc179d158
+SHA1: e3fca0107dcb718488c3a123b390e193327782aa
+MD5sum: 7ed29960f6c3bcbebfb85cd70e1e2573
+Description: async file I/O plugin for the ecewo C web framework (development files)
+ ecewo-fs provides asynchronous file I/O for the ecewo C web framework,
+ built on libuv's thread pool.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-fs.
+
+Package: libecewo-fs0
+Source: ecewo-fs
+Version: 0.2.0+git20260906.f3cc1a7-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 89
+Depends: libc6 (>= 2.4), libecewo4 (>= 4.1.0), libuv1t64 (>= 1.4.2)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-fs
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-fs/libecewo-fs0_0.2.0+git20260906.f3cc1a7-1~aatdeb13u1_armhf.deb
+Size: 14940
+SHA256: cc62f342149160c7cf351538fecb2a389c5e7861a6f01ed2e62d3e7d85d2e0ea
+SHA1: 763a30cad85d9c7710d8adc957c97a29559cd4b9
+MD5sum: 2aa88011002176c5ffac473abd2b86c0
+Description: async file I/O plugin for the ecewo C web framework (runtime)
+ ecewo-fs provides asynchronous file I/O for the ecewo C web framework,
+ built on libuv's thread pool.
+ .
+ This package contains the shared library.
+
+Package: libecewo-fs0-dbgsym
+Source: ecewo-fs
+Version: 0.2.0+git20260906.f3cc1a7-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 35
+Depends: libecewo-fs0 (= 0.2.0+git20260906.f3cc1a7-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-fs/libecewo-fs0-dbgsym_0.2.0+git20260906.f3cc1a7-1~aatdeb13u1_armhf.deb
+Size: 21492
+SHA256: e259526208da346f74ff1ab5f40ef8ad22ff3003b93bf19afbeb2156ae2b688f
+SHA1: 9e6ad4514bfa6e3c22bab2f7390b2928e954dfac
+MD5sum: 7ca00d9f726e0cb772265d30456e7ca5
+Description: debug symbols for libecewo-fs0
+Build-Ids: c2ac12272ec2b3f38f9b0b834258c08b9f819e64
+
+Package: libecewo-helmet-dev
+Source: ecewo-helmet
+Version: 0.2.0+git20260611.d8c491e-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 36
+Depends: libecewo-helmet0 (= 0.2.0+git20260611.d8c491e-1~aatdeb13u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-helmet
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-helmet/libecewo-helmet-dev_0.2.0+git20260611.d8c491e-1~aatdeb13u1_armhf.deb
+Size: 7112
+SHA256: fd6344325aa03bb8b5f1a666c02739c3faeede538475ef1e7f417660d224cad7
+SHA1: 6b543f34fa14246293fccec402fe6cbc7337e19c
+MD5sum: a15be180e21b85c1b9a6bb75d6257b18
+Description: security-headers middleware for the ecewo C web framework (development files)
+ ecewo-helmet automatically sets common HTTP security headers (CSP,
+ HSTS, X-Frame-Options, etc.) for the ecewo C web framework.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-helmet.
+
+Package: libecewo-helmet0
+Source: ecewo-helmet
+Version: 0.2.0+git20260611.d8c491e-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 84
+Depends: libc6 (>= 2.4), libecewo4 (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-helmet
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-helmet/libecewo-helmet0_0.2.0+git20260611.d8c491e-1~aatdeb13u1_armhf.deb
+Size: 8488
+SHA256: 711367ab515d024afe2c3635acfa3cfb6e9fe2c5e8a2fa7450204002af302460
+SHA1: 73a851706ce890b584196dbcaf66e039c7136ecc
+MD5sum: f5215d03a86b4fb958b4d609d9055041
+Description: security-headers middleware for the ecewo C web framework (runtime)
+ ecewo-helmet automatically sets common HTTP security headers (CSP,
+ HSTS, X-Frame-Options, etc.) for the ecewo C web framework.
+ .
+ This package contains the shared library.
+
+Package: libecewo-helmet0-dbgsym
+Source: ecewo-helmet
+Version: 0.2.0+git20260611.d8c491e-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 22
+Depends: libecewo-helmet0 (= 0.2.0+git20260611.d8c491e-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-helmet/libecewo-helmet0-dbgsym_0.2.0+git20260611.d8c491e-1~aatdeb13u1_armhf.deb
+Size: 9700
+SHA256: 6e31fc6b933337421e46d2bbeb85c8f3070e58fc284f1ff1e74c8972f6d2d62b
+SHA1: d973276d4f90a110114357ca85e01e56bdf6d82f
+MD5sum: 113625a0089a95c56a600d20e7b14af0
+Description: debug symbols for libecewo-helmet0
+Build-Ids: 2e3a9f8c891a345730f6129563213cb4301a812b
+
+Package: libecewo-https-dev
+Source: ecewo-https
+Version: 0.1.0+git20260611.32b5cf7-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 35
+Depends: libecewo-https0 (= 0.1.0+git20260611.32b5cf7-1~aatdeb13u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-https
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-https/libecewo-https-dev_0.1.0+git20260611.32b5cf7-1~aatdeb13u1_armhf.deb
+Size: 6972
+SHA256: 431cd239c342415f929828d7433bf96c22ff169fbd0915874fcc4fad6076cf51
+SHA1: 3c30a6a5dbf880c02e0c5fdbf3c1d2b8302defaf
+MD5sum: e0d50ab180818e73c8d5bf1ac99ddb90
+Description: TLS termination plugin for the ecewo C web framework (development files)
+ ecewo-https adds encrypted connections (TLS/SSL) to the ecewo C web
+ framework. This package is built with the OpenSSL backend.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-https.
+
+Package: libecewo-https0
+Source: ecewo-https
+Version: 0.1.0+git20260611.32b5cf7-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 86
+Depends: libc6 (>= 2.4), libecewo4 (>= 4.1.0), libssl3t64 (>= 3.0.0), libuv1t64 (>= 1.4.2)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-https
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-https/libecewo-https0_0.1.0+git20260611.32b5cf7-1~aatdeb13u1_armhf.deb
+Size: 14052
+SHA256: a614283891f3f1fa72478995835b4425b58f71f0b99885031aae2156145d7c90
+SHA1: e2a3acd78e9d78ee7376eaf89e8ded5378a19a70
+MD5sum: a945ce1145a029b6ff94e2d1aea56540
+Description: TLS termination plugin for the ecewo C web framework (runtime)
+ ecewo-https adds encrypted connections (TLS/SSL) to the ecewo C web
+ framework. This package is built with the OpenSSL backend.
+ .
+ This package contains the shared library.
+
+Package: libecewo-https0-dbgsym
+Source: ecewo-https
+Version: 0.1.0+git20260611.32b5cf7-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 41
+Depends: libecewo-https0 (= 0.1.0+git20260611.32b5cf7-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-https/libecewo-https0-dbgsym_0.1.0+git20260611.32b5cf7-1~aatdeb13u1_armhf.deb
+Size: 26108
+SHA256: 34c47e167262c52a8b1b113344f3a10cdfd056bdc4a4e6c5f3ab1537fa1dade0
+SHA1: de6ed25f02a267dd60e9b150053be9f5a8cb2210
+MD5sum: a7f4d4c2f8848fac520ff6ddda644fbc
+Description: debug symbols for libecewo-https0
+Build-Ids: f97262e70ebf869ef62ca9cffe789958d39795ff
+
+Package: libecewo-mock-dev
+Source: ecewo-mock
+Version: 0.3.0+git20260622.df5de78-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 32
+Depends: libecewo-mock0 (= 0.3.0+git20260622.df5de78-1~aatdeb13u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-mock
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-mock/libecewo-mock-dev_0.3.0+git20260622.df5de78-1~aatdeb13u1_armhf.deb
+Size: 6272
+SHA256: d441275d1764de40db3bbf5b387071f8500052ae02aa968527ffbef4303cbd24
+SHA1: 1d91c274320969261a5462b46b6bf032d7634ac0
+MD5sum: ffa68926c8e031b537ce61b5c952dfc2
+Description: HTTP mocking/test harness for the ecewo C web framework (development files)
+ ecewo-mock is a test-support plugin for the ecewo C web framework: it
+ spins up a real server on a test port and provides request()/MockParams
+ helpers, used by the test suites of other ecewo plugins and by
+ application developers testing their own ecewo apps.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build tests against libecewo-mock.
+
+Package: libecewo-mock0
+Source: ecewo-mock
+Version: 0.3.0+git20260622.df5de78-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 84
+Depends: libc6 (>= 2.7), libecewo4 (>= 4.1.0), libuv1t64 (>= 1.34.2)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-mock
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-mock/libecewo-mock0_0.3.0+git20260622.df5de78-1~aatdeb13u1_armhf.deb
+Size: 9640
+SHA256: d353bdfa023d3e86e2bab7888330730d2bc2c0a75a4472326cc913d8c71ae770
+SHA1: 4ad7cef8c9199a698af4732498fbb4128ce7b436
+MD5sum: 70dea41d2d38b4efd87252418fcf78a5
+Description: HTTP mocking/test harness for the ecewo C web framework (runtime)
+ ecewo-mock is a test-support plugin for the ecewo C web framework: it
+ spins up a real server on a test port and provides request()/MockParams
+ helpers, used by the test suites of other ecewo plugins and by
+ application developers testing their own ecewo apps.
+ .
+ This package contains the shared library.
+
+Package: libecewo-mock0-dbgsym
+Source: ecewo-mock
+Version: 0.3.0+git20260622.df5de78-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 34
+Depends: libecewo-mock0 (= 0.3.0+git20260622.df5de78-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-mock/libecewo-mock0-dbgsym_0.3.0+git20260622.df5de78-1~aatdeb13u1_armhf.deb
+Size: 20568
+SHA256: d72973439eec7a5d3d4c257308ee750f251b1769e60acd6cba40212d459a4189
+SHA1: b2ab6b0498a8b6eb8ce5fe16e4a2ed3b98afc9b6
+MD5sum: 7fc9b805c160a1f010477ecd34478d9c
+Description: debug symbols for libecewo-mock0
+Build-Ids: 5375b38a07972268d35bce8cbb3c7574294b3bc3
+
+Package: libecewo-postgres-dev
+Source: ecewo-postgres
+Version: 0.2.0+git20260906.fe801ea-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 41
+Depends: libecewo-postgres0 (= 0.2.0+git20260906.fe801ea-1~aatdeb13u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-postgres
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-postgres/libecewo-postgres-dev_0.2.0+git20260906.fe801ea-1~aatdeb13u1_armhf.deb
+Size: 8336
+SHA256: 0781156c6b3659a2eb330406bd6fbd3f6bfbc0ed989d6d4c93f34d8e0b9ea9d4
+SHA1: 0b6f76e95ce62cd163e778c39a03dcf74804e6d9
+MD5sum: bc3754a1358becea53e098b90b2fcb96
+Description: async PostgreSQL client plugin for the ecewo C web framework (development files)
+ ecewo-postgres provides asynchronous PostgreSQL integration (connection
+ pooling, async queries, transactions, parallel queries) for the ecewo C
+ web framework.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-postgres. libpq-dev
+ is a private implementation dependency (not exposed by the public
+ header) so it is not pulled in here.
+
+Package: libecewo-postgres0
+Source: ecewo-postgres
+Version: 0.2.0+git20260906.fe801ea-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 89
+Depends: libc6 (>= 2.4), libecewo4 (>= 4.1.0), libpq5 (>= 9.0~), libuv1t64 (>= 1.4.2)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-postgres
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-postgres/libecewo-postgres0_0.2.0+git20260906.fe801ea-1~aatdeb13u1_armhf.deb
+Size: 18368
+SHA256: 21e61002efb89e41650cb7ad591ef005e75062724ce29ec53b30069128feb43b
+SHA1: 18bf29a1866fdbd190f1d6b2cc252d3243c43968
+MD5sum: d05059bf9f049574fc6434b024dbf1a3
+Description: async PostgreSQL client plugin for the ecewo C web framework (runtime)
+ ecewo-postgres provides asynchronous PostgreSQL integration (connection
+ pooling, async queries, transactions, parallel queries) for the ecewo C
+ web framework.
+ .
+ This package contains the shared library.
+
+Package: libecewo-postgres0-dbgsym
+Source: ecewo-postgres
+Version: 0.2.0+git20260906.fe801ea-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 47
+Depends: libecewo-postgres0 (= 0.2.0+git20260906.fe801ea-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-postgres/libecewo-postgres0-dbgsym_0.2.0+git20260906.fe801ea-1~aatdeb13u1_armhf.deb
+Size: 32232
+SHA256: c99cce56835545513e8a7f861c55f82f35a8d84cd1e999adfb4c68124c6b64f0
+SHA1: bc3f2ea41c60aea50871bf8f7ad58b9de8943fa8
+MD5sum: 52035728e1cd2fdb37179a83b0876cfa
+Description: debug symbols for libecewo-postgres0
+Build-Ids: 5f7e8a1e65db0cdbca02473d096bf5fadc52c38e
+
+Package: libecewo-session-dev
+Source: ecewo-session
+Version: 0.2.0+git20260906.f3a98b7-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 35
+Depends: libecewo-session0 (= 0.2.0+git20260906.f3a98b7-1~aatdeb13u1), libecewo-dev (>= 4.1.0), libecewo-cookie-dev (>= 0.2.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-session
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-session/libecewo-session-dev_0.2.0+git20260906.f3a98b7-1~aatdeb13u1_armhf.deb
+Size: 7040
+SHA256: 9ebb2c2552111533d134857da955f6219f7a7d7e85bd5cc42f0c3ffcf9a115f2
+SHA1: 7963e2745e021f2309def680593b2342c7a7582a
+MD5sum: c75cc81daeba0d8aae3f35e294da8210
+Description: server-side session management plugin for the ecewo C web framework (development files)
+ ecewo-session provides server-side session storage over cookies for the
+ ecewo C web framework. Requires ecewo-cookie.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-session.
+
+Package: libecewo-session0
+Source: ecewo-session
+Version: 0.2.0+git20260906.f3a98b7-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 86
+Depends: libc6 (>= 2.34), libecewo-cookie0 (>= 0.2.0), libecewo4 (>= 4.1.0), libuv1t64 (>= 1.4.2)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-session
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-session/libecewo-session0_0.2.0+git20260906.f3a98b7-1~aatdeb13u1_armhf.deb
+Size: 11720
+SHA256: b7c922dab5a1f066538cb278e16348957c1e84d4d36c75027708bb26b482513c
+SHA1: d582759cd001d147ea3948ffa55bd4a5e808fa12
+MD5sum: 8acdccfddf6e24527cea858161ff736e
+Description: server-side session management plugin for the ecewo C web framework (runtime)
+ ecewo-session provides server-side session storage over cookies for the
+ ecewo C web framework. Requires ecewo-cookie.
+ .
+ This package contains the shared library.
+
+Package: libecewo-session0-dbgsym
+Source: ecewo-session
+Version: 0.2.0+git20260906.f3a98b7-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 31
+Depends: libecewo-session0 (= 0.2.0+git20260906.f3a98b7-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-session/libecewo-session0-dbgsym_0.2.0+git20260906.f3a98b7-1~aatdeb13u1_armhf.deb
+Size: 17156
+SHA256: e047ae71202df933cdff5ef2e37c160c20f4fee03463eb49d20a9b34a0cab3d0
+SHA1: f1b20e74539f323cda43fd7f48afecce33cc56b0
+MD5sum: 19c64d41823ac6b6067a5614ff18f257
+Description: debug symbols for libecewo-session0
+Build-Ids: 6b50853a5ee7ec761cb982cc9f513654867e347c
+
+Package: libecewo-static-dev
+Source: ecewo-static
+Version: 0.2.0+git20260906.ff549aa-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 38
+Depends: libecewo-static0 (= 0.2.0+git20260906.ff549aa-1~aatdeb13u1), libecewo-dev (>= 4.1.0), libecewo-fs-dev (>= 0.2.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-static
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-static/libecewo-static-dev_0.2.0+git20260906.ff549aa-1~aatdeb13u1_armhf.deb
+Size: 7632
+SHA256: 32864821944d99f4ac7a0ff1b99fa29f9136d952a91cda05df4e0b66caca96d1
+SHA1: 973a06564de0f134ff34f7cb6ea729c534f39542
+MD5sum: c2137c3b1121e0ee208d63449981824f
+Description: static file serving plugin for the ecewo C web framework (development files)
+ ecewo-static serves static files (MIME detection, ETag caching,
+ directory redirect, extension fallback) for the ecewo C web framework.
+ Built on top of ecewo-fs.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-static.
+
+Package: libecewo-static0
+Source: ecewo-static
+Version: 0.2.0+git20260906.ff549aa-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 88
+Depends: libc6 (>= 2.34), libecewo-fs0 (>= 0.2.0), libecewo4 (>= 4.1.0), libuv1t64 (>= 1.8.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-static
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-static/libecewo-static0_0.2.0+git20260906.ff549aa-1~aatdeb13u1_armhf.deb
+Size: 16288
+SHA256: 588db0e09b0a8ef887d80bc09d2600316a50d1d57275b36134815464300e2f47
+SHA1: 55d9bca8d7de64250511efaa7e46e2805113a31a
+MD5sum: 4d5bfc36d4184382aa381e5fa345efee
+Description: static file serving plugin for the ecewo C web framework (runtime)
+ ecewo-static serves static files (MIME detection, ETag caching,
+ directory redirect, extension fallback) for the ecewo C web framework.
+ Built on top of ecewo-fs.
+ .
+ This package contains the shared library.
+
+Package: libecewo-static0-dbgsym
+Source: ecewo-static
+Version: 0.2.0+git20260906.ff549aa-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 40
+Depends: libecewo-static0 (= 0.2.0+git20260906.ff549aa-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-static/libecewo-static0-dbgsym_0.2.0+git20260906.ff549aa-1~aatdeb13u1_armhf.deb
+Size: 26552
+SHA256: 536c9d5bf331acc072000ad9766634e1c7010907c3ff34051c7d831375b1338f
+SHA1: 95183bb8ab66dc2b9bf4a98ac955cbd697e0f734
+MD5sum: 55211d422aa20624a4fe8d8c3facf45a
+Description: debug symbols for libecewo-static0
+Build-Ids: fa1e47791834b934fde98a4fa1234c95c33f6a00
+
+Package: libecewo-ws-dev
+Source: ecewo-ws
+Version: 0.1.0+git20260906.f661f45-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 42
+Depends: libecewo-ws0 (= 0.1.0+git20260906.f661f45-1~aatdeb13u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-ws
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-ws/libecewo-ws-dev_0.1.0+git20260906.f661f45-1~aatdeb13u1_armhf.deb
+Size: 8496
+SHA256: 1291c3818166813e55f2834628a8b605f590f20aba13f6fbcd3fad4377ef4f5a
+SHA1: 8c0eef9606b52404857f53784705692f5363d3b9
+MD5sum: c46fa9066f411373b2ea280f8bbe3fd3
+Description: WebSocket server plugin for the ecewo C web framework (development files)
+ ecewo-ws implements a WebSocket (RFC 6455) server on top of ecewo's
+ HTTP connection-takeover API.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-ws. libuv1-dev is a
+ private implementation dependency (not exposed by the public header) so
+ it is not pulled in here.
+
+Package: libecewo-ws0
+Source: ecewo-ws
+Version: 0.1.0+git20260906.f661f45-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 91
+Depends: libc6 (>= 2.4), libecewo4 (>= 4.1.0), libuv1t64 (>= 1.4.2)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-ws
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-ws/libecewo-ws0_0.1.0+git20260906.f661f45-1~aatdeb13u1_armhf.deb
+Size: 18300
+SHA256: 328c525c859c306387d1d50f7b5b665de9af564aea239e11a8e14df429870297
+SHA1: 0769b15ee8086226b50aeb6b567ba90ff564f520
+MD5sum: 550828dceaf3f28f9d0f2dcad0321f7e
+Description: WebSocket server plugin for the ecewo C web framework (runtime)
+ ecewo-ws implements a WebSocket (RFC 6455) server on top of ecewo's
+ HTTP connection-takeover API.
+ .
+ This package contains the shared library.
+
+Package: libecewo-ws0-dbgsym
+Source: ecewo-ws
+Version: 0.1.0+git20260906.f661f45-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 40
+Depends: libecewo-ws0 (= 0.1.0+git20260906.f661f45-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-ws/libecewo-ws0-dbgsym_0.1.0+git20260906.f661f45-1~aatdeb13u1_armhf.deb
+Size: 26584
+SHA256: dbfda9d7aa85ec05d6bcbbd264cc81f734e58cb1e0e5f1ff51e0dd3c4f99716d
+SHA1: b88556533a45e1354997846f1e455757751218ae
+MD5sum: af5dd6c026656f79f3f865f495614169
+Description: debug symbols for libecewo-ws0
+Build-Ids: 073fbe42f959ad5812438e78be3d52f4de2de19f
+
+Package: libecewo4
+Source: ecewo
+Version: 4.1.0+git20260906.2b81bc6-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 89
+Depends: libc6 (>= 2.34), libllhttp9.2 (>= 7.3.0+dfsg1+~cs24.12.11), libuv1t64 (>= 1.4.2)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo/libecewo4_4.1.0+git20260906.2b81bc6-1~aatdeb13u1_armhf.deb
+Size: 36108
+SHA256: 55d11859eb155f728d39616c2137e4adfcbe39fcafcf491fea3acb723067b108
+SHA1: 4c3275181c911684bbe91d3089ce4941d05630f8
+MD5sum: bbacc23bcbf9761d57697d1df5dfb37a
+Description: asynchronous single-threaded C web framework (runtime)
+ ecewo is an asynchronous, single-threaded, Express.js-style C web
+ framework built on libuv (event loop), llhttp (HTTP/1.1 parsing) and a
+ vendored rax radix-tree router, with a custom arena allocator. The
+ public API is a single header (ecewo.h) and every public symbol is
+ ecewo_*-prefixed; types are opaque for ABI/FFI safety.
+ .
+ This package contains the shared library.
+
+Package: libecewo4-dbgsym
+Source: ecewo
+Version: 4.1.0+git20260906.2b81bc6-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 143
+Depends: libecewo4 (= 4.1.0+git20260906.2b81bc6-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo/libecewo4-dbgsym_4.1.0+git20260906.2b81bc6-1~aatdeb13u1_armhf.deb
+Size: 122796
+SHA256: 289b1f4a6f17ef0e7e1728233373eaa6a487cd02bd9c14ede23356f966132f59
+SHA1: 865df58ea2db4c81f6241bb1d79a0abe0980b503
+MD5sum: 621ea6ce4b9aa3f1dfb6014bf2279830
+Description: debug symbols for libecewo4
+Build-Ids: ffd619fdba542a2157851238e0c6d3de217561dd
+
+Package: libjwt14
+Source: libjwt3
+Version: 3.8.0-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Benjamin Collins <bcollins@libjwt.io>
+Installed-Size: 219
+Depends: libc6 (>= 2.38), libcurl4t64 (>= 7.16.2), libgnutls30t64 (>= 3.8.4), libjansson4 (>= 2.14), libssl3t64 (>= 3.0.0)
+Suggests: jwt-tools
+Multi-Arch: same
+Homepage: https://libjwt.io
+Priority: optional
+Section: libs
+Filename: pool/main/libj/libjwt3/libjwt14_3.8.0-1~aatdeb13u1_armhf.deb
+Size: 69324
+SHA256: e7d482dd66de75dce6fb9cdfb482713a6c892f89ac75babecd914740efcb86df
+SHA1: cdb97ff7843962487967550b8654667c0dac00b2
+MD5sum: 91a211e1416f353c16168d69809ced92
+Description: C JSON Web Token Library +JWK +JWKS
+ libjwt is a library which allows you to encode and decode
+ JSON Web Tokens (JWT).
+ .
+ JSON Web Tokens are an open, industry standard RFC 7519 method for
+ representing claims securely between two parties.
+
+Package: libjwt14-dbgsym
+Source: libjwt3
+Version: 3.8.0-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Benjamin Collins <bcollins@libjwt.io>
+Installed-Size: 307
+Depends: libjwt14 (= 3.8.0-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/libj/libjwt3/libjwt14-dbgsym_3.8.0-1~aatdeb13u1_armhf.deb
+Size: 275608
+SHA256: 40e6470ea13eec778c3edd9c898d1f13f0ceff5c4bcb0bf9118e0c7fd8e59b41
+SHA1: 7ed70dd51ab71b54ef1eec17de46520d33f265cf
+MD5sum: 29dbccb4aa2b9dfc1201d54a5f6cc4ae
+Description: debug symbols for libjwt14
+Build-Ids: 605bddd29fe768060a1c10414208fc10cc1ee272
+
+Package: libjwt14-dev
+Source: libjwt3
+Version: 3.8.0-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Benjamin Collins <bcollins@libjwt.io>
+Installed-Size: 425
+Depends: libjwt14 (= 3.8.0-1~aatdeb13u1)
+Suggests: libjwt14-doc
+Conflicts: libjwt-dev, libjwt-gnutls-dev
+Multi-Arch: same
+Homepage: https://libjwt.io
+Priority: optional
+Section: libdevel
+Filename: pool/main/libj/libjwt3/libjwt14-dev_3.8.0-1~aatdeb13u1_armhf.deb
+Size: 118804
+SHA256: 67a13b183a7d72d8e9bd601a7baaa62a31a341b6fad7d460a5c987860806f6d6
+SHA1: c46d198467b1dcb171e1b2184d7f638f8667cde0
+MD5sum: f1c93f5c697f0951a83cc9babdeca61c
+Description: C JSON Web Token Library +JWK +JWKS - development
+ libjwt is a library which allows you to encode and decode
+ JSON Web Tokens (JWT).
+ .
+ JSON Web Tokens are an open, industry standard RFC 7519 method for
+ representing claims securely between two parties.
+ .
+ This package contains the development files.
+
+Package: libjwt14-doc
+Source: libjwt3
+Version: 3.8.0-1~aatdeb13u1
+Architecture: all
+Maintainer: Benjamin Collins <bcollins@libjwt.io>
+Installed-Size: 2031
+Depends: libjwt14-dev (>= 3.8.0-1~aatdeb13u1), libjwt14-dev (<< 3.8.0-1~aatdeb13u1.1~)
+Homepage: https://libjwt.io
+Priority: optional
+Section: doc
+Filename: pool/main/libj/libjwt3/libjwt14-doc_3.8.0-1~aatdeb13u1_all.deb
+Size: 315504
+SHA256: c0ffcf44dfe8459b67beae23a1805d83d7e9d2a2c53d317cf8a4bfbf390d74d6
+SHA1: 17158e659ca52423f8135f1f860b6bc39ba53f59
+MD5sum: 9f1ad75343f60bf13b0709d4c8eef6f0
+Description: C JSON Web Token Library +JWK +JWKS - documentation
+ libjwt is a library which allows you to encode and decode
+ JSON Web Tokens (JWT).
+ .
+ JSON Web Tokens are an open, industry standard RFC 7519 method for
+ representing claims securely between two parties.
+ .
+ This package contains documentation in HTML format.
+
+Package: linux-headers-6.12.5-grate-armhf
+Source: linux-grate
+Version: 6.12.5-2~aatdeb13u2
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 58404
+Depends: linux-image-6.12.5-grate-armhf (= 6.12.5-2~aatdeb13u2)
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-grate/linux-headers-6.12.5-grate-armhf_6.12.5-2~aatdeb13u2_armhf.deb
+Size: 9997512
+SHA256: 89cba9abb3185ceaf30b707197d3364fb5818b196f89a6756d2508fe8b2db9c3
+SHA1: d0e1a2cf55d738eb212266013dc84d28f8dbb4e6
+MD5sum: 774bc2cf87b1ad6b9d2488729d7991fd
+Description: Linux kernel headers 6.12.5 (Grate driver variant)
+ This package provides kernel header files for version 6.12.5
+ for building external modules against the Grate-enabled kernel.
+
+Package: linux-headers-6.12.5-grate-armhf-dbgsym
+Source: linux-grate
+Version: 6.12.5-2~aatdeb13u2
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 463
+Depends: linux-headers-6.12.5-grate-armhf (= 6.12.5-2~aatdeb13u2)
+Priority: optional
+Section: debug
+Filename: pool/main/l/linux-grate/linux-headers-6.12.5-grate-armhf-dbgsym_6.12.5-2~aatdeb13u2_armhf.deb
+Size: 28716
+SHA256: 511b5ae837149dec415a486f2d3cd6ba32c457807247aa8072c1919b2325ad8b
+SHA1: c74f0f451277bdd4760293bdb56162b82540ad79
+MD5sum: a4ad8005c7a4d7e1e927be0175eefe4d
+Description: debug symbols for linux-headers-6.12.5-grate-armhf
+Build-Ids: 12c1835dd42a09fef377ca05e2da337171d74fa1 1c349d1f8d9effe4464b804d77a683007d491ea6 2d0cb5f77e67b06dd552848f5f335ef572f81cd2 2db8b493604010bcae21a63a21717884a58d860d 3883a1aa25b810bff727fa700fef5b7786ef2d09 3a4b2ffc11b4b3835dcbce9d2b5c07483b095e42 52a203471cf89242d1fbb05d3e27a7226b06128b 66d9ea10f3100ec95de90af459c5ce5cec63e815 90a862ab323c9939b41836cea556b5da0ee53511 96455dfa84ddcc701a3947f7e1dc27619b94b000 9fdf70f4caca586548c9c7a2ac02f755e074188a c2c9637423f99f21a7cecd05f9eb635081d31cc0
+
+Package: linux-headers-6.18.44-m8x-armhf
+Source: linux-m8x
+Version: 6.18.44-2~aatdeb13u2
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 61948
+Depends: linux-image-6.18.44-m8x-armhf (= 6.18.44-2~aatdeb13u2)
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-m8x/linux-headers-6.18.44-m8x-armhf_6.18.44-2~aatdeb13u2_armhf.deb
+Size: 10587336
+SHA256: 707c3b16880e9de028515e07ad32cc8b920e6deaee729c25e8d27da6f6c6e0e0
+SHA1: 3e9a5434c7f23ed42f0b59ea0610d1f7ac84e8fe
+MD5sum: b6160abb17e4b2783b5e95da4329aa00
+Description: Linux kernel headers 6.18.44 (Amlogic Meson8 / m8x variant)
+ This package provides kernel header files for version 6.18.44
+ for building external modules against the m8x-enabled kernel.
+
+Package: linux-headers-6.18.44-m8x-armhf-dbgsym
+Source: linux-m8x
+Version: 6.18.44-2~aatdeb13u2
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 403
+Depends: linux-headers-6.18.44-m8x-armhf (= 6.18.44-2~aatdeb13u2)
+Priority: optional
+Section: debug
+Filename: pool/main/l/linux-m8x/linux-headers-6.18.44-m8x-armhf-dbgsym_6.18.44-2~aatdeb13u2_armhf.deb
+Size: 25764
+SHA256: b96f4ff369f9bd50512939e9ba0edc9a8e3b515ef47cb59054d752e98c43d481
+SHA1: d51391001130688438ce8609b8d36621bc5603aa
+MD5sum: b976c46150fb79e8076fa3ee34e3dd2b
+Description: debug symbols for linux-headers-6.18.44-m8x-armhf
+Build-Ids: 24e2bf9628145d78e4211a386c3016d284d274b6 2d0cb5f77e67b06dd552848f5f335ef572f81cd2 3883a1aa25b810bff727fa700fef5b7786ef2d09 3a4b2ffc11b4b3835dcbce9d2b5c07483b095e42 466c6f542083a0e833fbf99b33f8762f5bd06ac9 52a203471cf89242d1fbb05d3e27a7226b06128b 652011f5b87b9381aab0ba24f56cf754ed61bb25 b79b5261cc04685da372ebd4bb6c5dbdebecc993 ed4065f151d2419ce54a09ac565dc4923559ed3a f0403e1344212caa78393a047a5614916ef670f7
+
+Package: linux-headers-grate
+Source: linux-grate
+Version: 6.12.5-2~aatdeb13u2
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 8
+Depends: linux-headers-6.12.5-grate-armhf (= 6.12.5-2~aatdeb13u2)
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-grate/linux-headers-grate_6.12.5-2~aatdeb13u2_armhf.deb
+Size: 1856
+SHA256: ce4762b37dbe8276611067d02ccf16cf6dd1be9287b15c2facdbfa0a43a33cab
+SHA1: e2965fe0ea7cc8cee980ee5c4fbe98ac93da812c
+MD5sum: ad9d9df43ef5c17273156b7318f8a0e7
+Description: Linux kernel headers (Grate) - meta package
+ This is a meta-package that always depends on the latest Grate kernel headers.
+
+Package: linux-headers-m8x
+Source: linux-m8x
+Version: 6.18.44-2~aatdeb13u2
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 8
+Depends: linux-headers-6.18.44-m8x-armhf (= 6.18.44-2~aatdeb13u2)
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-m8x/linux-headers-m8x_6.18.44-2~aatdeb13u2_armhf.deb
+Size: 2204
+SHA256: 0506b89bd3826343477e799353278a050c6ff2ad1532db2d88eefbcdb3978316
+SHA1: e0759ba7a1c56e912bac5fdfb882e7268adf7a06
+MD5sum: 3b161faea54046bb048dc6fdc8ec05a2
+Description: Linux kernel headers (m8x) - meta package
+ This is a meta-package that always depends on the latest m8x kernel headers.
+
+Package: linux-image-6.12.5-grate-armhf
+Source: linux-grate
+Version: 6.12.5-2~aatdeb13u2
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 20695
+Depends: kmod, linux-base
+Provides: linux-image
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-grate/linux-image-6.12.5-grate-armhf_6.12.5-2~aatdeb13u2_armhf.deb
+Size: 13259196
+SHA256: 72d416dca8496a756e7c21103d50b84abc7982d070a758e924de6090c892d01e
+SHA1: 07d28f6caece2425648e2a4f659b4c939037e9b7
+MD5sum: 8ecb28d30ee86a487099e8e5b3def319
+Description: Linux kernel 6.12.5 (Grate driver variant)
+ This package contains the Linux kernel, modules and corresponding other
+ files, version 6.12.5, specifically built with Grate drivers
+ for Tegra hardware.
+
+Package: linux-image-6.18.44-m8x-armhf
+Source: linux-m8x
+Version: 6.18.44-2~aatdeb13u2
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 56581
+Depends: kmod, linux-base
+Provides: linux-image
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-m8x/linux-image-6.18.44-m8x-armhf_6.18.44-2~aatdeb13u2_armhf.deb
+Size: 29506908
+SHA256: 831bc87fee0ed6f30a95a7ff560ffe8372cd170591152c2145594d485ca60043
+SHA1: 29966df558ea2c623faac1ccc0efbbd148045f13
+MD5sum: ba288999179863a22b8ebe3ceaaa63bb
+Description: Linux kernel 6.18.44 (Amlogic Meson8 / m8x variant)
+ This package contains the Linux kernel, modules and corresponding other
+ files, version 6.18.44, specifically built for Amlogic Meson8 and Meson8m2
+ TV boxes, with the meson8 changes from the xdarklight tree.
+ .
+ It ships a uImage for legacy Amlogic u-boot along with the device trees
+ for the supported boards.
+
+Package: linux-image-grate
+Source: linux-grate
+Version: 6.12.5-2~aatdeb13u2
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 8
+Depends: linux-image-6.12.5-grate-armhf (= 6.12.5-2~aatdeb13u2)
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-grate/linux-image-grate_6.12.5-2~aatdeb13u2_armhf.deb
+Size: 1888
+SHA256: 21a71a05f7583b97eb04bc3584216ffc32d6e0cd820bcc072c4c0847fc1a3ce4
+SHA1: a71d05e9626089965f706b9ab5ecb66262f62380
+MD5sum: dee729b14c8407f2902171dbd47d9182
+Description: Linux kernel (Grate) - meta package
+ This is a meta-package that always depends on the latest Grate kernel.
+ Installing this package will ensure you get kernel updates automatically.
+
+Package: linux-image-m8x
+Source: linux-m8x
+Version: 6.18.44-2~aatdeb13u2
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 8
+Depends: linux-image-6.18.44-m8x-armhf (= 6.18.44-2~aatdeb13u2)
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-m8x/linux-image-m8x_6.18.44-2~aatdeb13u2_armhf.deb
+Size: 2236
+SHA256: 377dc40260c48e7bba294234dc70849a956427a890d411ce250701dfa994520a
+SHA1: 3661682eaed08d4ebd015f8d5d88acd57a2f0347
+MD5sum: 227d024ac36f6a5ee656ab93444b0817
+Description: Linux kernel (m8x) - meta package
+ This is a meta-package that always depends on the latest m8x kernel.
+ Installing this package will ensure you get kernel updates automatically.
+
+Package: linux-libc-dev-grate
+Source: linux-grate
+Version: 6.12.5-2~aatdeb13u2
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 7030
+Conflicts: linux-libc-dev
+Replaces: linux-libc-dev
+Provides: linux-kernel-headers
+Multi-Arch: same
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: devel
+Filename: pool/main/l/linux-grate/linux-libc-dev-grate_6.12.5-2~aatdeb13u2_armhf.deb
+Size: 1358836
+SHA256: c71157b845025211eb2b0f08f67d34de687190f2c9315f9965e621d6f1d79e5a
+SHA1: 3a3656f5ffad07e02d959acfc0234a4bdb484f63
+MD5sum: 14431275413098cbfdacc9e9554297d1
+Description: Linux support headers for userspace development (Grate variant)
+ This package provides userspace headers from the Linux kernel with Grate
+ driver support. These headers are used by the installed headers for GNU
+ glibc and other system libraries.
+
+Package: linux-libc-dev-m8x
+Source: linux-m8x
+Version: 6.18.44-2~aatdeb13u2
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 7369
+Conflicts: linux-libc-dev
+Replaces: linux-libc-dev
+Provides: linux-kernel-headers
+Multi-Arch: same
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: devel
+Filename: pool/main/l/linux-m8x/linux-libc-dev-m8x_6.18.44-2~aatdeb13u2_armhf.deb
+Size: 1425980
+SHA256: 6442e5d60db26320417b749ed45a1c9b606bc1cc02e07b5405c105ee78e2d1c0
+SHA1: a4595998608f3951a591af2ff6a9fc872c3c4fc1
+MD5sum: 9046a61fd146e2ade731993d67863600
+Description: Linux support headers for userspace development (m8x variant)
+ This package provides userspace headers from the Linux kernel with Amlogic
+ Meson8 support. These headers are used by the installed headers for GNU
+ glibc and other system libraries.
+
+Package: renpy-rapt
+Version: 8.3.4-3~aatdeb13u3
+Architecture: all
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 112117
+Depends: renpy (>= 8.3.4), renpy (<< 8.3.5~)
+Recommends: openjdk-21-jdk-headless | default-jdk-headless, google-android-platform-35-installer, google-android-build-tools-35.0.1-installer, google-android-platform-tools-installer
+Homepage: https://www.renpy.org/
+Priority: optional
+Section: games
+Filename: pool/main/r/renpy-rapt/renpy-rapt_8.3.4-3~aatdeb13u3_all.deb
+Size: 51442240
+SHA256: d3d77301a5a16e4591a8620668a6928477a1027114cb6caf75423c62bc0a61ff
+SHA1: 022c55620d6636d16727013b3bcdc23c53ca9f0f
+MD5sum: 513a41e6c2dd5ced477f5f22a791ba96
+Description: framework for developing visual-novel type games - Android support
+ Ren'Py is a programming language and runtime, intended to ease the creation
+ of visual-novel type games. It contains features that make it easy to
+ display thoughts, dialogue, and menus; to display images to the user; to
+ write game logic; and to support the saving and loading of games.
+ .
+ This package installs the upstream Ren'Py 8.3.4 RAPT (Ren'Py Android
+ Packaging Tool) files under /usr/share/games/renpy/rapt so the Debian
+ Ren'Py launcher can build Android packages. The Android SDK is expected
+ at /usr/lib/android-sdk from the google-android-*-installer packages.
+ Gradle working copies are written to ~/.cache/renpy-rapt.
+
+Package: renpy-renios
+Version: 8.3.4-2~aatdeb13u2
+Architecture: all
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 297746
+Depends: renpy (>= 8.3.4), renpy (<< 8.3.5~)
+Homepage: https://www.renpy.org/
+Priority: optional
+Section: games
+Filename: pool/main/r/renpy-renios/renpy-renios_8.3.4-2~aatdeb13u2_all.deb
+Size: 63608344
+SHA256: f062dc28d9e1c660b002ef90770cb7dabe989203046a479715a3d6d276b06c4e
+SHA1: 9cf310a23ae0485a3ad3d0978b07e97ac253d3c6
+MD5sum: 7392fb528f27a1220fd7229e367585f3
+Description: framework for developing visual-novel type games - iOS support
+ Ren'Py is a programming language and runtime, intended to ease the creation
+ of visual-novel type games. It contains features that make it easy to
+ display thoughts, dialogue, and menus; to display images to the user; to
+ write game logic; and to support the saving and loading of games.
+ .
+ This package installs the upstream Ren'Py 8.3.4 Renios files under
+ /usr/share/games/renpy/renios so the Debian Ren'Py launcher can generate
+ Xcode projects. Building and signing the iOS app still requires Xcode on
+ macOS.
+
+Package: renpy-web
+Version: 8.3.4-3~aatdeb13u3
+Architecture: all
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 36763
+Depends: renpy (>= 8.3.4), renpy (<< 8.3.5~)
+Homepage: https://www.renpy.org/
+Priority: optional
+Section: games
+Filename: pool/main/r/renpy-web/renpy-web_8.3.4-3~aatdeb13u3_all.deb
+Size: 8920684
+SHA256: 61bb7c2b8956b408cadc915da2986f2035720fc8df634208ba577c75695fbe0e
+SHA1: beaca9a5927bca4392b0a1bc358a19c70ef78f64
+MD5sum: 0e3b833c539d2d6ab9bad2922e91ca10
+Description: framework for developing visual-novel type games - web support
+ Ren'Py is a programming language and runtime, intended to ease the creation
+ of visual-novel type games. It contains features that make it easy to
+ display thoughts, dialogue, and menus; to display images to the user; to
+ write game logic; and to support the saving and loading of games.
+ .
+ This package installs the upstream Ren'Py 8.3.4 web (Renpyweb) files under
+ /usr/share/games/renpy/web so the Debian Ren'Py launcher can build web
+ distributions. It also installs a launcher helper so CLI web_build and
+ distribute work without the full upstream SDK.
+
+Package: sblg
+Version: 0.6.1-2~aatdeb13u2
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 1886
+Depends: libc6 (>= 2.38), libexpat1 (>= 2.0.1)
+Suggests: lowdown
+Homepage: https://kristaps.bsd.lv/sblg
+Priority: optional
+Section: web
+Filename: pool/main/s/sblg/sblg_0.6.1-2~aatdeb13u2_armhf.deb
+Size: 725024
+SHA256: fdacec0613bdef21f8337f4cc58ebb5e1a88228b81c6b9825cc9769fd4da0c23
+SHA1: ee0c4fcb6377d0167d127b6e0ce0bae32249db21
+MD5sum: 9549ee2e796b3123c77e7d5c8a29b88a
+Description: static blog generator
+ sblg merges articles into templates and writes static HTML, Atom
+ feeds and JSON. It is meant to be driven from a make-style build.
+
+Package: sblg-dbgsym
+Source: sblg
+Version: 0.6.1-2~aatdeb13u2
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 126
+Depends: sblg (= 0.6.1-2~aatdeb13u2)
+Priority: optional
+Section: debug
+Filename: pool/main/s/sblg/sblg-dbgsym_0.6.1-2~aatdeb13u2_armhf.deb
+Size: 71916
+SHA256: 573c4cccc1fafc213d12c54e35cfe031f360e7680313aa4d9374a77a2d9f5562
+SHA1: f74fd74976b76f53fa469e7e9f55560a69981879
+MD5sum: c630780d3206d7fa47e3ab8f87f11539
+Description: debug symbols for sblg
+Build-Ids: c54fdb4036c1dec29053daefcc6b2571456bbf1e
+
+Package: sonar-scanner
+Version: 8.0.1.6346-1~aatdeb13u1
+Architecture: all
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 10074
+Depends: openjdk-17-jre-headless | openjdk-21-jre-headless
+Homepage: https://github.com/SonarSource/sonar-scanner-cli
+Priority: optional
+Section: devel
+Filename: pool/main/s/sonar-scanner/sonar-scanner_8.0.1.6346-1~aatdeb13u1_all.deb
+Size: 8592048
+SHA256: 8188b5cda66214a8faa0379b84f3f444824a89db7eec87869a2d64489d0ce952
+SHA1: dbe7aea8ee149e1d13c902101161d1add7662385
+MD5sum: 4064da32204b40317f9a23f0df5efae4
+Description: Scanner CLI for SonarQube and SonarCloud
+ SonarScanner is the scanner to use when there is no specific scanner
+ for your build system. It works with SonarQube and SonarCloud to
+ analyze source code and detect bugs, vulnerabilities, and code smells.
+
+Package: trivy
+Version: 0.76.2-1~aatdeb13u1
+Architecture: armhf
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 159012
+Homepage: https://trivy.dev
+Priority: optional
+Section: utils
+Filename: pool/main/t/trivy/trivy_0.76.2-1~aatdeb13u1_armhf.deb
+Size: 30327808
+SHA256: 987da54af99a98e377e5626f8cdc4bde54666801e10c968ab49b9cbda2fea4a7
+SHA1: 6d9a175f0423c224366fac44a6f91d69b9f60158
+MD5sum: b45eb8d6169296464761c6c7b0fd7580
+Description: Comprehensive and versatile security scanner
+ Trivy is a security scanner for container images, filesystems, git
+ repositories, VM images and Kubernetes. This package ships the upstream
+ Linux binary as /usr/bin/trivy.
+
+Package: vnu
+Version: 26.11.28-1~aatdeb13u1
+Architecture: all
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 31790
+Depends: default-jre-headless (>= 2:1.17) | openjdk-17-jre-headless
+Homepage: https://validator.github.io/validator/
+Priority: optional
+Section: java
+Filename: pool/main/v/vnu/vnu_26.11.28-1~aatdeb13u1_all.deb
+Size: 29722580
+SHA256: 4e110d24b2b37636383e914b5fc3924437638da3d25a36f188275993a7309d7b
+SHA1: f0ce20b864320d5e0a52638a34226540471e29cb
+MD5sum: 930b65cac5de2f1748d1a02e8de76171
+Description: Nu Html Checker (HTML, CSS and SVG validator)
+ The Nu Html Checker (vnu) catches unintended mistakes in HTML, CSS and
+ SVG. It can batch-check documents from the command line and can also be
+ run as an HTTP service similar to validator.w3.org/nu.
+ .
+ This package ships the upstream standalone vnu.jar and a /usr/bin/vnu
+ wrapper. Requires the default JRE to be Java 17 or newer.
+
