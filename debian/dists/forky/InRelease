@@ -4,7 +4,7 @@ Hash: SHA512
 Origin: aat-debci-repository
 Label: aat-debci-repository
 Codename: forky
-Date: Fri, 18 Dec 2026 07:19:59 UTC
+Date: Fri, 18 Dec 2026 07:20:17 UTC
 Architectures: amd64 arm64 armel armhf i386 ppc64el riscv64 s390x
 Components: main
 MD5Sum:
@@ -20,8 +20,8 @@ MD5Sum:
  37ac81e5be59c63c78d530028b13d76c 41529 main/binary-armhf/Packages
  f25b6bdfaba4e2e6960cbcd8c57dee07 9520 main/binary-armhf/Packages.gz
  e4d3765a330dcb242322ab7be18e81d3 93 main/binary-armhf/Release
- dbef126687911d8a71e45cdc8bdbc174 39601 main/binary-i386/Packages
- f3e4635c9ef0377a983d964660fea164 9215 main/binary-i386/Packages.gz
+ f2dbe3351b611edfe864f9f22e0e9196 41451 main/binary-i386/Packages
+ 0b0ef40f52859502d2c8a4b5b4395aa1 9515 main/binary-i386/Packages.gz
  240c8a54dfc2921c00f8db94a8a1e03f 92 main/binary-i386/Release
  aef8dc4b0eb9c820537ddd91325093b1 6075 main/binary-ppc64el/Packages
  f32287b89311672e3c3cda4c82a2ebbd 2235 main/binary-ppc64el/Packages.gz
@@ -45,8 +45,8 @@ SHA1:
  779f8e3082dc2c1ff54daf66bf9d6d6131afa129 41529 main/binary-armhf/Packages
  4f02244c223393245591e895667961370ecb08b2 9520 main/binary-armhf/Packages.gz
  86b2036a919ff7e668f783e1634a847cc62f2811 93 main/binary-armhf/Release
- e161259850330dbf1476bfe0c89867b2b53bb911 39601 main/binary-i386/Packages
- 985590f6350da8cf894740c18839d528f16fa26c 9215 main/binary-i386/Packages.gz
+ c4c01cbd56b92abfca07bd2973b74a10f20c2cf5 41451 main/binary-i386/Packages
+ 55b1114deb3994d2c1c57a778a6e4be8a75aea62 9515 main/binary-i386/Packages.gz
  7359278e37e4f239c9fb7e8fbb08a73033319de6 92 main/binary-i386/Release
  142e1f5295f31f3ccfebe105fe414d5102a5c310 6075 main/binary-ppc64el/Packages
  27d2e57ed357ebe7e9c14cfa9838544bd9a991e9 2235 main/binary-ppc64el/Packages.gz
@@ -70,8 +70,8 @@ SHA256:
  a0b3476e5695424996377dd7e1fbcbafbd96280498a38dd8edb405309a21b250 41529 main/binary-armhf/Packages
  5e7f40a66c9119b5b80c66b11e6df0c5687f65d6985fc37f1a17dedb29e44505 9520 main/binary-armhf/Packages.gz
  20300c53257fa5225faaac1ed19b871641a282042a2b7c4c4710f26e809cc764 93 main/binary-armhf/Release
- 3b36ca2ba71909fdd8f215c173b1392069f3834032d7b8ef8b82e246c745ca05 39601 main/binary-i386/Packages
- c107d3ffe274fd6b2ad65d6c874467dac92311530ffaf7ffdb9c15e4725b4410 9215 main/binary-i386/Packages.gz
+ caff526f13e57e322433fec3efe9a2fa27a2194b0494ad4b7b5da95843b057de 41451 main/binary-i386/Packages
+ 90337e8771618c3bce9860fe05a34b6db2cb007590a637fa07fcd9c2bc67dac5 9515 main/binary-i386/Packages.gz
  f4ac3b0249059a0fc18877f88cd2aec4a6846cc8a1bfc8729c05384395d1dc9b 92 main/binary-i386/Release
  0d163ff4109d7dcbe4771c260f9dc3326212b0837ae852ef5c198aced5d0b470 6075 main/binary-ppc64el/Packages
  96e9585f3b533db7448ae80c21219fa17a837338b8f69cc1617c82c77979d831 2235 main/binary-ppc64el/Packages.gz
@@ -84,17 +84,17 @@ SHA256:
  90ee000b684ee733890f09c4b066fd7d6e9bd657e28379d50523f12624da93c1 93 main/binary-s390x/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE1EuIPJyEFAFMxYiRi60lJfwT8XQFAmsk3p8ACgkQi60lJfwT
-8XTgrQ//YsW5hqZ4DRSsKgxK0XCilyN3UjyYwnHRG+zVphgwfru3tg9zGEf+/duB
-ngyT5TWTyqwv/mnZji7EML0AVgpnGnfH0E/LyWoCsRaWuaEYnhre7oeDBr4Mmiy1
-T/FAtet2W/KnhZeGWTUW5AIt6SoCPrO5RR+omDRjTzbW9/AP6jVEvdevYwAPvji8
-EErjBZJ+xbRSuqzlMPB47T8dbiDaTyJ3ZnzjlL0IuOzaQCzIRcaGH41/TD97MmDl
-n9YYrh4qRCsj+komsT9IzZcvYx81Lvv79sWwh8g2j6rmfGGwUd7z5cFIOF6/Bj5q
-NQyxjijxgKBu5dk7hvvJH7SaKLc4cGaAQDsEZ4oDf78iKWpCkzUjNRnt9sh6pMXM
-mSHZkE5grrIf/BjvDfA9G7Jttw/DAwmQNRjzUCZyIISS2/0k466U2935gAgnUvRT
-CkxLq/6a57nY+GIbN03yHrVJMUnnn9aunXLO6Drm+4C+rnX6inss0Sx8P4SUY642
-ydWEkJEMHhtUNc6RIrwxbD6VocQQZMA3yREoBGuBqAZs2aI9x+a/BQw9AMMIRdlT
-Ee1EuzqyiVlyqmwMV/aPec5oc0zrheaMLEHLDHUpj29Mv7p26OdSPaAySXanyP5Y
-DqHK39f/oVEC1KsgS0xXlvXmwZLUN90F01gIrMlADOJEHf2NGKE=
-=Y/7n
+iQIzBAEBCgAdFiEE1EuIPJyEFAFMxYiRi60lJfwT8XQFAmsk3rEACgkQi60lJfwT
+8XSQwxAAk/2RNa6cv9LcZPK6hZqXiilZKDXkNh37t1rt7jtWnPTTQUvNpBtJdsVe
+qPb7FLWWO8shrjftCkzLCarFhP3cocejmVlaD/joM+tOqHgLrOQCcCPATD7z2lz8
+7LlQwp7brUJ1b6WDTD2PAs3Px2dsBCzpVi+/LBbEoiwmSr1xlOJlXlxeTeWGd0HD
+WqmN6BsChh89Bv329630z2KWTl+udC9mV9q5fcLlXUES++havtH2lQ6jzatn2qNL
+eSUH0bMrPhwguWtFAQxOBpZnZr/hg1H3T3OFrYgnN0mQEtV1no9Vr4FGcHvMvrM+
+D/D76PvNGlXR4yiB0lNxtE9bve28I9b+pZ9LvWOac8d+yVU/CKfyb20Rhtd5rHVe
+D/bo+MWdE4xQHb5aztLt2ok6ITfmcBFYE7AQep4Qcz9/aRQbAWQ1sQV7TdcneZeM
+uBfy+cdbQGImaedh5J+BTuQpuAz0zSgccPumEPI/dmAHxUJtuALKF7bWcbonKpHi
+zp+rFDUV9YH1m7DgikV+3yLthbuExX07dKs8wBzdotdpLJp9ctvLdg17LG5GnMW2
+DSd39ECeSJLThDuUDMHJ1fsONeyCskFqgG42IsrenBvtuSHxlJR3lEDoRRE4qhbT
+o0GQQWqQl+rBOh2fXa8Gp6k2zYBLmMQ59VkEBSX0Bzvdvb/NDCY=
+=rBfJ
 -----END PGP SIGNATURE-----
