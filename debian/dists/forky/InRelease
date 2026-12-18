@@ -4,7 +4,7 @@ Hash: SHA512
 Origin: aat-debci-repository
 Label: aat-debci-repository
 Codename: forky
-Date: Thu, 17 Dec 2026 23:05:58 UTC
+Date: Thu, 17 Dec 2026 23:21:24 UTC
 Architectures: amd64 arm64 armel armhf i386 ppc64el riscv64 s390x
 Components: main
 MD5Sum:
@@ -84,17 +84,17 @@ SHA256:
  90ee000b684ee733890f09c4b066fd7d6e9bd657e28379d50523f12624da93c1 93 main/binary-s390x/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE1EuIPJyEFAFMxYiRi60lJfwT8XQFAmskatYACgkQi60lJfwT
-8XRYOg//e1ZNhgdWf0zm4oidrx37it92EQjzp4JLx6fEU5ZZkV1aLJ3xwUQyGY1j
-60+ibNDXW3LDEqoJ+GD7Z3Pj0CiNl73YhXNim7c6ZmtkHYcVvPU7+gMCvch8QBzW
-w/14SA2ri9BhYSVxwa7ZqFxwkRReknmKVivCdxF7n/LNH20xbDeNkhe751ky4b9Y
-1RtdT8CjGI22Rv9C7RSnjpRtr50ZaiCMyVxZQ7b9eWZ18DEaSmGfzmcTQaKNP9VM
-/ASL31m8XrNWCyrM8b5PHlzLy18ff4q3k8ZzlLNdYkSMAyKdt5pJRH/5TJngp9GV
-cxUBwLkhWsNBlaJcqKFdPCc4UP8JOmbd6C2Xq3h4yeJ59vADZN7dTR1z316mwbPs
-zPo+m6t5r/bKRd1Lw5Vtq5P0x5N+aHcoFmHM1i+HVsbl93I9GYKapmIzqbJRJ0lQ
-RiwuSc6dUoXaWamQ85mxchhAkk24+xGqkjfv+rQg4K6hAuEV082urx34N0ZbYwuC
-C9ZaCJ7OExW3rMl91CNQleV3JuyIm6tCJI7PMkj/iuEwJjn19B8aZrxDHmX7N4ZF
-mde70y14qTXmF6h7KxKNxjmGDUEoYnYWi4/a9lcxekVDNUiTCNGrFgdiQAprPKp+
-xDfIK0LB5enWMApbvR4KqFdNRJkfN5UzdE1xPmZbpW+54ayykXA=
-=NYXF
+iQIzBAEBCgAdFiEE1EuIPJyEFAFMxYiRi60lJfwT8XQFAmskbnUACgkQi60lJfwT
+8XSOgQ/+IlFAFztdNf7+M8FcI3k0ogidqq6no/4PE4k143wnCeNBjSQ2rPiBd/G+
+9jdNsyDTaZz21pZ8uFw1A03RGvEnCapXSG0uUHCAv7Pd6zDGqI1C7riiwgF59dLr
+e/t/060XhuqbdenELuiHzpWLuTG2j455HkqQ8bn+I6VEA49mvZViYNu+d8T1Zx48
+AQkSv2eO42sjxmcWrzSgvlrrL69ZkmyZJ6sgbxw0rpGgcYD5d5LrFVSDhQmyUBxo
+qaxjRiVh0u03Ehl153uD29kuj8CCn2zSN1qV+yHuPRO4PzaewfGpGXBR44AyNKCy
+TG1rogDbO20RxFtFEiRjmNbPaMqKfMUm2ujgqlK5qQPyWGvLZM0U6GxisWmkLX98
+J6VfKojaMZuSlTkVm8ur4Ra1F867825utb/c8ZUw4MrZ5eqVj5JZRLVv8TejzbCX
+ZQHsaG4hEj1POafgPMjcFfTvpgtR3sbe6OK0laEddTtawFetpp4/6Arh4iKxAC1i
+fjj5qyPSyRMv+yQ25fSrcB8rxb0jR4WBHkE2LjPdHvM8W/jVO7GGYvwwpsfCN0kL
+yHVVmpiz2dVyTu/z+0ore8qIObVEMU2Mtdaw38M2rJ+ZZsel/mpVybBhLIeoMjv5
+pXihQoPDdl1qA3cyoRvtlIh0gy41qrF64/wv+HthxjPgh68JiRc=
+=fiyC
 -----END PGP SIGNATURE-----
