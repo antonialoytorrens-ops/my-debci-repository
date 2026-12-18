@@ -456,6 +456,31 @@ MD5sum: 66fc46ac1773677e0642a32e0f5b4848
 Description: debug symbols for libecewo-https0
 Build-Ids: 20ffdfec038a66652422f42e144c78a4143ce55d
 
+Package: libecewo-mock-dev
+Source: ecewo-mock
+Version: 0.3.0+git20260622.df5de78-1~aatdeb13u1
+Architecture: riscv64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 32
+Depends: libecewo-mock0 (= 0.3.0+git20260622.df5de78-1~aatdeb13u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-mock
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-mock/libecewo-mock-dev_0.3.0+git20260622.df5de78-1~aatdeb13u1_riscv64.deb
+Size: 6268
+SHA256: 85c4c288d95231c1bbb0c55c3a42331ae29cdd7696fc060706455da9411f222a
+SHA1: a56fe25ca3cedf7301aeaae3f081d922a7a32403
+MD5sum: 59c9d2b4cdfa29ff663783068d82f78a
+Description: HTTP mocking/test harness for the ecewo C web framework (development files)
+ ecewo-mock is a test-support plugin for the ecewo C web framework: it
+ spins up a real server on a test port and provides request()/MockParams
+ helpers, used by the test suites of other ecewo plugins and by
+ application developers testing their own ecewo apps.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build tests against libecewo-mock.
+
 Package: libecewo-mock0
 Source: ecewo-mock
 Version: 0.3.0+git20260622.df5de78-1~aatdeb13u1
@@ -479,6 +504,25 @@ Description: HTTP mocking/test harness for the ecewo C web framework (runtime)
  application developers testing their own ecewo apps.
  .
  This package contains the shared library.
+
+Package: libecewo-mock0-dbgsym
+Source: ecewo-mock
+Version: 0.3.0+git20260622.df5de78-1~aatdeb13u1
+Auto-Built-Package: debug-symbols
+Architecture: riscv64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 35
+Depends: libecewo-mock0 (= 0.3.0+git20260622.df5de78-1~aatdeb13u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-mock/libecewo-mock0-dbgsym_0.3.0+git20260622.df5de78-1~aatdeb13u1_riscv64.deb
+Size: 20056
+SHA256: ec2e7fcf1645e25afa276e6c8e36021fb746e02a296dfca331a529cb23d04f1c
+SHA1: ccdc9b3478c0cdb2ca4d40f9d24abcaa8f06b176
+MD5sum: c8f380885adc668505d55e3c8d0130cb
+Description: debug symbols for libecewo-mock0
+Build-Ids: 5e81fbc14b0e023c3f33d5c56313123e193132d8
 
 Package: libecewo-multipart-dev
 Source: ecewo-multipart
