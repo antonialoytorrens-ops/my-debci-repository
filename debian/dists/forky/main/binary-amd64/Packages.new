@@ -1,0 +1,638 @@
+Package: libecewo-cluster-dev
+Source: ecewo-cluster
+Version: 0.2.0+git20260611.7264b1e-1~aatdeb14u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 41
+Depends: libecewo-cluster0 (= 0.2.0+git20260611.7264b1e-1~aatdeb14u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cluster
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cluster/libecewo-cluster-dev_0.2.0+git20260611.7264b1e-1~aatdeb14u1_amd64.deb
+Size: 7980
+SHA256: fe408ac509c8ef632fae1ac016e2af5909582e76a1ff257cd041b2e0917b3397
+SHA1: c00d62a9e5a400c539e9f6d4f2017bb756be2a8c
+MD5sum: 10e6879b109c8d41cf0d556f7d0406ca
+Description: multi-process clustering plugin for the ecewo C web framework (development files)
+ ecewo-cluster adds multi-process clustering to the ecewo C web framework
+ via SO_REUSEPORT, spreading incoming connections across CPU cores.
+ Linux-only (uses _GNU_SOURCE and SO_REUSEPORT).
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-cluster.
+
+Package: libecewo-cluster0
+Source: ecewo-cluster
+Version: 0.2.0+git20260611.7264b1e-1~aatdeb14u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 50
+Depends: libc6 (>= 2.38), libecewo4 (>= 4.1.0), libuv1t64 (>= 1.44.1)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cluster
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cluster/libecewo-cluster0_0.2.0+git20260611.7264b1e-1~aatdeb14u1_amd64.deb
+Size: 15300
+SHA256: db62c9bc7d8cd1f9dabf3d52de103f9615826037b107ee4d4a71e2f20833bfc4
+SHA1: 518a96054552c8deadeacf775a55f88ae2a0f601
+MD5sum: 80676d431d7afad23e20421f102f31d6
+Description: multi-process clustering plugin for the ecewo C web framework (runtime)
+ ecewo-cluster adds multi-process clustering to the ecewo C web framework
+ via SO_REUSEPORT, spreading incoming connections across CPU cores.
+ Linux-only (uses _GNU_SOURCE and SO_REUSEPORT).
+ .
+ This package contains the shared library.
+
+Package: libecewo-cluster0-dbgsym
+Source: ecewo-cluster
+Version: 0.2.0+git20260611.7264b1e-1~aatdeb14u1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 45
+Depends: libecewo-cluster0 (= 0.2.0+git20260611.7264b1e-1~aatdeb14u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-cluster/libecewo-cluster0-dbgsym_0.2.0+git20260611.7264b1e-1~aatdeb14u1_amd64.deb
+Size: 29372
+SHA256: df2d6a0082d127cc1a89b1d550c10a4412c768dd09e8b9d412fa266883bf84a7
+SHA1: 14338527f963095bf5287c44960f9b4035072d1f
+MD5sum: 21e2a34197c00fffa94ac43c1fcd3797
+Description: debug symbols for libecewo-cluster0
+Build-Ids: cdb6c633575e246574e67513a43e19ab2e91a6fe
+
+Package: libecewo-cookie-dev
+Source: ecewo-cookie
+Version: 0.2.0+git20260906.619c349-1~aatdeb14u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 34
+Depends: libecewo-cookie0 (= 0.2.0+git20260906.619c349-1~aatdeb14u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cookie
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cookie/libecewo-cookie-dev_0.2.0+git20260906.619c349-1~aatdeb14u1_amd64.deb
+Size: 6772
+SHA256: 4eb8de4aad45933a7c20b52aa33c660366f9a3bbd64cd9b0f7124e822a762290
+SHA1: 97d060632897ee2a6a1ef9b6588f75e3afb2b8b0
+MD5sum: d161fa0cfa70bb4355df696712af2bc5
+Description: cookie get/set/delete plugin for the ecewo C web framework (development files)
+ ecewo-cookie is a plugin for the ecewo C web framework providing
+ Set-Cookie/Cookie parsing and generation (Max-Age, Path, Domain,
+ Secure, HttpOnly, SameSite).
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-cookie.
+
+Package: libecewo-cookie0
+Source: ecewo-cookie
+Version: 0.2.0+git20260906.619c349-1~aatdeb14u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 38
+Depends: libc6 (>= 2.14), libecewo4 (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cookie
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cookie/libecewo-cookie0_0.2.0+git20260906.619c349-1~aatdeb14u1_amd64.deb
+Size: 8884
+SHA256: 82064a560a1415824c92d24808614de8c1f461f42a666bbf1fba7f81c679d4c4
+SHA1: 24d5c3d3c29e518a3867a8bfba18a2a1bc22ff4e
+MD5sum: 0b1c0775a371688aad4be29a146740f4
+Description: cookie get/set/delete plugin for the ecewo C web framework (runtime)
+ ecewo-cookie is a plugin for the ecewo C web framework providing
+ Set-Cookie/Cookie parsing and generation (Max-Age, Path, Domain,
+ Secure, HttpOnly, SameSite).
+ .
+ This package contains the shared library.
+
+Package: libecewo-cookie0-dbgsym
+Source: ecewo-cookie
+Version: 0.2.0+git20260906.619c349-1~aatdeb14u1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 28
+Depends: libecewo-cookie0 (= 0.2.0+git20260906.619c349-1~aatdeb14u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-cookie/libecewo-cookie0-dbgsym_0.2.0+git20260906.619c349-1~aatdeb14u1_amd64.deb
+Size: 14712
+SHA256: 62346ce2ee6b324c9c58776673b3c653461765a93b1fa8fe6819573728d2ea88
+SHA1: d2ed9f1513ae20450142350d70c2af2a349970a8
+MD5sum: 26a8422b79f6dab04aa655623705de54
+Description: debug symbols for libecewo-cookie0
+Build-Ids: 4187aee304258c366d14ea9e8707f933d0523ea9
+
+Package: libecewo-cors-dev
+Source: ecewo-cors
+Version: 0.2.0+git20260611.b8da8e7-1~aatdeb14u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 38
+Depends: libecewo-cors0 (= 0.2.0+git20260611.b8da8e7-1~aatdeb14u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cors
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cors/libecewo-cors-dev_0.2.0+git20260611.b8da8e7-1~aatdeb14u1_amd64.deb
+Size: 7476
+SHA256: d77c478ff0abb9d168ec95fb7d4a729bc0191d939c87faa565798e7d2d3d0f25
+SHA1: 98abe9a08fc9178eccc7e0daed0cffa29dc06b2c
+MD5sum: 12ac0a332fc4c9e85b3abc0e9b3b06db
+Description: CORS middleware plugin for the ecewo C web framework (development files)
+ ecewo-cors is a CORS (Cross-Origin Resource Sharing) middleware plugin
+ for the ecewo C web framework.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-cors.
+
+Package: libecewo-cors0
+Source: ecewo-cors
+Version: 0.2.0+git20260611.b8da8e7-1~aatdeb14u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 36
+Depends: libc6 (>= 2.14), libecewo4 (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-cors
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-cors/libecewo-cors0_0.2.0+git20260611.b8da8e7-1~aatdeb14u1_amd64.deb
+Size: 9356
+SHA256: 76fdf55e257d8d8fff74f29b4f2974fd9177b6fbdeb070f3691e2c39fe31bbd4
+SHA1: 433cb67671c4d1160566220e8f62630b8986ca32
+MD5sum: 774f5dc2db0e7308a3b88111f7a1f55a
+Description: CORS middleware plugin for the ecewo C web framework (runtime)
+ ecewo-cors is a CORS (Cross-Origin Resource Sharing) middleware plugin
+ for the ecewo C web framework.
+ .
+ This package contains the shared library.
+
+Package: libecewo-cors0-dbgsym
+Source: ecewo-cors
+Version: 0.2.0+git20260611.b8da8e7-1~aatdeb14u1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 28
+Depends: libecewo-cors0 (= 0.2.0+git20260611.b8da8e7-1~aatdeb14u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-cors/libecewo-cors0-dbgsym_0.2.0+git20260611.b8da8e7-1~aatdeb14u1_amd64.deb
+Size: 13764
+SHA256: b9ea777af203474fb05fac5a6cc5a9954aabef6ae7ee37ec9bf2cae6d444fb6f
+SHA1: ba7b855d3b888450ae8d56c0ecfd24ae43927057
+MD5sum: b7b93e29e44afcf2133e39d93c01f448
+Description: debug symbols for libecewo-cors0
+Build-Ids: d1a3e725cacb7118434d6d37601b2b89a1dd5768
+
+Package: libecewo-dev
+Source: ecewo
+Version: 4.1.0+git20260906.2b81bc6-1~aatdeb14u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 68
+Depends: libecewo4 (= 4.1.0+git20260906.2b81bc6-1~aatdeb14u1)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo/libecewo-dev_4.1.0+git20260906.2b81bc6-1~aatdeb14u1_amd64.deb
+Size: 15048
+SHA256: 4ab02a2f86ef8a481b271f6f7660ced14cace4ef7f2f6145ef46787ea807c2c1
+SHA1: d4504d5dced1e795c3953e4d68c543077d34a5dc
+MD5sum: 0958aa9cbea262a18f11fea736e35c89
+Description: asynchronous single-threaded C web framework (development files)
+ ecewo is an asynchronous, single-threaded, Express.js-style C web
+ framework built on libuv (event loop), llhttp (HTTP/1.1 parsing) and a
+ vendored rax radix-tree router, with a custom arena allocator.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications and ecewo plugin modules against
+ libecewo. libuv/llhttp are private implementation dependencies (not
+ exposed by ecewo.h) so they are not pulled in here.
+
+Package: libecewo-fs-dev
+Source: ecewo-fs
+Version: 0.2.0+git20260906.f3cc1a7-1~aatdeb14u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 37
+Depends: libecewo-fs0 (= 0.2.0+git20260906.f3cc1a7-1~aatdeb14u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-fs
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-fs/libecewo-fs-dev_0.2.0+git20260906.f3cc1a7-1~aatdeb14u1_amd64.deb
+Size: 7084
+SHA256: 06ad167740473de5d481d3983c7f8d36290548b17da2d70fd4f03a11fece98a9
+SHA1: b10ac87c5b7a6c9fdc3f455bcc3ba46b4feffa72
+MD5sum: bdaeee27220bd0c830a2c9329d863201
+Description: async file I/O plugin for the ecewo C web framework (development files)
+ ecewo-fs provides asynchronous file I/O for the ecewo C web framework,
+ built on libuv's thread pool.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-fs.
+
+Package: libecewo-fs0
+Source: ecewo-fs
+Version: 0.2.0+git20260906.f3cc1a7-1~aatdeb14u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 50
+Depends: libc6 (>= 2.4), libecewo4 (>= 4.1.0), libuv1t64 (>= 1.4.2)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-fs
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-fs/libecewo-fs0_0.2.0+git20260906.f3cc1a7-1~aatdeb14u1_amd64.deb
+Size: 16288
+SHA256: 025e870af657ab358fd33fa56b6e57bfb134d8f6f706c1ad5ff81e6e238d0557
+SHA1: 9a6999c2dd0c722150ddebddea67bf27d9e46c9d
+MD5sum: 935743eafb34b2744544b53b2e97aff8
+Description: async file I/O plugin for the ecewo C web framework (runtime)
+ ecewo-fs provides asynchronous file I/O for the ecewo C web framework,
+ built on libuv's thread pool.
+ .
+ This package contains the shared library.
+
+Package: libecewo-fs0-dbgsym
+Source: ecewo-fs
+Version: 0.2.0+git20260906.f3cc1a7-1~aatdeb14u1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 36
+Depends: libecewo-fs0 (= 0.2.0+git20260906.f3cc1a7-1~aatdeb14u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-fs/libecewo-fs0-dbgsym_0.2.0+git20260906.f3cc1a7-1~aatdeb14u1_amd64.deb
+Size: 21276
+SHA256: 5d0d31fd2fb65dbbb14a98c5b2fbd7913bab64ce9427638176cc36ee904447a1
+SHA1: 98411916a4139521fec4cc9c1dee22e7d9cf568b
+MD5sum: a04e7c8a210c1f6d616d69494b90d24e
+Description: debug symbols for libecewo-fs0
+Build-Ids: 7a3e43626f393bd9cca570f7262460ab7c71ea76
+
+Package: libecewo-helmet-dev
+Source: ecewo-helmet
+Version: 0.2.0+git20260611.d8c491e-1~aatdeb14u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 36
+Depends: libecewo-helmet0 (= 0.2.0+git20260611.d8c491e-1~aatdeb14u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-helmet
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-helmet/libecewo-helmet-dev_0.2.0+git20260611.d8c491e-1~aatdeb14u1_amd64.deb
+Size: 7120
+SHA256: fb6e62439ac22d74553786af845347499feb8ea876b2d7562d2251b2d75a516c
+SHA1: 6debfc189548c8c2f33114dd72039ba7ed3a4097
+MD5sum: c76fcf1470b513c332b07761b1ee08ec
+Description: security-headers middleware for the ecewo C web framework (development files)
+ ecewo-helmet automatically sets common HTTP security headers (CSP,
+ HSTS, X-Frame-Options, etc.) for the ecewo C web framework.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-helmet.
+
+Package: libecewo-helmet0
+Source: ecewo-helmet
+Version: 0.2.0+git20260611.d8c491e-1~aatdeb14u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 33
+Depends: libc6 (>= 2.14), libecewo4 (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-helmet
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-helmet/libecewo-helmet0_0.2.0+git20260611.d8c491e-1~aatdeb14u1_amd64.deb
+Size: 9004
+SHA256: 8101cdea98db8b16a9fd20dadf7a59fbf01089bfb160328437fa4e793a89b258
+SHA1: 158fa8e4b89c890732f9f384c73699c91b3ea86f
+MD5sum: 660b296181aec4055a506d2561afa892
+Description: security-headers middleware for the ecewo C web framework (runtime)
+ ecewo-helmet automatically sets common HTTP security headers (CSP,
+ HSTS, X-Frame-Options, etc.) for the ecewo C web framework.
+ .
+ This package contains the shared library.
+
+Package: libecewo-helmet0-dbgsym
+Source: ecewo-helmet
+Version: 0.2.0+git20260611.d8c491e-1~aatdeb14u1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 23
+Depends: libecewo-helmet0 (= 0.2.0+git20260611.d8c491e-1~aatdeb14u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-helmet/libecewo-helmet0-dbgsym_0.2.0+git20260611.d8c491e-1~aatdeb14u1_amd64.deb
+Size: 9900
+SHA256: 0118cb3353dad95a324ef5c6e6047040942e179bb050852dccabc25f2e7826f4
+SHA1: f8155a3fb9162dac7944c18211a030205bd1fbde
+MD5sum: ad05097d9ba8b2ecb03dd0973996a3f2
+Description: debug symbols for libecewo-helmet0
+Build-Ids: ddcc6ea347bfed0acd026455461bf76c96c8a793
+
+Package: libecewo-https-dev
+Source: ecewo-https
+Version: 0.1.0+git20260611.32b5cf7-1~aatdeb14u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 35
+Depends: libecewo-https0 (= 0.1.0+git20260611.32b5cf7-1~aatdeb14u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-https
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-https/libecewo-https-dev_0.1.0+git20260611.32b5cf7-1~aatdeb14u1_amd64.deb
+Size: 6964
+SHA256: 951668fda55ecb3202eaf94bfc87966cad921d67de5671e7cda10c60c9aa7599
+SHA1: fe9b46893eba36715e0136b427650afd4a37ab95
+MD5sum: 6d888e07dbb3abcd3ec735df2a0ab750
+Description: TLS termination plugin for the ecewo C web framework (development files)
+ ecewo-https adds encrypted connections (TLS/SSL) to the ecewo C web
+ framework. This package is built with the OpenSSL backend.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-https.
+
+Package: libecewo-https0
+Source: ecewo-https
+Version: 0.1.0+git20260611.32b5cf7-1~aatdeb14u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 47
+Depends: libc6 (>= 2.14), libecewo4 (>= 4.1.0), libssl3t64 (>= 3.0.0), libuv1t64 (>= 1.4.2)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-https
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-https/libecewo-https0_0.1.0+git20260611.32b5cf7-1~aatdeb14u1_amd64.deb
+Size: 15812
+SHA256: 2b4b78438720702d8c91efe8a9d9c5767966b5df5e70cc3b6421ca5df48e163e
+SHA1: 7ef121cd98a2a58ab847a085469edd844db3a2d9
+MD5sum: 8d3b3cd03719d5dff22c5c85d5199fc0
+Description: TLS termination plugin for the ecewo C web framework (runtime)
+ ecewo-https adds encrypted connections (TLS/SSL) to the ecewo C web
+ framework. This package is built with the OpenSSL backend.
+ .
+ This package contains the shared library.
+
+Package: libecewo-https0-dbgsym
+Source: ecewo-https
+Version: 0.1.0+git20260611.32b5cf7-1~aatdeb14u1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 42
+Depends: libecewo-https0 (= 0.1.0+git20260611.32b5cf7-1~aatdeb14u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-https/libecewo-https0-dbgsym_0.1.0+git20260611.32b5cf7-1~aatdeb14u1_amd64.deb
+Size: 26492
+SHA256: 9096101c71b866d9d2e7a81c5b9f81060a87ab7e4d208b66711ab22ab0896b08
+SHA1: 1aa9baf8ddadab4b075e5ea85fd6d239c23d934b
+MD5sum: 0a7b1b90d64cd9096db4105fc4ab297a
+Description: debug symbols for libecewo-https0
+Build-Ids: 183ff5571febcfea6206e1d4213e5332a63a2f03
+
+Package: libecewo-mock-dev
+Source: ecewo-mock
+Version: 0.3.0+git20260622.df5de78-1~aatdeb14u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 32
+Depends: libecewo-mock0 (= 0.3.0+git20260622.df5de78-1~aatdeb14u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-mock
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-mock/libecewo-mock-dev_0.3.0+git20260622.df5de78-1~aatdeb14u1_amd64.deb
+Size: 6268
+SHA256: d94dc7cdbc862bc3e3440eb730dbdc94c8218fd5cd74523765b398452f728067
+SHA1: d18e845a57714314d98b8882553420889ab08132
+MD5sum: 11ec177b1f7bd807cb687620e52b1a3b
+Description: HTTP mocking/test harness for the ecewo C web framework (development files)
+ ecewo-mock is a test-support plugin for the ecewo C web framework: it
+ spins up a real server on a test port and provides request()/MockParams
+ helpers, used by the test suites of other ecewo plugins and by
+ application developers testing their own ecewo apps.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build tests against libecewo-mock.
+
+Package: libecewo-mock0
+Source: ecewo-mock
+Version: 0.3.0+git20260622.df5de78-1~aatdeb14u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 41
+Depends: libc6 (>= 2.38), libecewo4 (>= 4.1.0), libuv1t64 (>= 1.34.2)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-mock
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-mock/libecewo-mock0_0.3.0+git20260622.df5de78-1~aatdeb14u1_amd64.deb
+Size: 10492
+SHA256: 1f37a9e5e1e29fd992bb14e91124024110b95014bb46e05d549ca43596b25799
+SHA1: 470784876c934c2a13beb43ba376e88345786d2a
+MD5sum: fb5dd759df1f52425e2ccab62ea88566
+Description: HTTP mocking/test harness for the ecewo C web framework (runtime)
+ ecewo-mock is a test-support plugin for the ecewo C web framework: it
+ spins up a real server on a test port and provides request()/MockParams
+ helpers, used by the test suites of other ecewo plugins and by
+ application developers testing their own ecewo apps.
+ .
+ This package contains the shared library.
+
+Package: libecewo-mock0-dbgsym
+Source: ecewo-mock
+Version: 0.3.0+git20260622.df5de78-1~aatdeb14u1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 35
+Depends: libecewo-mock0 (= 0.3.0+git20260622.df5de78-1~aatdeb14u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-mock/libecewo-mock0-dbgsym_0.3.0+git20260622.df5de78-1~aatdeb14u1_amd64.deb
+Size: 20696
+SHA256: 6fd5b376a978c03ebd423cfb8be5d9d0d86e7768c9c381c1a59458c3c917763d
+SHA1: 50a2690dc9e5803a1a45c82d3917cce936091ff4
+MD5sum: 65bcd717d652d4666db4e121e19fd754
+Description: debug symbols for libecewo-mock0
+Build-Ids: 6e334a6f823474856bda3536302b3d9a27b062ad
+
+Package: libecewo-multipart-dev
+Source: ecewo-multipart
+Version: 0.1.0+git20260906.2a0aa37-1~aatdeb14u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 36
+Depends: libecewo-multipart0 (= 0.1.0+git20260906.2a0aa37-1~aatdeb14u1), libecewo-dev (>= 4.1.0), libecewo-fs-dev (>= 0.2.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-multipart
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-multipart/libecewo-multipart-dev_0.1.0+git20260906.2a0aa37-1~aatdeb14u1_amd64.deb
+Size: 7132
+SHA256: 3b3257a08f5dacda9f11d941ecfd5239c93fdceba25b05f2581c55d3574123fb
+SHA1: 5c6117dd293c260cbc568e1a36d1c675a171c5ca
+MD5sum: 0106f1a70e4aec34a3785bd4e7d6cc24
+Description: multipart/form-data parsing plugin for the ecewo C web framework (development files)
+ ecewo-multipart parses multipart/form-data payloads (file uploads) for
+ the ecewo C web framework, similar to multer for Express.js. Built on
+ top of ecewo-fs for disk-storage support.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-multipart.
+
+Package: libecewo-multipart0
+Source: ecewo-multipart
+Version: 0.1.0+git20260906.2a0aa37-1~aatdeb14u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 51
+Depends: libc6 (>= 2.14), libecewo-fs0 (>= 0.2.0+git20260906.f3cc1a7), libecewo4 (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-multipart
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-multipart/libecewo-multipart0_0.1.0+git20260906.2a0aa37-1~aatdeb14u1_amd64.deb
+Size: 17068
+SHA256: 608bddffff9568d4bf660ade864749465dc1289b61f47c51a6d544ab594c8346
+SHA1: 499bf6da37068be7109926aaf96fa41c91612c22
+MD5sum: 084485b327bd028531a78d1e86557c03
+Description: multipart/form-data parsing plugin for the ecewo C web framework (runtime)
+ ecewo-multipart parses multipart/form-data payloads (file uploads) for
+ the ecewo C web framework, similar to multer for Express.js. Built on
+ top of ecewo-fs for disk-storage support.
+ .
+ This package contains the shared library.
+
+Package: libecewo-multipart0-dbgsym
+Source: ecewo-multipart
+Version: 0.1.0+git20260906.2a0aa37-1~aatdeb14u1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 43
+Depends: libecewo-multipart0 (= 0.1.0+git20260906.2a0aa37-1~aatdeb14u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-multipart/libecewo-multipart0-dbgsym_0.1.0+git20260906.2a0aa37-1~aatdeb14u1_amd64.deb
+Size: 29024
+SHA256: cc735b55efc6e53c1fe015ace6b74a6dd70f2b5851f289d38151043fe5e6618c
+SHA1: c07b028d3753c13003e1cd7cd1797f757225770c
+MD5sum: 2255e48345743ee35d3026d30697864f
+Description: debug symbols for libecewo-multipart0
+Build-Ids: 49068a66482610d5990e08d9687ba439a5d75a94
+
+Package: libecewo-postgres-dev
+Source: ecewo-postgres
+Version: 0.2.0+git20260906.fe801ea-1~aatdeb14u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 41
+Depends: libecewo-postgres0 (= 0.2.0+git20260906.fe801ea-1~aatdeb14u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-postgres
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-postgres/libecewo-postgres-dev_0.2.0+git20260906.fe801ea-1~aatdeb14u1_amd64.deb
+Size: 8340
+SHA256: 272d97c62a826ed79a90a9a4d13cd34519d07fff4e68a89ecbfd9b4c12cb7cbc
+SHA1: 8c3cecb6843b4bce0ee2a006772ee380b52ede82
+MD5sum: f34e84c558b3b510a8118cae0512c87f
+Description: async PostgreSQL client plugin for the ecewo C web framework (development files)
+ ecewo-postgres provides asynchronous PostgreSQL integration (connection
+ pooling, async queries, transactions, parallel queries) for the ecewo C
+ web framework.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-postgres. libpq-dev
+ is a private implementation dependency (not exposed by the public
+ header) so it is not pulled in here.
+
+Package: libecewo-postgres0
+Source: ecewo-postgres
+Version: 0.2.0+git20260906.fe801ea-1~aatdeb14u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 58
+Depends: libc6 (>= 2.14), libecewo4 (>= 4.1.0), libpq5 (>= 9.0~), libuv1t64 (>= 1.4.2)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-postgres
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-postgres/libecewo-postgres0_0.2.0+git20260906.fe801ea-1~aatdeb14u1_amd64.deb
+Size: 20992
+SHA256: 6c1bfb9670fd9d45c859a7a8c1da15ed4195acd86d9a51e665315547f60f71de
+SHA1: 5f2c0aa58155713f3b235da65d30ea6c95932e13
+MD5sum: 622707e5b1776338ff89167b9556e001
+Description: async PostgreSQL client plugin for the ecewo C web framework (runtime)
+ ecewo-postgres provides asynchronous PostgreSQL integration (connection
+ pooling, async queries, transactions, parallel queries) for the ecewo C
+ web framework.
+ .
+ This package contains the shared library.
+
+Package: libecewo-postgres0-dbgsym
+Source: ecewo-postgres
+Version: 0.2.0+git20260906.fe801ea-1~aatdeb14u1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 49
+Depends: libecewo-postgres0 (= 0.2.0+git20260906.fe801ea-1~aatdeb14u1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/e/ecewo-postgres/libecewo-postgres0-dbgsym_0.2.0+git20260906.fe801ea-1~aatdeb14u1_amd64.deb
+Size: 33280
+SHA256: e9823179a5126003dfc0030a20ba83fc03ff39e621a67ff32d0dec1eb09a23c3
+SHA1: 81081e45939f2f5a8614bcbb249b9bd09aff2fa2
+MD5sum: 495df0b0ede58177f87b8e5c341f1122
+Description: debug symbols for libecewo-postgres0
+Build-Ids: 7c2c079bde91bd3adfa3147ffd15076054efed33
+
+Package: libecewo-session-dev
+Source: ecewo-session
+Version: 0.2.0+git20260906.f3a98b7-1~aatdeb14u1
+Architecture: amd64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 35
+Depends: libecewo-session0 (= 0.2.0+git20260906.f3a98b7-1~aatdeb14u1), libecewo-dev (>= 4.1.0), libecewo-cookie-dev (>= 0.2.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-session
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-session/libecewo-session-dev_0.2.0+git20260906.f3a98b7-1~aatdeb14u1_amd64.deb
+Size: 7028
+SHA256: a27769b6d94af941d9ad5adb21b80872694f03e141577d3a85c370bdcb102ce8
+SHA1: b7fc6deddea6599292af870d4690e1b2ab102927
+MD5sum: 2110c7c3a25fa22dd8f8fd847d38d19c
+Description: server-side session management plugin for the ecewo C web framework (development files)
+ ecewo-session provides server-side session storage over cookies for the
+ ecewo C web framework. Requires ecewo-cookie.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applicati
