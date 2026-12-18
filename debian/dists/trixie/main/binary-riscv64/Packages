@@ -392,6 +392,29 @@ MD5sum: 9204a6062edbba1b9d53f8a27d293c60
 Description: debug symbols for libecewo-helmet0
 Build-Ids: 4334de6db80f00385929c294a5a1d94baae8ca6a
 
+Package: libecewo-https-dev
+Source: ecewo-https
+Version: 0.1.0+git20260611.32b5cf7-1~aatdeb13u1
+Architecture: riscv64
+Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
+Installed-Size: 35
+Depends: libecewo-https0 (= 0.1.0+git20260611.32b5cf7-1~aatdeb13u1), libecewo-dev (>= 4.1.0)
+Multi-Arch: same
+Homepage: https://github.com/ecewo/ecewo-https
+Priority: optional
+Section: libdevel
+Filename: pool/main/e/ecewo-https/libecewo-https-dev_0.1.0+git20260611.32b5cf7-1~aatdeb13u1_riscv64.deb
+Size: 6968
+SHA256: 2d451ce82e969e6dd10d616b37ebf9b9e6dd5f1b72e65215d375832fd9257e1d
+SHA1: 61422c632f7c366f3087f0561e8fcd1677b6bd39
+MD5sum: ce54d9687d848de91c7ea5d5bab0242f
+Description: TLS termination plugin for the ecewo C web framework (development files)
+ ecewo-https adds encrypted connections (TLS/SSL) to the ecewo C web
+ framework. This package is built with the OpenSSL backend.
+ .
+ This package contains the headers, CMake package config and pkg-config
+ file needed to build applications against libecewo-https.
+
 Package: libecewo-https0
 Source: ecewo-https
 Version: 0.1.0+git20260611.32b5cf7-1~aatdeb13u1
