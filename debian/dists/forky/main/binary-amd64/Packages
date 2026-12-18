@@ -744,31 +744,6 @@ MD5sum: 390afac6c97325fd741a97e58a4468ca
 Description: debug symbols for libecewo-static0
 Build-Ids: 0388723929cb4fdc9b9d9d78eb686dac3ca51b14
 
-Package: libecewo-ws-dev
-Source: ecewo-ws
-Version: 0.1.0+git20260906.f661f45-1~aatdeb14u1
-Architecture: amd64
-Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
-Installed-Size: 42
-Depends: libecewo-ws0 (= 0.1.0+git20260906.f661f45-1~aatdeb14u1), libecewo-dev (>= 4.1.0)
-Multi-Arch: same
-Homepage: https://github.com/ecewo/ecewo-ws
-Priority: optional
-Section: libdevel
-Filename: pool/main/e/ecewo-ws/libecewo-ws-dev_0.1.0+git20260906.f661f45-1~aatdeb14u1_amd64.deb
-Size: 8492
-SHA256: e74e1455313b1bc4f0439605e3659421110ddb4bc7567b57b07d621573a4f24f
-SHA1: e036c0f3670df22dda4df5d983df51a85970dcfc
-MD5sum: c9e861c333c0e5aa0c73445c440c353b
-Description: WebSocket server plugin for the ecewo C web framework (development files)
- ecewo-ws implements a WebSocket (RFC 6455) server on top of ecewo's
- HTTP connection-takeover API.
- .
- This package contains the headers, CMake package config and pkg-config
- file needed to build applications against libecewo-ws. libuv1-dev is a
- private implementation dependency (not exposed by the public header) so
- it is not pulled in here.
-
 Package: libecewo-ws0
 Source: ecewo-ws
 Version: 0.1.0+git20260906.f661f45-1~aatdeb14u1
