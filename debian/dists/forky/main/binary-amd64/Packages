@@ -744,47 +744,6 @@ MD5sum: 390afac6c97325fd741a97e58a4468ca
 Description: debug symbols for libecewo-static0
 Build-Ids: 0388723929cb4fdc9b9d9d78eb686dac3ca51b14
 
-Package: libecewo-ws0
-Source: ecewo-ws
-Version: 0.1.0+git20260906.f661f45-1~aatdeb14u1
-Architecture: amd64
-Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
-Installed-Size: 52
-Depends: libc6 (>= 2.14), libecewo4 (>= 4.1.0), libuv1t64 (>= 1.4.2)
-Multi-Arch: same
-Homepage: https://github.com/ecewo/ecewo-ws
-Priority: optional
-Section: libdevel
-Filename: pool/main/e/ecewo-ws/libecewo-ws0_0.1.0+git20260906.f661f45-1~aatdeb14u1_amd64.deb
-Size: 20840
-SHA256: 5ef0df55227eca9fe4d9686739ca2046ccaf2bec49e686c5bb61970bf2f6e289
-SHA1: a9b572620ac5861be8723a03cb6a87f2543551ce
-MD5sum: 44b9835f6ff869ea282e54854fb6da75
-Description: WebSocket server plugin for the ecewo C web framework (runtime)
- ecewo-ws implements a WebSocket (RFC 6455) server on top of ecewo's
- HTTP connection-takeover API.
- .
- This package contains the shared library.
-
-Package: libecewo-ws0-dbgsym
-Source: ecewo-ws
-Version: 0.1.0+git20260906.f661f45-1~aatdeb14u1
-Auto-Built-Package: debug-symbols
-Architecture: amd64
-Maintainer: Antoni Aloy Torrens <aaloytorrens@gmail.com>
-Installed-Size: 42
-Depends: libecewo-ws0 (= 0.1.0+git20260906.f661f45-1~aatdeb14u1)
-Multi-Arch: same
-Priority: optional
-Section: debug
-Filename: pool/main/e/ecewo-ws/libecewo-ws0-dbgsym_0.1.0+git20260906.f661f45-1~aatdeb14u1_amd64.deb
-Size: 27680
-SHA256: 9cac07fc0275a58d0fe08e7eb7c9ae54835613175e3e819d67160f71e4bb37b0
-SHA1: fe4c7feaabbf25016a53967f07ed7481fc33432e
-MD5sum: 7346e0379c34c23d17a5be6ec1da896a
-Description: debug symbols for libecewo-ws0
-Build-Ids: abd11a0b75e3e0f60d04a8d66b134561055caa41
-
 Package: libecewo4
 Source: ecewo
 Version: 4.1.0+git20260906.2b81bc6-1~aatdeb14u1
